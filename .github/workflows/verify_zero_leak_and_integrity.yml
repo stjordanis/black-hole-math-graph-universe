@@ -1,0 +1,44 @@
+name: verify-zero-leak-and-integrity
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install poppler (pdftotext)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+
+      - name: SHA-256 manifest (coreutils)
+        run: sha256sum --strict --quiet -c SHA256SUMS.txt
+
+      - name: Release integrity (manifest completeness, shards, topology)
+        run: python src/verify_release.py
+
+      - name: Zero-leak scan (all files, gz shards, PDFs, Python AST, sizes)
+        run: python src/zero_leak_scanner.py --root . --json zero_leak_report_ci.json
+
+      - name: Python syntax check
+        run: python -m py_compile src/*.py
+
+      - name: Offline GraphML round-trip smoke test
+        run: |
+          python src/export_clean_graphml.py --out /tmp/universe.graphml
+          ls -lh /tmp/universe.graphml

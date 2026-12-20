@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Black-Hole Math Graph Universe: a sanitized open mathematical knowledge graph, zero-AI-token bridge miner and explorer"
+message: "If you use this graph package, the bridge miner, the explorer or the papers, please cite this repository."
+type: dataset
+authors:
+  - family-names: Iordanis
+    given-names: Stylianos
+    affiliation: "National Technical University of Athens (NTUA)"
+    orcid: "https://orcid.org/0000-0002-1217-5591"
+    email: stjordanis@mail.ntua.gr
+version: "1.0"
+date-released: "2026-12-20"
+repository-code: "https://github.com/stjordanis/black-hole-math-graph-universe"
+url: "https://github.com/stjordanis/black-hole-math-graph-universe"
+license: MIT
+keywords:
+  - mathematical knowledge graph
+  - Memgraph
+  - open problems
+  - formal conjectures
+  - Lean 4
+  - link prediction
+  - Adamic-Adar
+  - personalized PageRank
+  - cross-prover proof transfer
+  - knowledge management
+abstract: >-
+  A strictly sanitized public export of a large Memgraph mathematical knowledge graph
+  (formal theorem libraries, open-problem registries, formal conjectures, papers,
+  informal theorems, constants and mathematicians), shipped as compressed JSONL shards
+  with a SHA-256 manifest, together with the zero-AI-token bridge miner that produced
+  the included Tier-3 candidate cross-domain bridges (Adamic-Adar / Resource-Allocation,
+  Personalized PageRank, cross-prover transfer and IDF rare-concept engines), a static
+  in-browser explorer, a read-only topology inspector, an offline/live GraphML exporter,
+  public editions of two technical papers, and a CI-enforced zero-leak and integrity
+  verifier. Discovered bridges are algorithmic hypotheses, not proofs.

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black-Hole Math Graph Universe — Explorer</title>
+<style>
+  :root { --bg:#0b0e17; --panel:#121726; --line:#232a3d; --fg:#e6e9f2; --muted:#8a93ab; --acc:#7aa2ff; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; height:100%; background:var(--bg); color:var(--fg); font:13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  #app { display:grid; grid-template-columns:300px 1fr 340px; height:100vh; }
+  aside { background:var(--panel); border-right:1px solid var(--line); overflow:auto; padding:14px; }
+  aside.right { border-right:none; border-left:1px solid var(--line); }
+  h1 { font-size:15px; margin:0 0 4px; } h2 { font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:16px 0 6px; }
+  .sub { color:var(--muted); font-size:12px; }
+  input[type=search] { width:100%; padding:7px 9px; border-radius:6px; border:1px solid var(--line); background:#0d1220; color:var(--fg); }
+  label.chk { display:flex; align-items:center; gap:6px; margin:3px 0; cursor:pointer; }
+  .dot { width:10px; height:10px; border-radius:50%; display:inline-block; flex:none; }
+  .count { margin-left:auto; color:var(--muted); font-variant-numeric:tabular-nums; }
+  canvas { width:100%; height:100%; display:block; cursor:grab; }
+  #stage { position:relative; overflow:hidden; }
+  #tip { position:absolute; pointer-events:none; background:rgba(18,23,38,.95); border:1px solid var(--line); padding:6px 8px; border-radius:6px; max-width:360px; display:none; font-size:12px; }
+  #loader { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px; background:var(--bg); }
+  button { background:#1b2340; color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:6px 10px; cursor:pointer; }
+  button:hover { border-color:var(--acc); }
+  .kv { display:grid; grid-template-columns:110px 1fr; gap:3px 8px; word-break:break-word; }
+  .kv div:nth-child(odd) { color:var(--muted); }
+  .pill { display:inline-block; padding:1px 7px; border-radius:10px; background:#1b2340; margin:2px 3px 2px 0; font-size:11px; }
+  ul.nb { list-style:none; padding:0; margin:0; } ul.nb li { padding:4px 0; border-bottom:1px solid var(--line); cursor:pointer; } ul.nb li:hover { color:var(--acc); }
+  .note { font-size:11px; color:var(--muted); border-left:2px solid var(--acc); padding-left:8px; margin-top:12px; }
+</style>
+</head>
+<body>
+<div id="app">
+  <aside>
+    <h1>Black-Hole Math Graph Universe</h1>
+    <div class="sub" id="metaLine">Interactive sample explorer</div>
+    <h2>Search</h2>
+    <input type="search" id="q" placeholder="name, id, domain…">
+    <h2>Node labels</h2>
+    <div id="labelFilters"></div>
+    <h2>Links</h2>
+    <label class="chk"><input type="checkbox" id="showEdges" checked><span class="dot" style="background:#5b6b95"></span>Graph edges<span class="count" id="cEdges"></span></label>
+    <label class="chk"><input type="checkbox" id="showBridges" checked><span class="dot" style="background:#ffb347"></span>Discovered bridges (Tier 3)<span class="count" id="cBridges"></span></label>
+    <div id="engineFilters"></div>
+    <h2>View</h2>
+    <button id="btnFit">Fit</button> <button id="btnPause">Pause layout</button>
+    <div class="note">Bridges are zero-AI-token algorithmic <b>hypotheses</b> (epistemic Tier 3), not proofs. Graph edges are as stored in the knowledge graph.</div>
+  </aside>
+  <div id="stage">
+    <canvas id="cv"></canvas>
+    <div id="tip"></div>
+    <div id="loader">
+      <div id="loadMsg">Loading <code>graph_data/explorer_sample.json</code>…</div>
+      <div class="sub">If your browser blocks local file access, serve the repo root with <code>python -m http.server</code> and open <code>/explorer/</code>, or pick the file manually:</div>
+      <input type="file" id="filePick" accept=".json,application/json">
+    </div>
+  </div>
+  <aside class="right">
+    <h2>Details</h2>
+    <div id="details" class="sub">Click a node to inspect it.</div>
+  </aside>
+</div>
+<script>
+"use strict";
+const PALETTE = ["#7aa2ff","#ff7a90","#5fd3a7","#ffd166","#c792ea","#4dd0e1","#f78c6c","#a3be8c","#ff9e64","#82aaff","#e0aaff","#b4f8c8"];
+const ENGINE_COLORS = {AA_RA_2HOP:"#ffb347", PPR_WALK:"#ff6f91", CROSS_PROVER:"#4dd0e1", TFIDF_RARE:"#c3f584"};
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d"), tip = document.getElementById("tip");
+let G = null, nodes = [], links = [], byId = new Map(), labelColor = new Map();
+let view = {x:0, y:0, k:1}, running = true, alpha = 1, hover = null, selected = null, dragging = null, panning = null;
+const visibleLabels = new Set(), visibleEngines = new Set();
+
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+function init(data){
+  G = data;
+  document.getElementById("loader").style.display = "none";
+  const m = data.meta || {};
+  document.getElementById("metaLine").textContent =
+    `${(data.nodes||[]).length.toLocaleString()} sample nodes · ${(data.links||[]).length.toLocaleString()} links` +
+    (m.source_graph_nodes ? ` · from a ${Number(m.source_graph_nodes).toLocaleString()}-node graph` : "");
+  nodes = data.nodes.map((n, i) => ({...n, x: Math.cos(i) * 300 * Math.random(), y: Math.sin(i) * 300 * Math.random(), vx:0, vy:0, deg:0}));
+  byId = new Map(nodes.map(n => [n.id, n]));
+  links = data.links.filter(l => byId.has(l.source) && byId.has(l.target)).map(l => ({...l, s: byId.get(l.source), t: byId.get(l.target)}));
+  links.forEach(l => { l.s.deg++; l.t.deg++; });
+  const labCounts = {};
+  nodes.forEach(n => labCounts[n.label] = (labCounts[n.label] || 0) + 1);
+  const labs = Object.keys(labCounts).sort((a,b) => labCounts[b] - labCounts[a]);
+  labs.forEach((l, i) => { labelColor.set(l, PALETTE[i % PALETTE.length]); visibleLabels.add(l); });
+  document.getElementById("labelFilters").innerHTML = labs.map(l =>
+    `<label class="chk"><input type="checkbox" data-label="${esc(l)}" checked><span class="dot" style="background:${labelColor.get(l)}"></span>${esc(l)}<span class="count">${labCounts[l]}</span></label>`).join("");
+  document.querySelectorAll("[data-label]").forEach(cb => cb.onchange = () => { cb.checked ? visibleLabels.add(cb.dataset.label) : visibleLabels.delete(cb.dataset.label); kick(); });
+  const engCounts = {};
+  links.filter(l => l.kind === "bridge").forEach(l => engCounts[l.engine] = (engCounts[l.engine] || 0) + 1);
+  Object.keys(engCounts).forEach(e => visibleEngines.add(e));
+  document.getElementById("engineFilters").innerHTML = Object.keys(engCounts).map(e =>
+    `<label class="chk" style="padding-left:16px"><input type="checkbox" data-engine="${esc(e)}" checked><span class="dot" style="background:${ENGINE_COLORS[e]||"#ffb347"}"></span>${esc(e)}<span class="count">${engCounts[e]}</span></label>`).join("");
+  document.querySelectorAll("[data-engine]").forEach(cb => cb.onchange = () => { cb.checked ? visibleEngines.add(cb.dataset.engine) : visibleEngines.delete(cb.dataset.engine); kick(); });
+  document.getElementById("cEdges").textContent = links.filter(l => l.kind !== "bridge").length;
+  document.getElementById("cBridges").textContent = links.filter(l => l.kind === "bridge").length;
+  resize(); fit(); requestAnimationFrame(loop);
+}
+
+function nodeVisible(n){ return visibleLabels.has(n.label); }
+function linkVisible(l){
+  if (!nodeVisible(l.s) || !nodeVisible(l.t)) return false;
+  if (l.kind === "bridge") return document.getElementById("showBridges").checked && visibleEngines.has(l.engine);
+  return document.getElementById("showEdges").checked;
+}
+function radius(n){ return 2.5 + Math.min(9, Math.sqrt(n.deg) * 1.3); }
+function kick(){ alpha = Math.max(alpha, 0.5); }
+
+// Barnes-Hut quadtree repulsion
+function buildTree(pts){
+  let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+  for (const p of pts){ if(p.x<x0)x0=p.x; if(p.y<y0)y0=p.y; if(p.x>x1)x1=p.x; if(p.y>y1)y1=p.y; }
+  const size = Math.max(x1-x0, y1-y0) + 1;
+  const root = {x0, y0, size, mass:0, cx:0, cy:0, kids:null, p:null};
+  for (const p of pts) insert(root, p, 0);
+  return root;
+}
+function insert(q, p, depth){
+  if (q.mass === 0 && !q.kids){ q.p = p; q.mass = 1; q.cx = p.x; q.cy = p.y; return; }
+  if (!q.kids){
+    if (depth > 40) { q.mass++; return; }
+    q.kids = [null,null,null,null]; const old = q.p; q.p = null; q.mass = 0; q.cx = 0; q.cy = 0;
+    if (old) insertKid(q, old, depth);
+  }
+  insertKid(q, p, depth);
+}
+function insertKid(q, p, depth){
+  const h = q.size/2, ix = p.x >= q.x0 + h ? 1 : 0, iy = p.y >= q.y0 + h ? 1 : 0, i = ix + 2*iy;
+  if (!q.kids[i]) q.kids[i] = {x0: q.x0 + ix*h, y0: q.y0 + iy*h, size:h, mass:0, cx:0, cy:0, kids:null, p:null};
+  insert(q.kids[i], p, depth+1);
+  q.cx = (q.cx*q.mass + p.x)/(q.mass+1); q.cy = (q.cy*q.mass + p.y)/(q.mass+1); q.mass++;
+}
+function repel(q, p, strength){
+  if (!q || q.mass === 0 || q.p === p) return;
+  const dx = q.cx - p.x, dy = q.cy - p.y, d2 = dx*dx + dy*dy + 0.01;
+  if (!q.kids || (q.size*q.size)/d2 < 0.81){
+    const f = strength * q.mass / d2; p.vx -= dx*f; p.vy -= dy*f; return;
+  }
+  for (const k of q.kids) repel(k, p, strength);
+}
+function tick(){
+  const vis = nodes.filter(nodeVisible);
+  if (!vis.length) return;
+  const tree = buildTree(vis);
+  for (const p of vis) repel(tree, p, 30 * alpha);
+  for (const l of links){
+    if (!linkVisible(l)) continue;
+    const dx = l.t.x - l.s.x, dy = l.t.y - l.s.y, d = Math.sqrt(dx*dx + dy*dy) + 0.01;
+    const want = l.kind === "bridge" ? 70 : 40, f = (d - want) / d * 0.04 * alpha;
+    l.s.vx += dx*f; l.s.vy += dy*f; l.t.vx -= dx*f; l.t.vy -= dy*f;
+  }
+  for (const p of vis){
+    p.vx -= p.x * 0.002 * alpha; p.vy -= p.y * 0.002 * alpha;
+    if (p === dragging) { p.vx = p.vy = 0; continue; }
+    p.vx *= 0.82; p.vy *= 0.82; p.x += p.vx; p.y += p.vy;
+  }
+  alpha = Math.max(0.02, alpha * 0.992);
+}
+function draw(){
+  const w = cv.width, h = cv.height, dpr = window.devicePixelRatio || 1;
+  ctx.setTransform(1,0,0,1,0,0); ctx.clearRect(0,0,w,h);
+  ctx.setTransform(view.k*dpr, 0, 0, view.k*dpr, view.x*dpr + w/2, view.y*dpr + h/2);
+  const focus = selected ? new Set([selected.id]) : null;
+  if (selected) links.forEach(l => { if (l.s === selected) focus.add(l.t.id); if (l.t === selected) focus.add(l.s.id); });
+  for (const l of links){
+    if (!linkVisible(l)) continue;
+    const dim = focus && !(focus.has(l.s.id) && focus.has(l.t.id) && (l.s === selected || l.t === selected));
+    ctx.strokeStyle = l.kind === "bridge" ? (ENGINE_COLORS[l.engine] || "#ffb347") : "#5b6b95";
+    ctx.globalAlpha = dim ? 0.04 : (l.kind === "bridge" ? 0.55 : 0.28);
+    ctx.lineWidth = (l.kind === "bridge" ? 1.1 : 0.6) / view.k;
+    if (l.kind === "bridge") ctx.setLineDash([4/view.k, 3/view.k]); else ctx.setLineDash([]);
+    ctx.beginPath(); ctx.moveTo(l.s.x, l.s.y); ctx.lineTo(l.t.x, l.t.y); ctx.stroke();
+  }
+  ctx.setLineDash([]);
+  for (const n of nodes){
+    if (!nodeVisible(n)) continue;
+    ctx.globalAlpha = focus && !focus.has(n.id) ? 0.12 : 0.95;
+    ctx.fillStyle = labelColor.get(n.label) || "#ccc";
+    ctx.beginPath(); ctx.arc(n.x, n.y, radius(n), 0, Math.PI*2); ctx.fill();
+    if (n === selected || n === hover){ ctx.strokeStyle = "#fff"; ctx.lineWidth = 1.5/view.k; ctx.stroke(); }
+  }
+  ctx.globalAlpha = 1; ctx.fillStyle = "#e6e9f2"; ctx.font = `${11/view.k}px system-ui`;
+  for (const n of nodes){
+    if (!nodeVisible(n)) continue;
+    if (n === selected || n === hover || (view.k > 1.6 && n.deg > 3) || (focus && focus.has(n.id) && view.k > 0.7))
+      ctx.fillText(String(n.name).slice(0, 48), n.x + radius(n) + 2/view.k, n.y + 3/view.k);
+  }
+}
+function loop(){ if (running) tick(); draw(); requestAnimationFrame(loop); }
+function resize(){ const r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1; cv.width = r.width*dpr; cv.height = r.height*dpr; }
+function fit(){
+  const vis = nodes.filter(nodeVisible); if (!vis.length) return;
+  let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+  vis.forEach(n => { x0=Math.min(x0,n.x); y0=Math.min(y0,n.y); x1=Math.max(x1,n.x); y1=Math.max(y1,n.y); });
+  const r = cv.getBoundingClientRect();
+  view.k = Math.min(4, 0.9 * Math.min(r.width/(x1-x0+1), r.height/(y1-y0+1)));
+  view.x = -view.k*(x0+x1)/2; view.y = -view.k*(y0+y1)/2;
+}
+function toWorld(ev){ const r = cv.getBoundingClientRect(); return {x:(ev.clientX - r.left - r.width/2 - view.x)/view.k, y:(ev.clientY - r.top - r.height/2 - view.y)/view.k}; }
+function pick(ev){
+  const p = toWorld(ev); let best = null, bd = Infinity;
+  for (const n of nodes){ if (!nodeVisible(n)) continue; const d = (n.x-p.x)**2 + (n.y-p.y)**2, rr = (radius(n) + 3/view.k)**2; if (d < rr && d < bd){ bd = d; best = n; } }
+  return best;
+}
+function showDetails(n){
+  selected = n;
+  const el = document.getElementById("details");
+  if (!n){ el.innerHTML = "Click a node to inspect it."; return; }
+  const props = n.props || {};
+  const nb = links.filter(l => l.s === n || l.t === n).map(l => ({o: l.s === n ? l.t : l.s, l})).sort((a,b) => (b.l.score||0) - (a.l.score||0)).slice(0, 60);
+  el.innerHTML = `<div style="font-size:14px;font-weight:600;margin-bottom:4px">${esc(n.name)}</div>
+    <span class="pill" style="background:${labelColor.get(n.label)};color:#0b0e17">${esc(n.label)}</span>${n.domain ? `<span class="pill">${esc(n.domain)}</span>` : ""}
+    <div class="kv" style="margin-top:8px"><div>graph id</div><div>${esc(n.id)}</div>${Object.entries(props).map(([k,v]) => `<div>${esc(k)}</div><div>${esc(typeof v === "object" ? JSON.stringify(v) : v)}</div>`).join("")}</div>
+    <h2>Links (${nb.length})</h2><ul class="nb">${nb.map(({o,l}) => `<li data-id="${esc(o.id)}">${l.kind === "bridge" ? `<span class="pill" style="background:${ENGINE_COLORS[l.engine]||"#ffb347"};color:#0b0e17">${esc(l.engine)} ${Number(l.score||0).toFixed(2)}</span>` : `<span class="pill">${esc(l.type)}</span>`} ${esc(o.name)}</li>`).join("")}</ul>`;
+  el.querySelectorAll("li[data-id]").forEach(li => li.onclick = () => { const o = nodes.find(x => String(x.id) === li.dataset.id); if (o) { showDetails(o); view.x = -o.x*view.k; view.y = -o.y*view.k; } });
+}
+cv.addEventListener("mousemove", ev => {
+  if (dragging){ const p = toWorld(ev); dragging.x = p.x; dragging.y = p.y; kick(); return; }
+  if (panning){ view.x += ev.clientX - panning.x; view.y += ev.clientY - panning.y; panning = {x:ev.clientX, y:ev.clientY}; return; }
+  hover = pick(ev);
+  if (hover){ const r = cv.parentElement.getBoundingClientRect(); tip.style.display = "block"; tip.style.left = (ev.clientX - r.left + 12) + "px"; tip.style.top = (ev.clientY - r.top + 12) + "px"; tip.innerHTML = `<b>${esc(hover.name)}</b><br><span class="sub">${esc(hover.label)}${hover.domain ? " · " + esc(hover.domain) : ""}</span>`; }
+  else tip.style.display = "none";
+});
+cv.addEventListener("mousedown", ev => { const n = pick(ev); if (n){ dragging = n; showDetails(n); } else panning = {x:ev.clientX, y:ev.clientY}; });
+window.addEventListener("mouseup", () => { dragging = null; panning = null; });
+cv.addEventListener("dblclick", () => showDetails(null));
+cv.addEventListener("wheel", ev => {
+  ev.preventDefault(); const r = cv.getBoundingClientRect(), mx = ev.clientX - r.left - r.width/2, my = ev.clientY - r.top - r.height/2;
+  const f = Math.exp(-ev.deltaY * 0.0015), k2 = Math.min(20, Math.max(0.05, view.k * f));
+  view.x = mx - (mx - view.x) * k2/view.k; view.y = my - (my - view.y) * k2/view.k; view.k = k2;
+}, {passive:false});
+window.addEventListener("resize", resize);
+document.getElementById("btnFit").onclick = fit;
+document.getElementById("btnPause").onclick = ev => { running = !running; ev.target.textContent = running ? "Pause layout" : "Resume layout"; };
+["showEdges","showBridges"].forEach(id => document.getElementById(id).onchange = kick);
+document.getElementById("q").addEventListener("input", ev => {
+  const q = ev.target.value.trim().toLowerCase(); if (q.length < 2) return;
+  const hit = nodes.find(n => nodeVisible(n) && (String(n.name).toLowerCase().includes(q) || String(n.id) === q || String(n.domain||"").toLowerCase().includes(q) || String((n.props||{}).id||"").toLowerCase().includes(q)));
+  if (hit){ showDetails(hit); view.k = Math.max(view.k, 1.5); view.x = -hit.x*view.k; view.y = -hit.y*view.k; }
+});
+document.getElementById("filePick").addEventListener("change", ev => {
+  const f = ev.target.files[0]; if (!f) return;
+  const rd = new FileReader(); rd.onload = () => { try { init(JSON.parse(rd.result)); } catch (e) { document.getElementById("loadMsg").textContent = "Invalid JSON: " + e.message; } }; rd.readAsText(f);
+});
+fetch("../graph_data/explorer_sample.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(init)
+  .catch(() => { document.getElementById("loadMsg").textContent = "Could not fetch graph_data/explorer_sample.json automatically."; });
+</script>
+</body>
+</html>

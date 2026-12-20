@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+miner_output/
+*.graphml
+zero_leak_report*.json
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz

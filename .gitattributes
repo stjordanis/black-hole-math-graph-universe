@@ -1,0 +1,5 @@
+# Byte-exact checkout on every platform: SHA256SUMS.txt digests are computed over the
+# committed bytes, so no end-of-line conversion may ever happen.
+* -text
+*.gz binary
+*.pdf binary

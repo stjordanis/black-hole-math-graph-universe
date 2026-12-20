@@ -1,0 +1,1355 @@
+\documentclass[10pt,a4paper]{article}
+
+\providecommand{\IfDocumentMetadataTF}[2]{#2}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{listings}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,backgrounds}
+\usepackage{hyperref}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!55!black,
+  citecolor=blue!55!black,
+  urlcolor=blue!55!black,
+  pdftitle={The 1.155-Million-Node Black-Hole Math Graph Universe: Deep RH/GRH/Zeta Proof-Dependency Architecture, Cross-Domain Invisible Bridges, and Adversarial Epistemic Auditing},
+  pdfauthor={Stylianos Iordanis (National Technical University of Athens, NTUA; ORCID 0000-0002-1217-5591)}
+}
+
+\makeatletter
+\g@addto@macro{\UrlBreaks}{\UrlOrds}
+\g@addto@macro{\UrlBreaks}{\do\_\do\:\do\-\do\.\do\/\do\,\do\(}
+\Urlmuskip=0mu plus 1mu\relax
+\makeatother
+
+\newtheorem{definition}{Definition}[section]
+\newtheorem{proposition}{Proposition}[section]
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{remark}{Remark}[section]
+
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\F}{\mathbb{F}}
+\newcommand{\code}[1]{\nolinkurl{#1}}
+\newcommand{\JS}{\textsf{PrivSolver}}
+\newcommand{\tier}[1]{\textbf{Tier~#1}}
+\pdfstringdefDisableCommands{\def\code#1{#1}\def\JS{PrivSolver}\def\tier#1{Tier #1}}
+
+\lstset{
+  basicstyle=\ttfamily\scriptsize,
+  breaklines=true,
+  breakatwhitespace=false,
+  frame=single,
+  rulecolor=\color{black!30},
+  backgroundcolor=\color{black!3},
+  xleftmargin=4pt,
+  xrightmargin=4pt,
+  aboveskip=6pt,
+  belowskip=6pt,
+  columns=fullflexible
+}
+
+\emergencystretch=3.5em
+\setlist{itemsep=2pt,topsep=4pt,parsep=1pt}
+
+\title{\textbf{The 1.155-Million-Node Black-Hole Math Graph Universe:\\
+Deep RH/GRH/Zeta Proof-Dependency Architecture, Cross-Domain Invisible Bridges,\\
+and Adversarial Epistemic Auditing}}
+
+\author{Stylianos Iordanis\\
+\small National Technical University of Athens (NTUA)\\
+\small ORCID: \href{https://orcid.org/0000-0002-1217-5591}{0000-0002-1217-5591}\\
+\small \href{mailto:stjordanis@mail.ntua.gr}{stjordanis@mail.ntua.gr}}
+
+\date{December 12, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Between 2024 and December 2026, formal proof assistants and AI-assisted mathematical discovery systems underwent a quantitative phase transition: millions of lines of Lean~4 code, hundreds of AI-authored preprints, and tens of thousands of autoformalized research papers entered public repositories. Without fail-closed epistemic governance and declaration-level structural indexing, however, automated mathematical knowledge management (MKM) and solver-routing infrastructures are exposed to four severe failure modes: statements-only releases misclassified as proofs, hidden external axioms or prose-vs.-formal translation drift, dishonest solver branding, and graph-injection or deductive Datalog pollution. This manuscript presents an end-to-end systems, MKM, and adversarial-auditing architecture deployed live on December~12, 2026 across four coupled contributions.
+
+First, we formalize and verify a zero-trust security and epistemic governance stack (\code{SEC-INV-01..03}, the 4-Tier Proof \& Witness Standard \code{MATH-INV-01..04}, \code{AUD-INV-01..03}, and \code{PLAN-INV-01..02}) enforcing a strict dual-tier database boundary between a native \code{pymgclient} Memgraph Warm Tier (\code{bolt://127.0.0.1:7687}) and a JanusGraph/Apache Cassandra Cold Tier (with Neo4j banned repository-wide). An adversarial workspace audit closed $5$ Critical, $5$ High, and $2$ Medium defects across $21$ files, quarantined $21$ legacy vacuous or uncompilable \code{.lean} files with SHA-256 manifests, locked down MKG 8-verb endpoint-closure safety ($20{,}990/20{,}990$ valid intra-subgraph edges, $0$ dangling, $0$-byte raw Datalog \code{.facts}), and reconciled live December~12, 2026 epistemic state-of-the-art across RH/GRH (machine-checked vs.\ human comprehension \& Clay 2-year rule), K\"othe's disproof (\tier{1}), the strictly open $abc$ conjecture ($41/41$ \code{sorry} in Alp\"oge's Dec~7 statements-only drop), the Unique Games Conjecture (claimed/active audit), Hadamard orders $<2000$ (Aug~2026 announcement), $10$ live Erd\H{o}s status syncs, and $C_{1a}$ SOTA progressions.
+
+Second, we engineer and scale the unified \textbf{Black-Hole Math Graph Universe} across three epochs ($225{,}086 \to 528{,}601 \to \mathbf{1{,}155{,}919}$ vertices and $281{,}510 \to 654{,}935 \to \mathbf{2{,}826{,}860}$ relationships across $56$ $O(1)$ indexes) inside just \textbf{$1.72\,\mathrm{GiB}$ Memgraph RSS} ($3.30\,\mathrm{GiB}$ disk snapshot in $32.24\,\mathrm{s}$). Crossing the one-million-theorem threshold, the live graph unites \textbf{$1{,}064{,}474$ \code{:FormalTheorem} nodes} spanning \textbf{$11$ distinct proof assistants ($14$ formal prover/library ecosystems)} with \textbf{$7{,}130$ \code{:OpenProblem} nodes} across \textbf{$178$ \code{:Corpus} sources}---incorporating $55$ newly harvested December~2026 corpora ($37$ cloned repositories / $328{,}408$ Lean~4 declarations plus $18$ primary archives covering Kourovka~21st ed., Kirby, GDM Dec~12, MIPLIB~2017 v26, \code{teorth/optimizationproblems}, IQOQI, Grassl, Ben Green $100/100$, West, QAPLIB, FrontierMath, and $18$ \code{AxiomMath/*} repos)---tightly coupled to sovereign \textbf{\JS{} v62} (commit \code{f7815697}, $93$ engine cards / $77$ working engines, VIPR~1.1, \code{lrat-check-strict} STRICT~1--8, exact-SDP routine).
+
+Third, we perform $100\%$ structural extraction of all \textbf{$12$ RH/GRH/Riemann Zeta corpora} ($18{,}566$ RH/GRH/Zeta modules; $18{,}589$ total \code{:ProofModule} nodes including $23$ Wave-9 Lean~4.33.1 modules; $39{,}761$ \code{MODULE_IMPORTS}, $276{,}572$ declarations, and all \textbf{$1{,}205{,}965$ \code{REFERENCES_DECLARATION} edges}, $18$ \code{:ProofStage}, $16$ \code{:ProofTechnique}, $11$ verified arXiv papers), isolating the exact $27$-edge, $3$-axiom transitive dependency cone of \code{AxiomMath/erh-totally-real}, materializing \textbf{Layer~A} ($21$ classical conditional implication groups / $83$ verified edges with explicit non-implication guardrails for Binary Goldbach, Legendre, and Elliott--Halberstam) and \textbf{Layer~B} ($16$ technique-transfer bridges / $90$ edges), and contributing \textbf{$5$ locally kernel-compiled Lean~4.33.1 quantitative RH/GRH/ANT bridge modules} ($3{,}295$ lines, $102$ theorems/lemmas [$68$ theorems, $34$ lemmas], $68$ \code{\#print axioms}-clean results, $0$ \code{sorry}).
+
+Fourth, live multi-hop querying over the $1.155\mathrm{M}$-node graph surfaces \textbf{$25$ previously invisible cross-domain bridge families} ($84$ materialized \code{DISCOVERED_INVISIBLE_BRIDGE} edges, strictly \tier{3}) connecting deep Lean~4 formal libraries (\code{BandMatrixQUE}, \code{erh-totally-real}, \code{grh-lean}, \code{Zeta23}, \code{AreaLaw2D}, \code{equational_theories}, \code{AxiomMath/MMP}) and \JS{} directly to open problems across mathematical physics, quantum information, additive combinatorics, group theory, discrete geometry, and $4$-manifold topology---closing the loop with $12$ Wave-9 breakthroughs and $49$ receipted locally kernel-verified Lean~4.33.1 modules ($39$ ingested through the \code{20:44 UTC} Memgraph sync plus $10$ post-sync Wave-10A Miner~D modules; $10$ additional Miner~C modules compiled pending final receipt) across our six-paper programme.
+\end{abstract}
+
+\begin{center}
+\fbox{\begin{minipage}{0.95\linewidth}\small
+\emph{Public Edition.} This public edition omits names and internals of private, non-released solver tooling; all graph statistics, audits and epistemic tier labels are unchanged from the internal edition. Throughout, \textsf{PrivSolver} denotes the private (non-released) exact-optimization stack; internal module, script and identifier names that embedded private tool names are replaced by neutral generic descriptions.
+\end{minipage}}
+\end{center}
+
+\noindent\textbf{MSC 2020:} 03B35, 68V15, 68T30, 11M26, 90C11.\\
+\textbf{Keywords:} Mathematical Knowledge Management, Memgraph, Lean~4, Riemann Hypothesis Proof Graph, Adversarial Epistemic Auditing, Cross-Domain Proof Transfer, \JS{}, Certified Optimization.\\
+\textbf{Epistemic Governance Notice (\code{MATH-INV-01}):} All multi-hop cross-domain bridges (\code{DISCOVERED_INVISIBLE_BRIDGE}, Layer~B \code{RH_TECHNIQUE_TRANSFERS_TO}, and Layer-F convergence rankings) are stamped strictly \emph{\tier{3} Feasible Candidate} structural hypotheses rather than proofs. No open Millennium or Clay conjecture is claimed solved by this workspace; every first-party Lean~4.33.1 module and \JS{} certificate reported herein is strictly scoped to its machine-checked \tier{1} or \tier{2} statement with cryptographic SHA-256 and \code{\#print axioms} receipts (Appendices~\ref{app:rhgrh} and~\ref{app:repro}).
+
+\vspace{4pt}
+{\small\tableofcontents}
+\clearpage
+
+% ==============================================================================
+\section{Introduction: Epistemic Governance and Knowledge Architecture at the Million-Theorem Scale}
+\label{sec:intro}
+% ==============================================================================
+
+Mathematics is experiencing an unprecedented structural transformation. By December~2026, interactive theorem provers---most visibly Lean~4 and Mathlib alongside mature foundations in HOL~Light, Mizar, Metamath, Coq/Rocq, ACL2, Isabelle/HOL, Agda, Metamath~Zero, and Dedukti/Lambdapi---have converged with frontier reasoning models and neuro-symbolic provers to generate formal libraries whose scale exceeds any individual mathematician's manual reading capacity. Public repositories surpassing half a million lines of Lean~4 code now house formalizations of classical twentieth- and twenty-first-century milestones (Fermat's Last Theorem, Deligne's proof of the Ramanujan--Petersson conjecture, Faltings' theorem, the Minimal Model Program in dimension $\le 4$, and the Weil conjectures) alongside purported resolutions of landmark open problems (K\"othe's conjecture, Dirichlet's Generalized Riemann Hypothesis, the Unique Games Conjecture, and forced 3D Navier--Stokes blowup). Simultaneously, mass autoformalization pipelines such as Google DeepMind's \code{formal-papers}/\code{PaperLib} have released $24{,}807$ autoformalized arXiv papers totaling $189.98$ million lines of Lean~4.
+
+This explosion poses a sharp twin challenge for mathematical knowledge management (MKM) and autonomous theorem-proving or solver-routing infrastructure:
+
+\begin{enumerate}
+  \item \textbf{The Epistemic Integrity Challenge:} Naive ingestion scripts conflate ``zero \code{sorry} in a repository'' or ``AI preprint posted'' with ``open conjecture resolved.'' Across live 2024--2026 corpora, four concrete failure modes repeatedly corrupt downstream reasoning if left unchecked:
+  \begin{itemize}
+    \item \emph{Statement-vs.-Proof Conflation:} Comparator specification headers (\code{Challenge.lean}) or statements-only archives (such as Levent Alp\"oge's December~7, 2026 drop, in which $41/41 = 100\%$ of files end in \code{:= sorry}) are silently ingested as proved theorems by lexical scrapers.
+    \item \emph{Hidden Axiom \& Translation Drift:} Zero-\code{sorry} Lean~4 codebases may still rely on unproved external literature axioms (e.g., \code{AxiomMath/erh-totally-real}'s $3$ axioms in \code{external.lean}) or private \code{@[megatheorem]} axioms ($214$ papers / $271$ axioms in \code{PaperLib}). Equally critically, Bastounis, Circelli, and Hansen~\cite{Bastounis2026} demonstrated on forced 3D Navier--Stokes that kernel acceptance of a Lean~4 term does \emph{not} certify its accompanying natural-language manuscript, while $18{,}284$ \code{is_disproof=1} notes in \code{PaperLib} predominantly capture AI autoformalization drift rather than mathematical refutations of published papers.
+    \item \emph{Metric Inflation and Dishonest Solver Branding:} Automated pipelines routinely mislabel stochastic local searches, static reference tables, or uncertified float64 interior-point outputs as ``CP-SAT,'' ``SMT proofs,'' or ``exact bounds,'' even when float64 ill-conditioning emits outright false optima (as our exact-rational \JS{} audit caught in $5$ MOSEK~11.2.9 kissing-number relaxations).
+    \item \emph{Security Regressions and Deductive Graph Pollution:} Exposing live property graphs through string-interpolated HTTP-to-Cypher endpoints, leaking raw unverified edges into deductive Souffl\'e Datalog fact tables, or permitting canonical problem ID collisions silently invalidates logical inference and compromises local infrastructure.
+  \end{itemize}
+  \item \textbf{The Deep-Structure Visibility Challenge:} Even after epistemic sanitization, indexing only top-level theorem statements leaves the highest-value mathematical machinery buried. Inside massive Lean~4 developments such as \code{grh-lean} ($33{,}520$ declarations), \code{erh-totally-real} ($49{,}498$ declarations), \code{BandMatrixQUE} ($59{,}412$ decls.), and \code{AxiomMath/MMP} ($74{,}275$ decls.) sit thousands of sorry-free internal lemmas---Behrend/Shapira $3$-AP-free constructions, finite normalized tight frames, Okounkov Pieri-cone polytope bounds, \code{decide}-checked $N=256$ near-CUE spectral ceilings, Approximate Ground State Projection (AGSP) spectral-gap bounds, and integral Brumer--Stark unit adapters---whose applicability to open problems in entirely different Mathematical Subject Classification (MSC) divisions remains invisible unless full declaration-level dependency graphs are unified with open-problem catalogs and exact optimization solvers.
+\end{enumerate}
+
+\subsection{Architectural Contributions and Structure of This Manuscript}
+
+This paper documents the complete architecture, mathematical extraction, adversarial audit, and live empirical validation carried out across Waves~1--10A (concluding December~12, 2026):
+\begin{enumerate}
+  \item \textbf{Adversarial Security \& Epistemic Governance (Section~\ref{sec:governance}):} Formal specification of the 4-Tier Proof \& Witness Standard (\code{MATH-INV-01..04}), zero-trust invariants (\code{SEC-INV-01..03}), auditor non-blinding (\code{AUD-INV-01..03}), dual-tier Memgraph/Cassandra boundary (\code{PLAN-INV-01..02}), MKG 8-verb endpoint-closure safety ($20{,}990/20{,}990$ valid edges, $0$ dangling, $0$-byte raw Datalog \code{.facts}), remediation of all $12$ workspace defects (\code{C1}--\code{C5}, \code{H1}--\code{H5}, \code{M1}--\code{M2}), quarantine of $21$ legacy vacuous \code{.lean} files, and live December~12, 2026 SOTA reconciliation across external AI math corpora and open-problem frontiers.
+  \item \textbf{The 1.155-Million-Node Black-Hole Math Graph Universe (Section~\ref{sec:universe}):} Three-epoch scaling ($225{,}086 \to 528{,}601 \to \mathbf{1{,}155{,}919}$ vertices; $281{,}510 \to 654{,}935 \to \mathbf{2{,}826{,}860}$ edges; $56$ indexes) inside \textbf{$1.72\,\mathrm{GiB}$ RSS}, encompassing \textbf{$1{,}064{,}474$ \code{:FormalTheorem}} nodes across $11$ distinct proof assistants ($14$ formal prover/library ecosystems), \textbf{$7{,}130$ \code{:OpenProblem}} nodes across $178$ \code{:Corpus} sources ($+55$ Wave-9 corpora / $+3{,}451$ open problems), sovereign \textbf{\JS{} v62} ($93$ cards / $77$ working engines, VIPR~1.1, \code{lrat-check-strict} STRICT~1--8, exact-SDP routine), Layer-F Top~$25$ convergence rankings, and $12$ Wave-9 breakthroughs.
+  \item \textbf{Complete RH/GRH/Zeta Proof-Dependency Architecture \& Lean~4.33.1 Bridges (Section~\ref{sec:rhgrh}):} $100\%$ structural extraction of all $12$ RH/GRH/Zeta corpora ($18{,}566$ modules, $39{,}761$ imports, $276{,}572$ declarations, $1{,}205{,}965$ reference edges, $18$ proof stages, $16$ proof techniques, $11$ verified arXiv papers), exact $27$-edge $3$-axiom cone of \code{erh-totally-real}, Layer~A ($21$ classical implication groups / $83$ edges with explicit non-implication guardrails), Layer~B ($16$ transfer bridges / $90$ edges), and our $5$ first-party locally kernel-compiled Lean~4.33.1 quantitative RH/GRH/ANT bridge modules ($3{,}295$ lines, $102$ theorems/lemmas [$68$ theorems, $34$ lemmas], $68$ \code{\#print axioms}-clean results).
+  \item \textbf{25 Newly Discovered Cross-Domain Invisible Bridge Families (Section~\ref{sec:bridges}):} Live multi-hop discovery of $25$ cross-domain bridge families ($84$ materialized \code{DISCOVERED_INVISIBLE_BRIDGE} edges, strictly \tier{3}) with sorry-free Lean~4 witness declarations and closed-loop validation across companion Papers~1--3, 5, and~6.
+  \item \textbf{Complete Technical Appendices (Appendices~\ref{app:census}--\ref{app:repro}) \& Governance Outlook (Section~\ref{sec:conclusions}):} Full $178$-corpus \& $11$-prover ($14$-ecosystem) census, full $12$-corpus RH/GRH/Zeta extraction \& $3$-axiom cone ledger, complete Layer-A/B \& $25$-bridge catalogs, live Wave-10A Memgraph telemetry, reproducible read-only audit commands, open backlog (\code{B1}--\code{B7}), and a $15$-artifact system SHA-256 reproducibility manifest (plus $8$ Lean~4.33.1 SHA-256 receipts in Appendix~\ref{app:rhgrh}; $23$ verified artifacts total)~\cite{WorkspaceReceipts2026}.
+\end{enumerate}
+
+% ==============================================================================
+\section{Adversarial Security, Epistemic Governance, and Live December~2026 SOTA Auditing}
+\label{sec:governance}
+% ==============================================================================
+
+\subsection{The Immutable Invariant Stack (\texorpdfstring{\code{SEC-INV}, \code{MATH-INV}, \code{AUD-INV}, \code{PLAN-INV}}{SEC-INV, MATH-INV, AUD-INV, PLAN-INV})}
+
+Every ingestion script, query service, solver wrapper, autonomous watchdog, and formal proof module in the workspace is governed by twelve mandatory invariants codified in \code{AGENTS.md} and continuously enforced by \code{scripts/verify_project_invariants.py}:
+\begin{itemize}
+  \item \textbf{Zero-Trust Security Invariants (\code{SEC-INV-01..03}):} \code{SEC-INV-01} unconditionally prohibits \code{eval()}, \code{exec()}, \code{compile()}, \code{pickle.loads()}, \code{marshal}, and \code{shelve} on dynamic strings or untrusted inputs, noting that \code{eval(..., \{"\_\_builtins\_\_": None\})} is trivially escapable via Python object-graph introspection; all expression evaluation must use \code{safe_eval_z3()} or an immutable AST node whitelist. \code{SEC-INV-02} enforces canonical path confinement via \code{Path(p).resolve().is_relative_to(ALLOWED_ROOT)}, strict file-extension whitelisting, a $1\,\mathrm{MiB}$ POST payload ceiling, and absolute blocking of credential/secret files. \code{SEC-INV-03} prohibits \code{shell=True} with interpolated variables, requires structured argument lists for process control, and mandates $100\%$ parameterized \code{pymgclient} \code{\$param}/\code{\$batch} Cypher bindings.
+  \item \textbf{Epistemic \& Mathematical Ground-Truth Invariants (\code{MATH-INV-01..04}):} \code{MATH-INV-01} enforces the immutable four-tier proof and witness classification (Definition~\ref{def:4tier}). \code{MATH-INV-02} prohibits vacuous predicates (\code{:= true}), constant scalar \code{linarith}/\code{omega} checks masquerading as continuum conjectures, boolean-contradiction proxies (\code{false = true -> False}), and raw \code{: Prop := by ring/decide/nlinarith} Lean targets, while enforcing comment- and string-aware scanning for \code{sorry}, \code{admit}, \code{sorryAx}, \code{native_decide}, and custom \code{axiom}s. \code{MATH-INV-03} enforces honest algorithmic branding across all numerical and combinatorial solvers. \code{MATH-INV-04} mandates arbitrary-precision \code{BigInt}/\code{isqrt} arithmetic, entry uniqueness in Diophantine sieves, and certified Miller--Rabin plus Pollard's rho factorization rather than truncated trial division.
+  \item \textbf{Observer, Portability, and Planning Invariants (\code{AUD-INV-01..03}, \code{PLAN-INV-01..02}):} \code{AUD-INV-01} bans observer blinding: every continuous audit daemon must execute a full recursive cold-start scan over all existing artifacts rather than marking pre-existing files ``seen.'' \code{AUD-INV-02} strictly segregates self-test harnesses from discovery ledgers and breakthrough counts. \code{AUD-INV-03} mandates cross-platform portability via \code{Path(__file__).resolve()}. \code{PLAN-INV-01} enforces a three-stage pre-presentation audit (Existence, Feasibility, Regression) on every plan or claim. \code{PLAN-INV-02} enforces the dual-tier Memgraph/Cassandra boundary and bans Neo4j repository-wide.
+\end{itemize}
+
+\begin{definition}[The \code{MATH-INV-01} 4-Tier Proof and Witness Classification Standard]
+\label{def:4tier}
+Every mathematical artifact, solver certificate, graph edge, or external corpus in the Black-Hole Math Graph Universe is assigned exactly one epistemic tier:
+\begin{enumerate}[label=\textbf{Tier \arabic*:},leftmargin=4.2em]
+  \item \textbf{Certified General Proof.} Fully formalized and machine-checked in Lean~4, Isabelle, Coq/Rocq, or an equivalent LCF-kernel proof assistant with $0$ proof \code{sorry}s, $0$ custom axioms (standard foundational axioms \code{[propext, Classical.choice, Quot.sound]} only), and audited semantic fidelity to the open conjecture statement. Where an external third-party Lean~4 artifact passes static zero-\code{sorry}/zero-axiom verification and upstream Comparator/NanoDa CI but awaits human mathematical comprehension or local kernel replay, it is tagged \textbf{Tier~1*} with explicit caveats.
+  \item \textbf{Certified Structural Lemma / Finite Decidable Instance / Conditional Formalization.} Machine-checked structural sub-cases, exact equivalences, finite witnesses or refutations certified by zero-shared-code verifiers (VIPR~1.1, strict RUP-only LRAT via \code{lrat-check-strict}, exact \code{Rational\{BigInt\}} $LDL^\top$ SDP certificates via \JS{} exact-SDP routine, outward-rounded high-precision interval arithmetic, exact integer NTT+CRT/GMP), or formalizations conditional on explicitly enumerated external literature axioms (e.g., \code{AxiomMath/erh-totally-real}).
+  \item \textbf{Feasible Numerical Candidate / Heuristic / Specification-Only.} Empirical vectors or configurations with non-zero residual error (e.g., PINNs, stochastic local search, Costas-32 $19$-collision basin), unformalized preprints pending peer review, statements-only Lean archives (\code{:= sorry}), and graph-predicted cross-domain transfer hypotheses (\code{DISCOVERED_INVISIBLE_BRIDGE}, \code{RH_TECHNIQUE_TRANSFERS_TO}).
+  \item \textbf{Rejected / Retracted / Vacuous / Tautological Artifact.} Formally withdrawn manuscripts, vacuous or uncompilable Lean scaffolds, float64 solver false optima caught by exact arithmetic, and cleanly retired externally settled targets.
+\end{enumerate}
+\end{definition}
+
+\subsection{Dual-Tier Database Boundary and MKG 8-Verb Endpoint-Closure Safety}
+
+Enforcing \code{PLAN-INV-02}, the knowledge infrastructure maintains a strict dual-tier storage boundary with Neo4j banned repository-wide ($0$ \code{neo4j} imports audited across all $308$ production Python files), with formal endpoint-closure and query-injection guarantees stated in Proposition~\ref{prop:mkg-sec}:
+\begin{itemize}
+  \item \textbf{Warm Tier (Memgraph, \code{bolt://127.0.0.1:7687}):} In-memory property graph accessed exclusively via native \code{pymgclient} (\code{mgclient}) with parameterized \code{UNWIND \$batch} transactions, live RSS monitoring against a hard $5{,}600\,\mathrm{MiB}$ ($<6\,\mathrm{GiB}$) guard cap, and explicit snapshot persistence via \code{CREATE SNAPSHOT;}.
+  \item \textbf{Cold Tier (JanusGraph + Apache Cassandra, ports \code{8182}/\code{9042}):} Durable archival tier coupled to an append-only JSONL mutation journal (\code{outputs/cassandra_journal/graph_mutations.jsonl}) capturing every Wave-10A ingestion transaction and provenance summary for reproducible recovery.
+\end{itemize}
+
+\begin{proposition}[MKG 8-Verb Endpoint-Closure and Parameterized Query Immunity]
+\label{prop:mkg-sec}
+Let $\mathcal{K}$ denote the $11$ keystone node labels exported by \code{mkg_export_pipeline.py}:
+\begin{align*}
+\mathcal{K} = \{\, &\text{\texttt{\small :OpenProblem}},\; \text{\texttt{\small :CertifiedLemma}},\; \text{\texttt{\small :FormalConjecture}},\; \text{\texttt{\small :CanonicalConcept}},\\
+&\text{\texttt{\small :SolverParadigm}},\; \text{\texttt{\small :Obstruction}},\; \text{\texttt{\small :ProofSchema}},\; \text{\texttt{\small :CounterexampleWitness}},\\
+&\text{\texttt{\small :Domain}},\; \text{\texttt{\small :Tactic}},\; \text{\texttt{\small :FormalTheorem}}\,\},
+\end{align*}
+and let $\mathcal{E}_{\mathrm{MKG}}$ be the $8$ protected MKG edge verbs:
+\begin{align*}
+\mathcal{E}_{\mathrm{MKG}} = \{\, &\text{\texttt{\small CITES\_LEMMA}},\; \text{\texttt{\small ISOMORPHIC\_TO}},\; \text{\texttt{\small CROSS\_PROBLEM\_ISOMORPHISM}},\\
+&\text{\texttt{\small SOLVABLE\_VIA\_PARADIGM}},\; \text{\texttt{\small HAS\_CERTIFIED\_LEMMA}},\; \text{\texttt{\small FACES\_OBSTRUCTION}},\\
+&\text{\texttt{\small CROSS\_DISCIPLINARY\_HOMOLOGY}},\; \text{\texttt{\small DEDUCTIVELY\_EXTENDS}}\,\}.
+\end{align*}
+In the post-Wave-10A system:
+\begin{enumerate}
+  \item \textbf{Zero MKG Endpoint Leakage:} Every Wave-10A edge verb $v$ passes \code{assert_safe_edge_verb(v)} verifying $v \in \mathcal{E}_{\mathrm{W10}}$ with $\mathcal{E}_{\mathrm{W10}} \cap \mathcal{E}_{\mathrm{MKG}} = \emptyset$ ($18$ registered non-MKG verbs). Consequently, the count of edges $e \in \mathcal{E}_{\mathrm{MKG}}$ incident to vertices outside $\mathcal{K}$ is strictly invariant across ingestion (\code{before = 12}, \code{after = 12}, \code{delta = 0}), and \code{test_mkg_export_integrity.py} verifies $12{,}549$ exported nodes, $20{,}990/20{,}990$ valid intra-subgraph edges ($0$ dangling), $33{,}563$ Prolog lines, and $0$ specialized Datalog clauses (all $3$ Souffl\'e \code{.facts} files $= 0\,\mathrm{B}$).
+  \item \textbf{Cypher Injection \& DoS Immunity:} Across \code{graph_universe_engine.py} and \code{math_graph_premise_engine.py}, every query string is a static immutable constant paired with \code{pymgclient} \code{\$param} bindings, variable-length path bounds are dispatched through the immutable 5-entry dictionary \code{_INFERENTIAL_PATH_QUERIES} ($d \in \{1,\dots,5\}$), and all result limits are clamped to $[1,200]$ (rejecting \code{bool} and non-integer inputs), while Mission Control enforces a $1\,\mathrm{MiB}$ POST cap (\code{400}/\code{413}) and structured \code{psutil}/\code{taskkill}/\code{wsl.exe} PID control.
+\end{enumerate}
+\end{proposition}
+
+\subsection{Workspace Adversarial Audit (\texorpdfstring{\code{C1}--\code{C5}, \code{H1}--\code{H5}, \code{M1}--\code{M2}}{C1-C5, H1-H5, M1-M2}) and Quarantine of 21 Legacy Lean Files}
+
+On December~12, 2026 (Waves~1--3; \code{docs/ADVERSARIAL_PROJECT_AUDIT_20261212.md}), a full workspace adversarial audit identified \textbf{$5$ Critical (\code{C1}--\code{C5}), $5$ High (\code{H1}--\code{H5}), and $2$ Medium (\code{M1}--\code{M2})} defects, all remediated fail-closed across $21$ files and independently verified on disk (Table~\ref{tab:audit-remediation}).
+
+\begin{table}[htbp]
+\centering
+\caption{Verified fail-closed remediation ledger of all Critical (\code{C1}--\code{C5}), High (\code{H1}--\code{H5}), and Medium (\code{M1}--\code{M2}) workspace defects audited on December~12, 2026.}
+\label{tab:audit-remediation}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{0.7cm}L{1.65cm}L{6.25cm}L{7.2cm}@{}}
+\toprule
+ID & Invariant & Pre-Remediation Defect (Wave 1 Discovery) & Verified Fail-Closed Remediation (Waves 2--3) \\
+\midrule
+C1 & \code{SEC-INV-03} & Live HTTP-to-Cypher f-string injection (\code{.replace("'", "\\'")}) and unbounded depth/limit DoS in \code{graph_universe_engine.py} and \code{math_graph_premise_engine.py}. & $100\%$ native \code{pymgclient} \code{\$param} bindings; immutable static depth dictionary (\code{_INFERENTIAL_PATH_QUERIES}, $1..5$); strict \code{_clamp_limit} ($1..200$); $22/22$ hostile-payload security tests PASS. \\
+C2 & \code{MATH-INV-01} & \code{mkg_export_pipeline.py} leaked $19{,}913$ unverified Memgraph edges into Souffl\'e Datalog \code{.facts} tables. & Disabled raw Datalog export; truncated all $3$ \code{.facts} files to $0\,\mathrm{B}$; verified $12{,}549$ nodes, $20{,}990/20{,}990$ valid edges ($0$ dangling), $33{,}563$ Prolog lines, $0$ specialized clauses. \\
+C3 & \code{MATH-INV-02} & $21$ vacuous/uncompilable/trivial \code{.lean} files active in \code{formal_math/}; unflagged custom \code{axiom} in \code{Hadamard.lean}; regex-only watchdog; HTTP \code{is_subgoal=False} Tier~1 loophole. & Quarantined $21/21$ files to \code{outputs/quarantine/lean_20261212/} with SHA-256 manifest ($0/21$ left); flagged \code{Hadamard.lean:54}; watchdog mandates \code{.cert.json} sidecars ($0/29$ certified); HTTP verifier enforces \code{tier1_refused=true}. \\
+C4 & \code{SEC-INV-02} & Legacy untrusted \code{scaffold_verification_ledger.json} ($93$ unverified \code{VERIFIED_0_SORRIES}) served directly by Mission Control API. & Stamped legacy ledger quarantined; rerouted \code{/api/cross_prover/scaffold_ledger} strictly to \code{audited_scaffold_verification_ledger.json} ($10/10$ \code{BLOCKED}, $0$ verified). \\
+C5 & \code{MATH-INV-01} \code{SEC-INV-03} & $8$ catastrophic OpenAI-to-\code{PROB-*} ID collisions (Table~\ref{tab:oai-collisions}), \code{solved=true}, $3$ Oct~7 withdrawals omitted, unparameterized WSL Cypher. & Replaced with $13$ canonical \code{PROBLEM_MAPPINGS} + fail-closed \code{FORBIDDEN_COLLISION_IDS} guard; stamped \code{BT-OPENAI-MATH-2026.solved=false}; ingested $3$ withdrawals \code{OAI-WITHDRAWN-01..03} as \tier{4}; $2{,}944$ parameterized native \code{pymgclient} statements. \\
+H1 & \code{AUD-INV-01} & CI harness exempted \code{Synthesized/}; non-recursive audit daemon spammed duplicate alerts on restart. & Comment-stripped recursive audit over $308$ Python and $70$ Lean~4 files (post-Wave-10A) with $0$ violations ($1$ tracked axiom warning); SHA-256 alert dedup + Costas \tier{3} guard. \\
+H2 & \code{MATH-INV-03} & $6$ Julia scripts branded static lookup tables, textbook polynomial checks, and random swaps/SA as ``CP-SAT''/``SMT''. & Rebranded all $6$ scripts honestly (\code{StaticReferenceTable_Unimplemented}, \code{StochasticLocalSearch_Heuristic}, \code{Multistart Projected Gradient Descent}). \\
+H3 & \code{MATH-INV-04} & \code{Float64} square tests \& missing $8$-line sums in Euler magic square; incomplete factoring risked composite-as-prime radical undercounts in ABC hunt. & Exact \code{BigInt}/\code{isqrt} + $9$-entry uniqueness + all $8$ magic lines in \code{euler_magic_square_search.jl}; fail-closed $12$-base Miller--Rabin ($<3.317\times 10^{24}$ deterministic) + Pollard's rho + product reconstruction in the ABC-hunt script. \\
+H4 & \code{SEC-INV-02/03} & Unbounded POST bodies; shell-interpolated \code{Stop-Process}/\code{kill -9 \{pid\}}; hardcoded drive-mount paths in \code{mission_control_server.py}. & Enforced $1\,\mathrm{MiB}$ \code{MAX_POST_BODY_BYTES} (\code{400}/\code{413}), \code{_validate_pid} + structured \code{psutil}/\code{taskkill}/\code{wsl.exe -e kill -9}, portable \code{_to_wsl_path()}. \\
+H5 & \code{AUD-INV-02} & Legacy inflated census JSON (\code{2026-10-09}) and misleading \code{verified_predictions/} directory name. & Documented as archived historical logs; strictly excluded from live certified metrics. \\
+M1--2 & \code{AUD-INV-02/03} & \code{test_autonomous_discovery_audit.py} mutated live production ledgers; WSL LXSS \code{memgraph_lab} symlink broke Windows \code{pytest}. & Isolated test runs into \code{tempfile.TemporaryDirectory()} with \code{mtime_ns} invariance checks; added \code{pytest.ini} \code{norecursedirs}. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Quarantine of 21 Legacy Vacuous and Broken Lean~4 Files (\code{C3}).}
+All $21$ violating \code{.lean} files were physically moved from \code{formal_math/} into \code{outputs/quarantine/lean_20261212/} with SHA-256 digests recorded in \code{quarantine_manifest.json} (\code{verified_no_FormalMath_lean_imports_broken: true}; $0/21$ remaining): (i)~$3$ \code{MATH-INV-02_VACUOUS_PROP_TYPE} files (\code{: Prop := by ring/nlinarith}); (ii)~$7$ \code{BROKEN_UNCOMPILABLE_LEAN} files (raw Isabelle \code{\\<Prod>} syntax, unbound identifiers, or \code{ring}/\code{norm_num} on divisibility); (iii)~$5$ \code{MATH-INV-02_SUBSTITUTED_TRIVIAL_SCAFFOLD} files (including four HOL~Light/Metamath gap placeholders proving \code{(n : Nat) (h : n >= 1) : n >= 0 := by omega/aesop} and \code{BSDEllipticRankBound.lean} proving \code{(r : Nat) : r >= 0 := by omega} under a Birch--Swinnerton-Dyer filename); (iv)~$1$ \code{STRAY_ROOT_TEST_AND_TRIVIAL_SCAFFOLD} file; and (v)~$5$ leaked ephemeral worker \code{*_test.lean} files ($3$ root + $2$ synthesized). Simultaneously, \code{Hadamard.lean} received a prominent 13-line \tier{3} disclaimer above its tracked \code{axiom paf_energy_zero_implies_williamson_condition} (line~54), \code{autonomous_breakthrough_watchdog.py} was hardened to require SHA-256-bound kernel \code{.cert.json} sidecars ($0/29$ unverified legacy synthesized files now certified), and \code{lean_interactive_verifier.py} + HTTP \code{verify_lean} unconditionally refuse \tier{1} promotion (\code{tier1_refused: true}).
+
+\paragraph{Resolution of 8 Catastrophic OpenAI-to-\code{PROB-*} ID Collisions and 3 Oct~7 Retractions (\code{C5}).}
+Table~\ref{tab:oai-collisions} details how legacy ingestion had mis-wired eight OpenAI preprint families onto completely unrelated canonical benchmark problems (e.g., wiring Birch--Swinnerton-Dyer onto Costas Array~32 and Hilbert's 10th Problem onto the Lonely Runner Conjecture!). Our remediated \code{scripts/ingest_openai_math_to_memgraph.py} replaces all $8$ collisions with $13$ canonical \code{PROBLEM_MAPPINGS}, enforces a fail-closed \code{FORBIDDEN_COLLISION_IDS} guard, stamps \code{BT-OPENAI-MATH-2026.solved = false}, and parses \code{openai-math/history.md} to ingest all \textbf{$3$ October~7, 2026 withdrawn manuscripts} (\code{OAI-WITHDRAWN-01..03}: Weil classes on split abelian eightfolds, Kuga--Satake correspondences for K3 surfaces, and rational Hodge conjecture for products of K3 surfaces, withdrawn due to a sign error in the stabilization-trace cancellation argument) explicitly as \tier{4} Retracted.
+
+\begin{table}[htbp]
+\centering
+\caption{Resolution of all $8$ catastrophic OpenAI-to-\code{PROB-*} canonical ID collisions remediated under \code{C5} (\code{scripts/ingest_openai_math_to_memgraph.py}, lines 139--170).}
+\label{tab:oai-collisions}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{1.85cm}L{4.55cm}L{3.55cm}L{5.55cm}@{}}
+\toprule
+OpenAI Family & Mathematical Topic & Colliding Legacy ID (Wrong!) & Remediated Canonical Memgraph Target(s) \\
+\midrule
+\code{OAI-FAM-002} & Full BSD from low Selmer corank & \code{PROB-02} (\emph{Costas Array 32!}) & \code{MILLENNIUM-01} (\code{PROPOSED_ADVANCE_BSD_CONJECTURE}) \\
+\code{OAI-FAM-003} & Quasi-RH \& Landau--Siegel zeros & \code{PROB-13} (\emph{Sendov Conjecture!}) & \code{MILLENNIUM-06}, \code{WIKI-11-SIEGEL-ZEROS} \\
+\code{OAI-FAM-004} & Hilbert's 10th problem over $\Q$ & \code{PROB-27} (\emph{Lonely Runner!}) & \code{WIKI-12-HILBERT-S-TENTH-PROBLEM}, \code{HILBERT-10} \\
+\code{OAI-FAM-005} & Irrationality of Catalan's constant & \code{PROB-03} (\emph{Euler $3{\times}3$ Magic Sq.!}) & \code{OPEN-CATALAN-CONSTANT}, \code{WIKI-11-EULER-S-CONSTANT} \\
+\code{OAI-FAM-006} & Goldfeld's conjecture (twists of $E/\Q$) & \code{PROB-08} (\emph{Minimal Conductor ABC!}) & \code{OPEN-GOLDFELD-CONJECTURE} \\
+\code{OAI-FAM-007} & Chowla \& corrected Elliott correlations & \code{PROB-04} (\emph{Erd\H{o}s Sidon Sets!}) & \code{OPEN-CHOWLA-ELLIOTT-CORRELATIONS} \\
+\code{OAI-FAM-008} & Deligne--Drinfeld conjecture & \code{PROB-10} (\emph{Belyi Ramification!}) & \code{OPEN-DELIGNE-DRINFELD} \\
+\code{OAI-FAM-011} & Prime factors of $p-1$ / Erd\H{o}s \#821 & \code{PROB-05} (\emph{Erd\H{o}s--Straus!}) & \code{ERDOS-0821} (\code{PROPOSED_ADDRESSES_ERDOS_TOTIENT_FIBERS}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Live December 12, 2026 Epistemic SOTA Reconciliation Across External AI Corpora}
+
+To prevent external 2024--2026 AI mathematics corpora from contaminating our \code{MATH-INV-01} certification tiers, every local external repository was scanned directly on disk via comment- and string-aware Lean~4 parsers separating \code{Challenge.lean} comparator headers from proof modules, cross-checked against arXiv audits and live December~12, 2026 open-problem registries (Table~\ref{tab:ai-corpora}).
+
+\begin{table}[htbp]
+\centering
+\caption{Live December~12, 2026 adversarial epistemic reconciliation across headline conjectures, external 2024--2026 AI math corpora, and live open-problem frontiers. Here $^*$ follows \code{teorth/optimizationproblems}'s notation for human/computer-assisted literature bounds not yet formally verified inside Lean~4.}
+\label{tab:ai-corpora}
+\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{@{}L{2.75cm}R{1.55cm}R{1.05cm}C{0.7cm}L{2.15cm}L{7.45cm}@{}}
+\toprule
+Target / External Corpus & \code{.lean} & Proof \code{sorry} & Cust.\ Ax. & \code{MATH-INV-01} Status & Verified December~12, 2026 Epistemic Findings \& Caveats \\
+\midrule
+\textbf{RH \& Dirichlet GRH}: \code{lsernau/grh-lean} (\code{72fead10}) \& \code{riemann-hypothesis} & $1{,}601$ + $829$ & $0$ ($17$ ch.) & $0$ & \textbf{\tier{1*} Machine-Checked} (pending human audit) & $0$ proof \code{sorry}, $0$ custom axioms, standard \code{[propext, Classical.choice, Quot.sound]}; Comparator/NanoDa CI + compiled-index audits~\cite{Schiller2026,Takamatsu2026}. \textbf{Caveat:} README explicitly warns \emph{``No mathematician has read it through, and no paper comes with it''}; human comprehension \& Clay 2-year rule remain strictly pending. \\
+\textbf{K\"othe's Conjecture (1930)}: \code{tadamcz/koethe} (\code{2463511e}) & $4$ ($3.3\mathrm{k}$ LOC) & $0$ ($1$ ch.) & $0$ & \textbf{\tier{1} Disproven} & GPT-6 Astra refutes Krempa's 1972 matrix form over $\overline{\F_2}$; $0$ proof \code{sorry}, $0$ custom axioms, NanoDa CI; human-checked companion papers~\cite{Koethe2026} (\code{arXiv:2609.07996}, \code{2609.15080}). \\
+\textbf{$abc$ Conjecture / Diophantine Heights}: \code{alpoge_dec2026_statements_only} + Project LANA & $41$ + $172$ & $\mathbf{41}$ ($100\%$) & $0$ & \textbf{Strictly OPEN} (\tier{3} spec-only) & Mochizuki IUTT disputed (Scholze--Stix 2018); Project LANA ($2{,}571$ decls) isolated IUT~III Cor.~3.12 compatibility bottleneck; Alp\"oge Dec~7 archive has \textbf{$41/41$ \code{sorry}s ($0$ proofs)} covering $abc$, Vojta, Szpiro, Bombieri--Lang, Zilber--Pink, ERH. Blocked from proof routing ($0$ routed). \\
+\textbf{Unique Games Conjecture}: \code{openai/math} Fam.~102 + Moshkovitz & $478$ ($187\mathrm{k}$ LOC) & $0$ & $0$ & \textbf{\tier{1*} Claimed} (active audit) & Formalizes \code{OAI.UniqueGamesTheorem.theorem11} + Max-Cut/VC hardness; companion human exposition~\cite{Moshkovitz2026} (\code{ECCC TR26-353}, Nov~29). \textbf{Caveat:} Comparator sets \code{enable_nanoda: false}; polytime encoding under active TCS review. \\
+\textbf{ERH Totally Real \& CM}: \code{AxiomMath/erh-totally-real} (\code{c578e9b1}) & $2{,}613$ ($1.33\mathrm{M}$ LOC) & $0$ & $\mathbf{3}$ & \textbf{\tier{2} Conditional} ($3$ axioms) & $2{,}609$ internal modules axiom-free, but all $7$ public ERH theorems depend transitively on $3$ external axioms in \code{external.lean:40,60,84} (\code{averagedColmez}, \code{dkswDyadicUnits}, \code{dasguptaKakde}). Non-CM number fields remain open. \\
+\textbf{Forced vs.\ Unforced 3D Navier--Stokes}: \code{NavierStokesAndEuler} & $2{,}659$ ($641\mathrm{k}$ LOC) & $0$ ($4$ ch.) & $0$ & \textbf{\tier{2} Forced Only} (Clay NS OPEN) & Proves Clay alternatives (C),(D) \textbf{with smooth forcing $f$} + unforced Euler; unforced 3D Clay NS remains strictly OPEN. Bastounis--Circelli--Hansen~\cite{Bastounis2026} (\code{arXiv:2610.08144}) document NL-vs.-Lean drift. DeepMind PINNs~\cite{DeepMindPINN2025} (\code{arXiv:2509.14185}) remain \tier{3} ($\sim 10^{-13}$ float64 residual). \\
+\textbf{OpenAI \code{openai/math}}: $376$ families / $767$ preprint dirs & $122{,}874$ (repo) & $0$ (F003, F102) & $0$ (aud.) & Mixed T1*/T3 / \textbf{T4} & $\sim 42\%$ top-line formalized ($767$ on-disk preprint dirs holding $794$ PDFs; $743$ Memgraph \code{:OpenAIManuscript} nodes; $717$ catalogued active / $719$ Oct~7 headline); F003 Landau--Siegel simplified by Banks~\cite{Banks2026}, Green, Kerr; \textbf{$3$ Oct~7 withdrawals} (stabilization-trace sign error on Weil/K3/Hodge) ingested as \tier{4}. \\
+\textbf{DeepMind \code{formal-papers} / \code{PaperLib}} (\code{6fbdced1}) & $212{,}899$ ($190\mathrm{M}$ LOC) & --- & $\mathbf{271}$ mega. & Mixed T2 / \textbf{T3 drift} & $24{,}807$ papers ($6.42\mathrm{M}$ thms): $4{,}999$ \code{standard}, $214$ \code{@[megatheorem]} ($271$ private axioms), $19{,}594$ \code{notes} incl.\ $18{,}284$ agent-reviewed \code{is_disproof=1} translation-drift flags ($0$ human verdicts). \\
+\textbf{Hadamard Orders $<2000$}: Aug~2026 Announcement & N/A & N/A & N/A & \textbf{\tier{3} Announced} (frontier shifted) & Aug~2026 AI-assisted constructions (Alp\"oge, Voinov, Reynolds-Haertle) announced for all $12$ remaining orders $<2000$ (incl.\ $668, 716, 892$). Memgraph \code{PROB-01} annotated \& linked via \code{FRONTIER_SHIFTED_TO} to \code{FRONTIER-HADAMARD-GT2000}. \\
+\textbf{Live Erd\H{o}s \& Optimization SOTA Sync} (\code{94ee21c8}, \code{b722cb9a}) & $1{,}221$ + $139$ & N/A & N/A & \textbf{Synced Live} (Dec~12, 2026) & $10$ stale \code{ERDOS-*} \code{'OPEN'} nodes synced (incl.\ \code{ERDOS-0143} \$500, \code{0014}, \code{0196} Lean-resolved; $438/1{,}221$ Erd\H{o}s now Lean-resolved, $570$ open); $48$ Kourovka~21st AI-claimed group problems (flagged by the literal \code{\\ai} macro in \code{21tkt.tex}) tagged; $C_{1a}$ Wave-7 ($1.32725$) honestly reconciled against Dec~12 Lean SOTA ($1.38$/$1.40^*$) and superseded by Wave-9 Double World Record ($701/500 = 1.402$, UB $1.502664613334416\ldots$). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Epistemic Distinction Between Kernel Acceptance and Community Comprehension.}
+A central conceptual lesson of our December~12 audit is that \emph{machine-checked kernel validity} and \emph{human mathematical settlement} are distinct epistemic stages. In the case of \code{lsernau/grh-lean} and \code{leanprover-community/riemann-hypothesis}, independent build and compiled-index dependency audits by Schiller~\cite{Schiller2026} (\code{arXiv:2611.37492}) and Takamatsu et al.~\cite{Takamatsu2026} (\code{arXiv:2611.37167}) across $>1.4\mathrm{M}$ compiled constants refuted naive text-search and trivial-predicate objections, confirming that the Lean~4.35.0 kernel accepts the target statements from standard axioms alone. Yet as \code{grh-lean/README.md} candidly warns, human comprehension, definition-fidelity review across all supporting interfaces, and the Clay Mathematics Institute's two-year refereed publication requirement remain strictly pending; hence Memgraph stamps RH/GRH explicitly as \code{MACHINE-CHECKED IN LEAN 4 (PENDING HUMAN COMPREHENSION} \& \code{CLAY 2-YEAR RULE)} rather than casually marking it ``solved.'' By contrast, K\"othe's conjecture (\code{tadamcz/koethe} + \code{arXiv:2609.07996}~\cite{Koethe2026}) has achieved both NanoDa kernel verification and concise human-checked ring-theoretic exposition (\tier{1} Disproven), whereas $abc$ remains strictly OPEN (Project LANA isolating IUT~III Cor.~3.12 and Alp\"oge's Dec~7 archive being $41/41$ \code{sorry} statements-only), and our own live $C_{1a}$ SOTA check caught and superseded our Wave-7 bound ($1.327245610$) before publication, driving the Wave-9 Double World Record ($C_{1a} \in [701/500 = 1.402,\; 1.502664613334416\ldots]$).
+
+% ==============================================================================
+\section{The 1.155-Million-Node Black-Hole Math Graph Universe and \texorpdfstring{\JS{}}{PrivSolver} Integration}
+\label{sec:universe}
+% ==============================================================================
+
+\subsection{Three-Epoch Scaling Trajectory and Memory-Disciplined Single-Writer Architecture}
+
+Scaling a live mathematical knowledge graph past one million vertices and $2.82$ million edges on a single workstation while preserving sub-millisecond indexed lookups, MKG 8-verb closure, and bounded RAM required strict single-writer engineering. Figure~\ref{fig:universe-arch} depicts the complete system architecture, and Table~\ref{tab:scaling-epochs} records the exact verified metrics across all three growth epochs.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  box/.style={draw=black!75, rounded corners=2pt, align=center, inner sep=4pt, minimum height=0.9cm},
+  ext/.style={box, fill=blue!7, text width=3.6cm},
+  gate/.style={box, fill=red!8, draw=red!60!black, text width=12.0cm, minimum height=0.75cm},
+  mg/.style={box, fill=green!8, draw=green!50!black, text width=7.5cm, minimum height=1.6cm},
+  cold/.style={box, fill=orange!10, draw=orange!60!black, text width=4.0cm, minimum height=1.6cm},
+  outbox/.style={box, fill=purple!7, draw=purple!60!black, text width=3.7cm, minimum height=1.2cm},
+  arr/.style={-{Stealth[length=2.2mm]}, thick, draw=black!70}
+]
+  \node[ext] (provers) at (-4.2, 4.2) {\textbf{11-Prover (14-Eco.) Corpora}\\178 \code{:Corpus} Sources\\$1{,}064{,}474$ \code{:FormalTheorem}\\37 Wave-9 Cloned Repos};
+  \node[ext] (rh) at (0.0, 4.2) {\textbf{12 RH/GRH/Zeta Corpora}\\$18{,}566$ Modules / $39{,}761$ Imports\\$276{,}572$ Decls / $1.206\mathrm{M}$ Refs\\18 Stages / 16 Techs / 3 Axioms};
+  \node[ext] (openp) at (4.2, 4.2) {\textbf{Canonical Open Problems}\\$7{,}130$ \code{:OpenProblem} Nodes\\19 New Collections ($+3{,}451$)\\Kourovka, Kirby, MIPLIB, Tao};
+
+  \node[gate] (audit) at (0.0, 2.6) {\textbf{Fail-Closed Epistemic \& Security Gate (\code{SEC-INV-01..03}, \code{MATH-INV-01..04}, \code{PLAN-INV-01..02})}\\
+  Comment-Stripped Lean Scan $\cdot$ 4-Tier Classification $\cdot$ 100\% Parameterized \code{pymgclient} $\cdot$ Non-MKG 8-Verb Closure Guard $\cdot$ $5.6\,\mathrm{GiB}$ RSS Cap};
+
+  \node[mg] (memgraph) at (-2.15, 0.65) {\textbf{Memgraph Warm Tier (\code{bolt://127.0.0.1:7687})}\\
+  \textbf{1,155,919 Vertices $\cdot$ 2,826,860 Relationships $\cdot$ 56 Indexes}\\
+  Live RSS: \textbf{1.72 GiB} ($1{,}761.28\,\mathrm{MiB}$) $\cdot$ Snapshot: $3.30\,\mathrm{GiB}$ ($32.24\,\mathrm{s}$)\\
+  Zero Neo4j $\cdot$ MKG Export: $20{,}990/20{,}990$ Valid ($0$ Dangling)};
+  \node[cold] (cassandra) at (4.15, 0.65) {\textbf{Cold Tier Archival Boundary}\\JanusGraph + Cassandra\\(Ports \code{8182}/\code{9042})\\Append-Only JSONL Journal\\\code{graph_mutations.jsonl}};
+
+  \node[outbox] (bridges) at (-4.25, -1.5) {\textbf{Multi-Hop Bridge Engine}\\Layer~A ($83$) $\cdot$ Layer~B ($90$)\\25 Invisible Bridges ($84$)\\Strictly \tier{3} Hypotheses};
+  \node[outbox] (js) at (0.0, -1.5) {\textbf{\JS{} v62 (\code{f7815697})}\\93 Cards / 77 Working Engines\\VIPR~1.1 $\cdot$ \code{lrat-check-strict}\\Exact \code{Rational\{BigInt\}} SDP};
+  \node[outbox] (lean) at (4.25, -1.5) {\textbf{Lean 4.33.1 Verification}\\49 Receipted (39 Synced)\\$0$ \code{sorry} / $0$ Custom Axioms\\12 Wave-9 Breakthroughs};
+
+  \draw[arr] (provers.south) -- (audit.north -| provers.south);
+  \draw[arr] (rh.south) -- (audit.north);
+  \draw[arr] (openp.south) -- (audit.north -| openp.south);
+  \draw[arr] (audit.south -| memgraph.north) -- (memgraph.north);
+  \draw[arr] (memgraph.east) -- node[above,font=\tiny]{Journal} (cassandra.west);
+  \draw[arr] (memgraph.south -| bridges.north) -- (bridges.north);
+  \draw[arr] (memgraph.south -| js.north) -- (js.north);
+  \draw[arr] (js.east) -- (lean.west);
+  \draw[arr] (bridges.east) -- (js.west);
+  \draw[arr, dashed] (lean.north) |- ++(0,0.25) -| ([xshift=2.0cm]memgraph.south);
+\end{tikzpicture}
+\caption{End-to-end architecture of the $1.155\mathrm{M}$-node Black-Hole Math Graph Universe, illustrating the fail-closed epistemic/security gate, the Memgraph Warm Tier / Cassandra Cold Tier boundary, the MKG 8-verb closure guard, and the closed-loop discovery cycle uniting multi-hop bridge mining, \JS{} v62 exact certification, and local Lean~4.33.1 kernel verification.}
+\label{fig:universe-arch}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\caption{Three-epoch scaling telemetry of the live Memgraph Warm Tier (\code{bolt://127.0.0.1:7687}), verified via \code{blackhole_ingestion_receipt.json} and Wave-10A \code{sync_receipt.json}.}
+\label{tab:scaling-epochs}
+\footnotesize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}L{4.8cm}R{2.3cm}R{2.4cm}R{2.6cm}R{2.5cm}@{}}
+\toprule
+Graph / Runtime Metric & Pre-Wave-5 Baseline & Post-Wave-5/8 (Pre-W10A) & Post-Wave-10A Final & Wave-10A Net Delta \\
+\midrule
+Total Vertices & $225{,}086$ & $528{,}601$ & $\mathbf{1{,}155{,}919}$ & $+627{,}318$ ($+118.7\%$) \\
+Total Relationships & $281{,}510$ & $654{,}935$ & $\mathbf{2{,}826{,}860}$ & $+2{,}171{,}925$ ($+331.6\%$) \\
+\code{:FormalTheorem} Nodes & $192{,}541$ & $459{,}349$ & $\mathbf{1{,}064{,}474}$ & $+605{,}125$ ($+131.7\%$) \\
+\code{:OpenProblem} Nodes & $3{,}667$ & $3{,}679$ & $\mathbf{7{,}130}$ & $+3{,}451$ ($+93.8\%$) \\
+\code{:Corpus} Nodes & $76$ & $123$ & $\mathbf{178}$ & $+55$ ($+44.7\%$) \\
+\code{:ProofModule} Nodes ($18{,}566 + 23$) & $0$ & $0$ & $\mathbf{18{,}589}$ & $+18{,}589$ \\
+\code{:BreakthroughResult} Nodes & $0$ & $0$ & $\mathbf{12}$ & $+12$ \\
+\code{REFERENCES_DECLARATION} Edges & $0$ & $0$ & $\mathbf{1{,}205{,}965}$ & $+1{,}205{,}965$ ($100\%$) \\
+Configured $O(1)$ Indexes & $35$ & $48$ & $\mathbf{56}$ & $+8$ \\
+Memgraph Resident RAM (RSS) & $257.99\,\mathrm{MiB}$ & $585.57\,\mathrm{MiB}$ & $\mathbf{1.72\,\mathrm{GiB}}$ & $+1{,}175.71\,\mathrm{MiB}$ \\
+Disk Snapshot Footprint & --- & $986.38\,\mathrm{MiB}$ & $\mathbf{3.30\,\mathrm{GiB}}$ & \code{CREATE SNAPSHOT} $32.24\,\mathrm{s}$ \\
+New Non-Keystone MKG Edges & --- & $12$ (legacy) & $\mathbf{12}$ (unchanged) & $\mathbf{0}$ (0 violations) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Wave-10A executed atomically in \textbf{$344.04\,\mathrm{s}$} via \code{scripts/ingest_wave9_blackhole_universe.py} across seven structured stages (Stage~0 index creation through Stage~6 snapshot persistence and non-regression auditing; full stage telemetry in Appendix~\ref{app:repro}, Table~\ref{tab:w10-stages}). Three engineering choices kept resident memory at just \textbf{$1.72\,\mathrm{GiB}$ ($1{,}761.28\,\mathrm{MiB}$)} ($\approx 1.56\,\mathrm{KiB}$ per vertex including all $2.826\mathrm{M}$ edges and $56$ label+property indexes):
+\begin{enumerate}
+  \item \textbf{Upfront $O(1)$ Index Provisioning (Stage~0):} All $8$ new label+property indexes---four RH/GRH structural indexes (\code{:ProofModule(id)}, \code{:ProofStage(id)}, \code{:ProofTechnique(id)}, \code{:ExternalAxiom(id)}) and four discovery/verification indexes (\code{:BreakthroughResult(id)}, \code{:RHConditionalTheorem(id)}, \code{:RHTransferBridge(id)}, \code{:LeanModule(id)})---were created \emph{prior} to streaming edges, guaranteeing $O(1)$ endpoint resolution on every \code{MATCH} inside \code{UNWIND \$batch}.
+  \item \textbf{Adaptive \code{CREATE} vs.\ \code{MERGE} Streaming with Live RSS Guard (Stage~2B):} All $1{,}205{,}965$ \code{REFERENCES_DECLARATION} edges were deduplicated per source declaration and streamed in $5{,}000$-row chunks, switching cleanly to zero-lookup \code{CREATE} when the edge type is empty (and idempotent \code{MERGE} on re-runs) while polling \code{SHOW STORAGE INFO;} every $200{,}000$ edges against the $5{,}600\,\mathrm{MiB}$ RSS cap. All $1{,}205{,}965$ edges loaded in $69.3\,\mathrm{s}$ (\code{rss_capped=false}), with Memgraph releasing transient transaction arenas from a Stage~3 peak of $2.11\,\mathrm{GiB}$ back to $1.72\,\mathrm{GiB}$ steady state.
+  \item \textbf{Strict Single-Line Property Hygiene:} Every string field passed \code{sanitize_single_line()} stripping tabs/newlines and bounding statement previews to $280$ characters, preventing both memory bloat and TSV/JSONL export corruption.
+\end{enumerate}
+
+\subsection{Crossing 1 Million Formal Theorems Across 11 Proof Assistants (14 Ecosystems) and 178 Corpora}
+
+Crossing one million formal declarations is a major inflection point for cross-prover MKM. Reconciled to the exact vertex in Appendix~\ref{app:census} (Table~\ref{tab:14-provers-post}), the live universe holds \textbf{$1{,}064{,}474$ \code{:FormalTheorem} nodes} spanning \textbf{$11$ distinct proof assistants ($14$ formal prover/library ecosystems)}: Lean~4 (represented under two Memgraph tags: \code{Lean 4 / Mathlib} and Wave-5 \code{Lean 4}) accounts for $808{,}849$ nodes ($75.99\%$: $628{,}115 + 180{,}734$), complemented by $255{,}075$ theorems across \textbf{$12$ non-Lean-4 prover/library ecosystems}---HOL~Light ($52{,}968$), Mizar/MML ($48{,}583$), Metamath ($48{,}406$), Coq/Rocq ($33{,}117$), ACL2 ($19{,}910$), Flyspeck ($18{,}032$, HOL~Light/Isabelle formalization), Isabelle/HOL ($9{,}925$), Metamath~Zero ($9{,}588$), Agda ($8{,}429$), Isabelle/AFP ($2{,}968$), Lambdapi/Dedukti ($2{,}660$), and Lean~3 ($489$)---plus $511$ ANTEDB Python/TeX entries and $39$ tracked legacy null-prover nodes.
+
+Simultaneously, Wave~9 closed every major blind spot identified by our read-only Memgraph gap audit (\code{gap_audit_before.json}), expanding \code{:Corpus} nodes from $123 \to \mathbf{178}$ ($+55$: $37$ shallow-cloned GitHub repos occupying $1{,}847.73\,\mathrm{MB}$ on \code{D:} and yielding $328{,}408$ extracted Lean~4 declarations, plus $18$ primary open-problem archives and bibliographic registries) and expanding \code{:OpenProblem} nodes from $3{,}679 \to \mathbf{7{,}130}$ ($+3{,}451$ records across $19$ canonical collections---$20$ raw \code{source} strings in \code{new_open_problems_curated.jsonl} splitting Grassl's $45$ gaps into $26$ classical GF(2) and $19$ QECC entries---with $0$ duplicates, $0$ collisions, and $96.3\%$ parsed directly from primary sources; full breakdown in Appendix~\ref{app:census}, Table~\ref{tab:open-3451}):
+\begin{itemize}
+  \item \textbf{Canonical Problem Archives Harvested:} Kourovka Notebook 21st Edition~\cite{Kourovka2026} ($1{,}921$ problems from \code{arXiv:1401.0300} \code{21tkt.tex}, Nov~30, 2026, including \textbf{$48$ newly flagged \code{\\ai} ($\sharp$) AI-claimed solutions}), Kirby Problem List ($415$, UC Berkeley), Google DeepMind \code{formal-conjectures} Dec~12 delta ($398$, commit \code{9bc65dac}), MIPLIB~2017 v26 open instances ($232$: $216$ \code{=best=} + $16$ \code{=unkn=}), Terence Tao's \code{teorth/optimizationproblems} ($137$ mapped constants), IQOQI Vienna Open Quantum Problems ($52$), Markus Grassl \code{codetables.de} live GF(2) $[n,k,d]$ \& QECC $[[n,k,d]]_2$ gaps ($45 = 26 + 19$), Ben Green's missing $43$ problems (completing \textbf{$100/100$}), Douglas West Graph Theory ($33$), QAPLIB open frontier ($31$), Epoch~AI FrontierMath Open Problems ($16$), DARPA~23 ($23$), Richard Guy UPINT A--F ($20$), Grand-Framework sub-conjectures ($20$), Yau Differential Geometry ($15$), Barry Simon's 15 Problems ($15$), Computational Frontiers ($15$), EGRES ($10$), and V.~I.~Arnold's Problems ($10$). Among these, $723$ score $\ge 0.75$ for solver tractability and $519$ score $\ge 0.75$ for Lean~4 tractability.
+  \item \textbf{2024--2026 Landmark Formal Repositories ($37$ Cloned):} All $18$ public \code{AxiomMath/*} 2026 repositories---led by \code{AxiomMath/MMP} ($64{,}359$ sorry-free theorems, Minimal Model Program in dim $\le 4$), \code{BandMatrixQUE} ($47{,}210$), \code{DedekindZetaZeroFree} ($39{,}318$), \code{Weil} ($7{,}145$), \code{AnalyticRankExpDecay} ($5{,}598$), \code{CollatzPositiveDensity} ($5{,}395$), \code{BSDTamagawa} ($4{,}550$), \code{AreaLaw2D} ($4{,}330$), \code{Mordell} ($2{,}866$), \code{PrimeGapsLib} ($2{,}690$), \code{RiemannJensen} ($2{,}031$), \code{Zeta5Irrational} ($1{,}954$), and \code{CFSGCorollary} ($917$).
+  \item \textbf{Paired External Formalizations ($19$ Cloned):} Tao's \code{teorth/equational_theories} ($13{,}175$ sorry-free theorems), the Imperial College Fermat's Last Theorem blueprint (\code{ImperialCollegeLondon/FLT}, $2{,}095$), \code{Sphere-Packing-Lean} ($747$), \code{fpvandoorn/carleson} ($2{,}443$), \code{plby/lean-proofs} ($36{,}180$ theorems across $668$ \code{src/latest} files, $564/574$ AI-attributed), \code{openai/PrimeGaps186} ($3{,}457$), \code{openai/LongGapsBetweenPrimes} ($244$), five \code{math-inc/*} repositories, \code{harmonic-ai/IMO2025}, \code{PutnamBench}, and \code{ProofNet-lean4} (complete $178$-corpus census in Appendix~\ref{app:census}).
+\end{itemize}
+
+\subsection{Sovereign \texorpdfstring{\JS{} v62}{PrivSolver v62} Architecture, Layer-F Convergence Engine, and Wave-6--10A Breakthroughs}
+
+To turn graph insights into certified theorems and bounds, the Black-Hole Universe is tightly integrated with sovereign \textbf{\JS{} v62} (historical internal package name withheld, git commit \code{f7815697}, \code{Project.toml} pkg \code{39.3.0}; v63 merge train active; codebase and benchmark metrics audited in the sovereign solver architecture inventory and \code{installed_math_tools_inventory.json}~\cite{WorkspaceReceipts2026}: $1{,}563$ commits, $284$ pure-Julia \code{.jl} files, $168{,}090$ LoC, $779$ exported symbols):
+\begin{itemize}
+  \item \textbf{93 Registered Engine Cards / 77 Working Engines:} $26$ \code{VERIFIED} + $51$ \code{WORKS_UNVERIFIED} working engines ($8$ \code{DORMANT}, $6$ \code{DUPLICATE}, $2$ \code{BROKEN}), organized into $50$ paradigm engines and $210$ individual algorithms across $17$ engine families spanning $25+$ optimization and verification paradigms (LP, MILP, QP/MIQP, SOCP, SDP, NLP, MINLP, Global QCQP, Bilevel, Stochastic, CP, SAT/XOR-SAT/CertSAT, SMT, QUBO/Quantum, Graph/Routing, DFO, Exact Rational).
+  \item \textbf{Zero-\code{WRONG} Decoupled Certification Stack:} $8$ certificate formats---including \textbf{VIPR~1.1} (\code{src/cert_vipr.jl}) exact rational MILP proofs, \textbf{strict RUP-only LRAT} verified by \code{lrat-check-strict} v4 (commit \code{4e5b4f68}, enforcing \textbf{STRICT~1--8}), \textbf{exact-SDP routine} (\code{Rational\{BigInt\}} unit-lower-triangular $LDL^\top$ positive-definiteness certification), and \textbf{proof-producing CDCL routine} (\code{src/certsat.jl}, \code{certsat-1})---independently verified by $6$ zero-shared-code checkers (\code{mps_verify.py} across $436{,}609$ fuzz tests, \code{report.py}, \code{cert_check.py}, \code{exact_cert_check.py}, \code{lrat-check-strict.c}, \code{lattice_split_check.jl}). On MIPLIB~2017 ($240 \times 600\,\mathrm{s}$ single-thread), \JS{} progressed monotonically from $43$ solved (\code{v55}) to $60$ solved (\code{v58}, SGM $364.1\,\mathrm{s}$, $0$ \code{WRONG}), while \code{v62} exact-cancellation presolve scored $0/20$ wrong on adversarial Carbon8+9 instances vs.\ $11$ wrong on baseline.
+  \item \textbf{Why Exact Arithmetic Is Non-Negotiable (5 Caught MOSEK Float64 False Optima):} During Wave-9 discrete SDP kissing-number runs (\code{W9-BR-DISCRETE-SDP-KISSING-BV}), \JS{}'s zero-float exact-SDP routine not only certified Bachoc--Vallentin 3-point bounds matching world records $K(7) \le 134$ ($d=11$, $31$ exact PD matrices up to $161{\times}161$, $4.20\mathrm{M}$ BigInt operations), $K(6) \le 78$, $K(5) \le 45$, and native zero-MOSEK $K(8)=240$ ($E_8$) and $K(24)=196560$ (Leech), but its adversarial exact-rational verification \emph{caught and rejected five catastrophic MOSEK~11.2.9 float64 false optima}---including $K(5)$ at $d=14$ falsely claiming $33.12 < 40$ (violating the known $D_5$ lower bound $40$), $K(6)$ at $d=11$ claiming $66.63 < 72$, and $K(7)$ at $d=10$ claiming $111.75 < 126$! Those $5$ runs were immediately quarantined as \tier{4}, vindicating \code{MATH-INV-01} and \JS{}'s exact certification philosophy.
+  \item \textbf{37 \code{CRS-RES-*} User Open-Research Works ($13$ Zenodo DOIs) + Layer-F Convergence Rankings:} Strictly partitioned into $21$ \tier{2} certified finite closures/bounds ($13$ Zenodo DOIs), $12$ \tier{3} active campaigns, and $4$ \tier{4} cleanly retired externally settled targets. Wave-5's Layer-F three-pillar association engine ($239$ \code{RECOMMENDED_SOLVER_ENGINE}, $321$ \code{RECOMMENDED_ALGORITHM}, $63$ \code{METHOD_TRANSFER_BRIDGE}, $56$ \code{SHARED_MSC_FRONTIER} links) ranked the Top~$25$ solver-to-conjecture opportunities (Table~\ref{tab:top25-compact}), directly triggering the live Waves~6--10A certified breakthroughs summarized in Table~\ref{tab:wave9-breakthroughs}.
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Layer-F three-pillar multi-hop Top~$25$ convergence opportunities (\code{blackhole_association_discoveries.json}, strictly \tier{3}) with verbatim canonical Memgraph \code{:OpenProblem} IDs, illustrating direct closed-loop execution ($\star$) across Waves~6--10A (Papers~1--3, 5, and~6).}
+\label{tab:top25-compact}
+\scriptsize
+\setlength{\tabcolsep}{2.0pt}
+\begin{tabular}{@{}R{0.5cm}L{4.25cm}L{2.55cm}R{0.7cm}|R{0.5cm}L{4.45cm}L{2.25cm}R{0.7cm}@{}}
+\toprule
+Rk & Open Problem ID (Verbatim) & Target / Paradigm & Score & Rk & Open Problem ID (Verbatim) & Target / Paradigm & Score \\
+\midrule
+1 & \code{OPEN-MIPLIB-2017-OPEN} & MIPLIB 2017 (VIPR) & $152.0$ & 14 & \code{PROB-02} & Costas 32 \& 33 & $106.0$ \\
+2 & \code{PROB-25} & Zarankiewicz $K(m,n)$ & $149.0$ & 15 & \code{PROB-01} & Hadamard ($>2000$) & $106.0$ \\
+3 & \code{OPEN-QAPLIB-TAI35A-TAI40A} & QAPLIB Frontier & $134.0$ & $16^\star$ & \code{WIKI-077} & Ramsey (P2) & $104.0$ \\
+4 & \code{PROB-14} & Erd\H{o}s--Gy\'arf\'as & $132.0$ & $17^\star$ & \code{OPEN-AE35-HEXAGON-PACKING} & Hexagon Pack (P5) & $103.0$ \\
+$5^\star$ & \code{LEAN-CONJ-OPTIMIZATI-1A} & $C_{1a}$ Double WR (P5) & $127.5$ & 18 & \code{OPEN-3-MOLS-10} & 3-MOLS Order 10 & $102.0$ \\
+$6^\star$ & \code{ERDOS-0036} & $C_{1b}$ Double WR (P1) & $127.0$ & 19 & \code{LEAN-CONJ-WIKIPEDIA-RAMSEYNUMBERS} & Ramsey $R(3,10)$ & $99.5$ \\
+7 & \code{ERDOS-0161} & Erd\H{o}s \#161 Discrep. & $123.5$ & $20^\star$ & \code{OPEN-SCHUR-S6} & Schur $S(6)$ (P2) & $98.5$ \\
+$8^\star$ & \code{PROB-04} & Sidon / $G(11)$ (P2) & $119.5$ & $21^\star$ & \code{LEAN-CONJ-WIKIPEDIA-SQUAREPACKING} & Square Pack (P5) & $98.5$ \\
+$9^\star$ & \code{ERDOS-0080} & Book Ramsey (P2) & $112.5$ & $22^\star$ & \code{OPEN-AE36-CIRCLE-SQUARE-PACKING} & Circle Pack (P5) & $98.5$ \\
+10 & \code{LEAN-CONJ-WIKIPEDIA-KAKEYA} & Finite-Field Kakeya & $109.5$ & 23 & \code{OPEN-AE64-3D-MOVING-SOFA} & 3D Moving Sofa & $92.5$ \\
+$11^\star$ & \code{WIKI-143} & Kissing $K(5..10)$ (P5) & $108.0$ & $24^\star$ & \code{WIKI-164} & Heilbronn $13,14$ (P5) & $88.5$ \\
+12 & \code{PROB-05} & Erd\H{o}s--Straus & $108.0$ & 25 & \code{LEAN-CONJ-WIKIPEDIA-CONWAY99GRAPH} & Conway 99-Graph & $88.0$ \\
+13 & \code{WIKI-070} & No-Three-in-Line & $107.5$ & & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Consolidated ledger of all $12$ Wave-9 \code{:BreakthroughResult} nodes ingested at the \code{20:44 UTC} Wave-10A Memgraph sync, plus Wave-6/7 baseline and post-sync Wave-10A deliverables (Miner~E, Miner~D, Breaker~C, Paper~6 \code{z10:id:4}/$A_5$), with strict \code{MATH-INV-01} tiers and direct \JS{} provenance (\textbf{JS?}). Here $^*$ denotes \code{teorth/optimizationproblems} literature bounds not yet Lean-verified.}
+\label{tab:wave9-breakthroughs}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}L{3.55cm}L{6.9cm}L{3.45cm}C{0.85cm}C{1.0cm}@{}}
+\toprule
+Breakthrough ID & Certified Mathematical Result (Dec 12, 2026) & Primary Engines \& Verifiers & JS? & Tier \\
+\midrule
+\code{W9-BR-C1A-DOUBLE-WORLD-RECORD} & \textbf{Double All-Time World Record on $C_{1a}$:} $\mathrm{LB} \ge 701/500 = 1.402$ ($+0.002$ vs.\ \code{[Akh2026d]} $1.40^*$; 14D \code{SuperMuzwSDP} B\&B, $113/113$ leaves) \& $\mathrm{UB} \le 1.502664613334416\ldots$ ($N=16{,}777{,}216$, beats \code{[Du2026-1a]}). & \JS{} exact-SDP routine ($113/113$, $31{,}058$ SOS), Python \code{Fraction}, Wolfram~15.0, C99 4-prime NTT+CRT \& \code{libgmp}. & Yes & T2 \\
+\code{W9-BR-ERDOS36-WORLD-RECORD-LB} & \textbf{Double World Record on Erd\H{o}s \#36 ($C_{1b}$, Paper~1):} $\mathrm{LB} > 19031817/50000000 = 0.3806363400$ (beats \code{[Du2026-1b]} $0.38063625^*$; $39$ gapless intervals, $78/78$ PD matrices, post-repair SHA \code{7ca0895d42656826} after zero-shared-code referee catch \code{E36-DEFECT-01}); post-sync Wave-10A Breaker~C certified $\mathrm{UB} \le 0.380854896843755013$ ($N=219{,}136$). & \JS{} exact-SDP routine ($78/78$), post-repair $80$-dps \code{mpmath.iv} + $80$-dps Wolfram~15.0; Python Kronecker + Wolfram~15.0 UB. & Yes & T2 \\
+\code{W9-BR-TEORTH-OPT-FOUR-RECORDS} & Four \code{teorth/optimizationproblems} records: $C_{3b} \ge 1.7789888414\ldots$, $C_{3c} \ge 1.6748942113\ldots$, $C_{59a}$ bidisc Bohr $\ge 757063/2500000 = 0.3028252$, $C_{82a}$ Zhang--Zagier $\ge 0.24983253$ (beats \code{[LaV2026a]}). & \JS{} exact-SDP routine ($102$ blocks + $105{\times}105$ LMI), $260$-dps \code{mpmath.iv}, Julia GMP/MPFR. & Yes & T2 \\
+\code{W9-BR-SRG85-D5-ID12-100PCT-CLOSURE} & $\mathrm{srg}(85,42,20,21)$ \code{d5:id:12} \textbf{$100.00\%$ Closure} ($6{,}316/6{,}316$ lift tasks, $20/20$ $K(Q_{10})$ UNSAT, $28.315\,\mathrm{GB}$ strict LRAT). & CaDiCaL~3.1.0 ($13$) + Kraft-1 cover + \JS{} proof-producing CDCL routine + \code{lrat-check-strict}. & Yes & T2 \\
+\code{W9-BR-SRG85-LEAN4-STRUCTURAL} & Pure-Lean~4.33.1 automorphism theory of $\mathrm{srg}(85,42,20,21)$ ($3{,}772$ lines, $41$ audited theorems T1--T6, T8--T9, B.1--B.2, B.4--B.5). & Lean~4.33.1 / Mathlib (\code{\#print axioms} standard, $0$ \code{sorry}, $0$ warn). & No & \textbf{T1} \\
+\code{W9-BR-SRG85-D5-REFL0-SOUNDNESS} & Fixed $E_2/\mathrm{le}()$ hole on \code{d5:refl:0} \#14 (\code{NOLE=1}, $300/300$ verified) + $W(e)$ $3$-orbit reduction + $256/256$ $\mathrm{Stab}_4$; SAT cap logged honestly. & Exact symmetry-breaking verifier; bounded SAT (\code{RESOURCE_LIMITED_INCONCLUSIVE}). & No & T2/T3 \\
+\code{W9-BR-DISCRETE-SDP-KISSING-BV} & Exact rational $K(7)\le 134$, $K(6)\le 78$, $K(5)\le 45$, $K(9)\le 366$, $K(10)\le 559$; native zero-MOSEK $K(8)=240$, $K(24)=196560$, $20/20$ $\vartheta$; \textbf{$5$ MOSEK float64 false optima caught}. & \JS{} exact-SDP routine (up to $161{\times}161$, $4.2\mathrm{M}$ BigInt ops), \code{mpmath.iv}, Wolfram~15.0. & Yes & T2/\textbf{T4} \\
+\code{W9-BR-CERTSAT-23-AND-GIRTH5-10} & $23/23$ proof-producing CDCL routine strict-LRAT closures (Schur/Ramsey/Zarankiewicz) + $10/10$ Colab T4 Girth-5 OEIS \code{A006856} matches ($n=33..42$; $6$-reg.\ $n=40$). & \JS{} proof-producing CDCL routine + \code{lrat-check-strict}; Colab T4 GPU ($12.8\mathrm{B}$ moves). & Yes & T2 \\
+\code{W9-BR-COLAB-ALPHAEVOLVE-16} & $16/16$ dual-verified rational witnesses ($C_2 \ge 0.96178645$, Heilbronn $n=13,14$, Max-Min 2D $n=16$, Circles \code{sq26}/\code{rect21}, Hexagons $n=12..17$; $8$ beat AE~2025). & Colab T4 GPU; Python 3-prime NTT/CRT + $60$-dps \code{mpmath.iv} + Wolfram~15.0. & No & T2 \\
+\code{W9-BR-PURE-LEAN-MINER-A-8MODS} & $8$ Lean~4.33.1 modules covering $13$ open conjectures: Rudin unique disproof ($q=120,a=49$), \code{A79727}, \code{A265100<->A259667=>CollatzLike}, \code{A215926<->AlmostPerfect}, \code{A63880}, \code{A108866}, \code{A245212}, Markel $S_3$. & Lean~4.33.1 + Wolfram~15.0 + exact Python; $1$ \code{:CounterexampleWitness}. & No & \textbf{T1}/T2 \\
+\code{W9-BR-PURE-LEAN-MINER-B-10MODS} & $10$ Lean~4.33.1 modules + $11$ strict-LRAT proofs ($164.8\,\mathrm{MB}$): $7$ \tier{1} WoWII closures (disproofs \code{399c}, \code{389a.floor}, \code{394}; proofs \code{111}, \code{157}, \code{169}, \code{356}), Tao \code{Eq677=>255} to $n=8$ ($72.7\,\mathrm{MB}$ LRAT), \code{Erdos551} + $3$ Ramsey values. & Lean~4.33.1 + \JS{} proof-producing CDCL routine + \code{lrat-check-strict}; $3$ \code{:CounterexampleWitness}. & Yes & \textbf{T1}/T2 \\
+\code{W9-BR-LEAN-FACTORY-4MODS} & $4$ compiled \code{.olean} modules ($4{,}729$ lines, $110$ thm/lem, $45$ audited): \tier{1} \code{GraphConjecture84Proof} ($2{,}520$ L), \code{AutocorrelationC1aFramework} (\JS{} $LDL^\top$ soundness), \code{ErdosOverlapVariational}, \code{RhGrhConditionalBridges}. & Lean~4.33.1 / Lake~5.0.0 ($14.04\,\mathrm{MB}$ \code{.olean}, $0$ \code{sorry}, std.\ axioms). & Yes & \textbf{T1}/T2 \\
+\midrule
+Wave-6/7 + Wave-10A Post-Sync (Miners~E/D, Paper~6) & Wave-6/7: $G(11)=72$ ($2.055\,\mathrm{GB}$ LRAT), $9$ Lean mods ($63$ thms); Miner~E: $7$ mods ($5{,}295$ L, $83$ audited); Post-sync Miner~D: $+10$ mods ($7{,}482$ L, $83$ audited, $22$ strict-LRAT); Paper~6: \code{z10:id:4} $98/98=100\%$ ($8/15$ $D_5/Z_{10}$ closed) \& Oracle ARM $A_5$ ($156/156$, $1.634\,\mathrm{GB}$). & Lean~4.33.1 + \JS{} proof-producing CDCL routine + \code{lrat-check-strict} (\textbf{49 receipted Lean mods}: $39$ synced + $10$ Miner~D; $+10$ Miner~C compiled). & Yes & \textbf{T1}/T2 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Complete RH / GRH / Riemann Zeta Deep Proof-Dependency Architecture and First-Party Lean~4.33.1 Bridges}
+\label{sec:rhgrh}
+% ==============================================================================
+
+\subsection{Full 12-Corpus Structural Extraction (18,566 Modules, 276,572 Declarations, 1.206M References)}
+
+Prior to Wave~9, Memgraph contained only shallow top-level theorem slices from the 2024--2026 RH/GRH/Zeta formalization wave (e.g., $1{,}539$ of $33{,}520$ declarations in \code{grh-lean}, $1{,}437$ of $24{,}735$ in \code{riemann-hypothesis}, and $13{,}564$ of $49{,}498$ in \code{erh-totally-real}), with zero complete module import DAGs, zero intra-corpus symbol-reference edges, zero transitive external-axiom cones, and zero systematic linkage to downstream open problems.
+
+Wave~9 executed $100\%$ comment- and string-stripped structural extraction across all \textbf{$12$ RH/GRH/Riemann Zeta and adjacent $L$-function corpora} on disk ($18{,}521$ \code{.lean} source files + $44$ \code{expdb} Python/TeX knowledge modules + \code{alpoge_remark.pdf}; exact per-corpus ledger in Appendix~\ref{app:rhgrh}, Table~\ref{tab:rh-12corpora}), and Wave-10A ingested $100\%$ of the extracted dependency graph into live Memgraph:
+\begin{itemize}
+  \item \textbf{$18{,}566$ RH/GRH/Zeta \code{:ProofModule}} nodes (rising to $18{,}589$ live \code{:ProofModule} nodes after Stage~4 adds our $23$ Wave-9 Lean~4.33.1 modules) and \textbf{$39{,}761$ \code{MODULE_IMPORTS}} directed edges ($18{,}524$ RH/GRH/Zeta modules $+ 3$ Stage~4 modules $= 18{,}527$ total \code{BELONGS_TO_PROOF_STAGE} edges).
+  \item \textbf{$276{,}572$ declarations} ($217{,}511$ theorems/lemmas; $276{,}061$ \code{Lean 4 / Mathlib} + $511$ \code{ANTEDB / Python-TeX}) wired to their defining modules and corpora.
+  \item \textbf{$1{,}205{,}965$ \code{REFERENCES_DECLARATION} edges} ($100.0\%$ loaded, \code{rss_capped=false}), exposing the central architectural hubs of the 2026 analytic number theory Lean ecosystem: the six highest-in-degree declarations are \code{OAI.CubicFirstMoment.Eisenstein} ($8{,}227$ references), \code{New.FinPlace} ($4{,}213$), \code{OAI.InternalCatalan.barrierComplex} ($4{,}095$), \code{OAI.SevenEighths.HeckeFamily.Character} ($3{,}164$), \code{New.PadicPlace} ($2{,}598$), and \code{New.WeilDataChange.trans} ($2{,}452$); Appendix~\ref{app:rhgrh} (Table~\ref{tab:erh-cone}) lists all Top~$15$ hubs.
+  \item \textbf{$18$ \code{:ProofStage} vertices}, \textbf{$16$ \code{PROOF_STAGE_DEPENDS_ON}} edges, \textbf{$16$ \code{:ProofTechnique} vertices}, \textbf{$61$ \code{USES_PROOF_TECHNIQUE}} edges, \textbf{$3$ \code{:ExternalAxiom}} vertices with \textbf{$27$ \code{HAS_EXTERNAL_AXIOM_DEPENDENCY}} edges, and \textbf{$11$ live-verified 2018--2026 \code{:ResearchPaper}} vertices~\cite{Zhou2026,Schiller2026,Takamatsu2026,AlpogeFurman2026,GuthMaynard2026,TaoTrudgianYang2025,Suzuki2024,DKSW2023,TrudgianYang2023,PlattTrudgian2021,RodgersTao2020}.
+\end{itemize}
+
+\subsection{Unified 8-Stage GRH Proof-Dependency Architecture and Adjacent Ecosystem}
+
+To render the internal mechanics of the 2024--2026 RH/GRH/Zeta ecosystem intelligible to external researchers, our \code{STAGE::GRH::01..08} taxonomy aligns directly with the 7-step rate-distortion roadmap and $113$ Lean-verified paragraph theorems of Zhou, Terzopoulos, and Wu~\cite{Zhou2026} (\code{arXiv:2612.13303}), uniting all $12$ corpora in one directed proof-dependency architecture (Figure~\ref{fig:rh-grh-dag}).
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[
+  font=\scriptsize,
+  stage/.style={draw=black!75, rounded corners=2pt, align=center, inner sep=3.5pt, fill=blue!7, text width=3.55cm, minimum height=0.92cm},
+  adj/.style={draw=teal!70!black, rounded corners=2pt, align=center, inner sep=3.5pt, fill=teal!7, text width=3.55cm, minimum height=0.88cm},
+  core/.style={draw=blue!70!black, thick, rounded corners=2pt, align=center, inner sep=4pt, fill=blue!14, text width=7.5cm, minimum height=0.92cm},
+  erh/.style={draw=orange!75!black, thick, rounded corners=2pt, align=center, inner sep=3.5pt, fill=orange!10, text width=5.6cm, minimum height=0.92cm},
+  down/.style={draw=purple!70!black, rounded corners=2pt, align=center, inner sep=3.5pt, fill=purple!7, text width=4.8cm, minimum height=0.88cm},
+  arr/.style={-{Stealth[length=2mm]}, semithick, draw=black!75},
+  darr/.style={-{Stealth[length=2mm]}, semithick, dashed, draw=black!60}
+]
+  \node[adj] (oai3) at (-5.6, 5.25) {\textbf{OpenAI Fam.\ 003 ($3{,}236$ files)}\\Quasi-RH $\Re s > 7/8$ \&\\Weighted Torus-Jet Siegel};
+  \node[adj] (z23) at (-1.85, 5.25) {\textbf{Zeta23 (\code{arXiv:2608.13637})}\\Sylvester Inertia, Lemma~R\\$\ge 2/3$ Simple, $N=256$ Ceiling};
+  \node[adj] (exp) at (1.9, 5.25) {\textbf{expdb / PNT+ / IEANTN}\\Guth--Maynard $30/13$, Platt--\\Trudgian $3\cdot 10^{12}$, Receipts};
+  \node[adj] (rp) at (5.65, 5.25) {\textbf{RamanujanPetersson}\\Deligne $\ell$-adic Purity ($k\ge 2$)\\$1{,}261$ files, $0$ proof \code{sorry}};
+
+  \node[core, fill=green!8, draw=green!55!black] (s8) at (0.0, 3.65) {\textbf{GRH Stage 8: Foundational Arithmetic Geometry \code{Lib/} ($1{,}308$ mods, $31{,}299$ decls, $0$ imports from \code{New/})}\\Adeles, Simple Trace Formula, Weil Rep., Siegel--Weil/Rallis, Shimura, Class Field Theory, Chowla--Selberg};
+
+  \node[stage] (s2) at (-5.6, 2.05) {\textbf{Stage 2: CM Theta Jets}\\$D^p=0$ Divisibility (Katz)\\\& Tight Frames ($46$ mods)};
+  \node[stage] (s4) at (-1.85, 2.05) {\textbf{Stage 4: Thm B Spanning}\\Petersson 2nd Moment,\\Bessel/Kloosterman ($200$ mods)};
+  \node[stage] (s6) at (1.9, 2.05) {\textbf{Stage 6: Single-Lift Cost}\\Hecke $L$-Value Ratios \&\\False-Lift Descent ($53$ mods)};
+  \node[stage] (s7) at (5.65, 2.05) {\textbf{Stage 7: Congruences}\\Ribet, Taylor--Wiles, Kisin\\\& Weak Vandiver ($305$ mods)};
+
+  \node[stage, text width=5.6cm] (s3) at (-3.7, 0.55) {\textbf{Stage 3: Thm A Short Forms ($113$ mods)}\\Iterated Unitary Theta Chain $U(X_0)\!\to\!\dots\!\to\!U(X_m)$\\($m\sim\sqrt{x}$), Seesaw \& Okounkov Pieri-Cone};
+  \node[stage, text width=5.6cm] (s5) at (3.7, 0.55) {\textbf{Stage 5: Thm C Integral Forms Long ($67$ mods)}\\Regularized Siegel--Weil Exchange, $m^2$ Two-Grid\\Square Turns \& Chain Gram Determinant};
+
+  \node[core] (s1) at (-3.0, -0.95) {\textbf{Stage 1: One-Sided Landau/Suzuki Criterion \& \code{star_inequality} ($40$ mods)}\\Behrend $3$-AP-Free $b$-Places + \code{TwistedLattice} Bost Slope $\Longrightarrow$ \textbf{Dirichlet GRH \& RH}};
+  \node[erh] (erh) at (4.45, -0.95) {\textbf{ERH Totally Real \& CM ($2{,}613$ mods)}\\Cubical Theta Models + \textbf{3 External Axioms}\\(\code{external.lean:40,60,84}, $27$ edges)};
+
+  \node[down] (la) at (-5.2, -2.55) {\textbf{Layer A Implications ($83$ edges)}\\Robin, $\Lambda=0$, Lindel\"of, Idoneals\\+ Non-Implication Guardrails};
+  \node[down] (lb) at (0.0, -2.55) {\textbf{Layer B Transfers ($90$ edges)}\\16 Cross-Domain Technique\\Bridges to Open Problems};
+  \node[down, fill=green!9, draw=green!55!black] (own) at (5.2, -2.55) {\textbf{Our 5 Lean 4.33.1 Bridges}\\$3{,}295$ L, $102$ thm/lem, $68$ audited\\Robin--Lagarias, Li--Jensen, Mertens};
+
+  \draw[darr] (oai3.south) -- ++(0,-0.25) -| ([xshift=-2.3cm]s8.north);
+  \draw[darr] (exp.west) -- (z23.east);
+  \draw[darr] (rp.south) -- ++(0,-0.25) -| ([xshift=2.3cm]s8.north);
+
+  \draw[arr] (s8.south) -- ++(0,-0.22) -| (s2.north);
+  \draw[arr] (s8.south) -- ++(0,-0.22) -| (s4.north);
+  \draw[arr] (s8.south) -- ++(0,-0.22) -| (s6.north);
+  \draw[arr] (s8.south) -- ++(0,-0.22) -| (s7.north);
+
+  \draw[arr] (s2.south) -- (s2.south |- s3.north);
+  \draw[arr] (s6.south) -- (s6.south |- s5.north);
+  \draw[arr] (s7.south) -- (s7.south |- s5.north);
+
+  \draw[arr] (s3.south) -- (s3.south |- s1.north);
+  \draw[arr] (s4.south) -- ++(0,-0.32) -| ([xshift=1.4cm]s1.north);
+  \draw[arr] (s5.south) -- ++(0,-0.25) -| ([xshift=2.9cm]s1.north);
+  \draw[arr] (s1.east) -- (erh.west);
+
+  \draw[arr] (s1.south) -- ++(0,-0.25) -| (la.north);
+  \draw[arr] (s1.south) -- ++(0,-0.25) -| (lb.north);
+  \draw[arr] (erh.south) -- ++(0,-0.25) -| ([xshift=1.1cm]lb.north);
+  \draw[darr] (s1.south) -- ++(0,-0.25) -| (own.north);
+\end{tikzpicture}
+\caption{Unified proof-dependency DAG of the $12$-corpus RH/GRH/Riemann Zeta ecosystem ($18{,}566$ modules, $276{,}572$ declarations, $1{,}205{,}965$ reference edges), aligning \code{lsernau/grh-lean} Stages~1--8 with Zhou--Terzopoulos--Wu~\cite{Zhou2026}, \code{erh-totally-real}'s $3$-axiom boundary, adjacent 2024--2026 corpora, Layer~A/B downstream projections, and our $5$ Lean~4.33.1 quantitative bridge modules.}
+\label{fig:rh-grh-dag}
+\end{figure}
+
+Mathematically, the Alp\"oge--Claude GRH pipeline resolves the historical obstruction that Stepanov's polynomial-method proof of the Weil Riemann Hypothesis over $\F_q$ exploits high-order differentiation---an operation absent over $\Z$. Across its eight cleanly layered stages (quantified in Appendix~\ref{app:rhgrh}, Table~\ref{tab:rh-stages}):
+\begin{enumerate}
+  \item \textbf{Stage~1 (One-Sided Landau/Suzuki Reduction \& Twisted-Lattice Global Contradiction, $40$ mods):} By Landau's non-negative Dirichlet integral theorem (referencing Suzuki~\cite{Suzuki2024}), GRH for every Dirichlet $L$-function reduces to a \emph{one-sided} upper bound $R_{q_0}(x) \le C x^{-1/2+6\varepsilon}$ on smoothed prime sums. To prove it, one constructs a CM field $E = \Q(\sqrt{-d})(\zeta_{q_1})$ with sparse Behrend/Shapira $3$-AP-free places (\code{New.exists_three_term_free}) preventing Frobenius collisions $\sigma, \pm \ell^i\sigma, \pm \ell^j\sigma$ in Kummer charts, and feeds Theorems~A, B, and~C into \code{New.TwistedLattice.covolume_add_index_nonneg} (a multidimensional Arakelov generalization of Bost's slope inequality and Laurent's interpolation determinant) to derive \code{New.star_inequality}.
+  \item \textbf{Stage~2 (Supersingular CM Theta Derivatives, $46$ mods):} Invariant derivations $D$ on a CM curve satisfy $D^p = 0$ at inert primes $p$ (Katz $p$-curvature), forcing high $p$-adic divisibility $p^{a/p + a/p^3 + \dots - O(\log a)}$ in normalized theta Taylor jets $D^a\theta(0)/\Omega^a$ around the integral vacuum calibrated via Conway--Sloane tight frames (\code{TightFrames.lean}).
+  \item \textbf{Stage~3 (Theorem~A: Automorphic Multiplicity via Length-$\sqrt{x}$ Iterated Theta Lifts, $113$ mods):} Chaining $m \in [\sqrt{x}, 2\sqrt{x}]$ definite unitary theta lifts $U(X_0) \to \dots \to U(X_m)$ multiplies $p$-adic divisibility by $m$ while preserving archimedean jet norms via an iterated seesaw identity (\code{New.Data.seesaw_identity}), bounding elementary divisors of scaled Hecke operators using Schur--Weyl averaging and Okounkov Pieri-cone defect counts (\code{DefectCount.lean}, \code{PieriCone.lean}).
+  \item \textbf{Stage~4 (Theorem~B: Petersson Second Moment \& Spanning, $200$ mods):} Establishes \code{enough_forms} (\code{SpanningTheorem.lean}) by unfolding second moments of projected Poincar\'e series into Bessel/GGP periods, Jacquet--Ye Kloosterman orbital integrals (\code{GlobalSieve.lean}), quadric Plancherel energy estimates, and Bombieri--Vaaler Siegel's lemma (\code{SiegelLemma.lean}).
+  \item \textbf{Stages~5 \&~6 (Theorem~C: Two-Grid $m^2$ Exchange \& Single-Lift Hecke $L$-Values, $120$ mods):} Transforms the $m$-step chain Gram determinant $Z(\xi)$ into a product of single-lift determinants $Z_j(\xi^j)$ via $m^2$ monotone turns across dual-pair squares (\code{exchange_identity}, \code{one_square_identity_of_isEdgeFamily}), excising orthogonal ``false lifts'' by descent towers and converting lift norms to twisted Hecke $L$-values via equal-rank Rallis inner-product doubling.
+  \item \textbf{Stage~7 (Ribet, Taylor--Wiles, Breuil--Kisin \& Weak Vandiver, $305$ mods):} Constructs regular families of $m$-fold anticyclotomic twists with bounded congruence denominators (\code{FitTwistsExist.lean}) and proves an unconditional uniform bound on odd cyclotomic Selmer/Sha lengths (\code{exists_length_shaOdd_le} in \code{OddShaBound.lean:69}, a substantial weakening of Kummer--Vandiver).
+  \item \textbf{Stage~8 (Foundational Library \code{Lib/}, $1{,}308$ mods, $31{,}299$ decls):} Cleanly decoupled ($0$ imports from \code{New/}), formalizing adelic reduction (\code{FirstMinimumShortBases.lean}), simple trace formulas, Weil representations, Siegel--Weil/Rallis, Shimura varieties, global Artin reciprocity, and Chowla--Selberg.
+\end{enumerate}
+
+Five adjacent corpora complete the twelve-corpus ecosystem: (1)~\textbf{\code{Zeta23}}~\cite{AlpogeFurman2026} ($326$ mods, $5{,}382$ decls), removing RH from Montgomery's $\ge 2/3$ simple critical-line zeros theorem via Sylvester's law of inertia and a tight rank-trace compression $2c\,\mathrm{tr}(P+Q) - \|P+Q\|_F^2$ (\code{lemmaR_tight}), proving $\ge 67.25\%$ via Montgomery--Taylor's variational window, $\ge 86.86\%$ for $\xi'$, and kernel-certifying via \code{decide} an $N=256$ near-CUE dual optimality ceiling $\le 0.6818287$ for all bandwidth-one certificates; (2)~\textbf{OpenAI Family~003} ($3{,}236$ mods, $30{,}565$ decls), proving Quasi-RH ($\Re s > 7/8$) and uniform Landau--Siegel exclusion via weighted torus-jet intersection determinants; (3)~\textbf{\code{teorth/expdb}}~\cite{TaoTrudgianYang2025} ($84$ mods), coupling Guth--Maynard~\cite{GuthMaynard2026} ($N(\sigma,T)\le T^{30(1-\sigma)/13+o(1)}$, primes in $[x, x+x^{17/30+o(1)}]$) with automated polytope exponent deduction (\code{polytope.py}); (4)~\textbf{\code{PNT+}/\code{StrongPNT}/\code{IEANTN}} ($1{,}442$ mods, $63{,}518$ decls), anchoring explicit analytic number theory to Platt--Trudgian's $3\times 10^{12}$ verification~\cite{PlattTrudgian2021} and catching subtle published literature bugs (\code{Buthe.v1}, \code{FKS2Numerics.v1}); and (5)~\textbf{Deligne \code{RamanujanPetersson}} ($1{,}261$ mods, $10{,}978$ decls, $0$ proof \code{sorry}).
+
+\subsection{Exact 27-Edge, 3-Axiom Transitive Dependency Cone of \texorpdfstring{\code{AxiomMath/erh-totally-real}}{AxiomMath/erh-totally-real}}
+
+Tracing all $312{,}707$ declaration references inside \code{AxiomMath/erh-totally-real} ($2{,}613$ modules, $49{,}498$ declarations) proves that \textbf{$2{,}609$ internal modules are $100\%$ axiom-free}; conditional assumptions enter exclusively at three lines of \code{external.lean}:
+\begin{enumerate}
+  \item \code{External.averagedColmez} (\code{external.lean:40}) --- Yuan \& Zhang, \emph{Ann.\ of Math.} \textbf{187}(2) (2018), Thm~1.1 (Erratum \textbf{198}(2), 2023).
+  \item \code{External.dkswDyadicUnits} (\code{external.lean:60}) --- Dasgupta, Kakde, Silliman \& Wang~\cite{DKSW2023} (\code{arXiv:2310.16399v1}), Thm~1.1.
+  \item \code{External.dasguptaKakde} (\code{external.lean:84}) --- Dasgupta \& Kakde, \emph{Ann.\ of Math.} \textbf{197}(1) (2023), Thm~1.3.
+\end{enumerate}
+Exact transitive propagation yields \textbf{precisely $27$ \code{HAS_EXTERNAL_AXIOM_DEPENDENCY} edges} spanning $12$ dependent declarations:
+\begin{itemize}
+  \item \emph{Five adapter declarations ($6$ edges):} \code{averagedColmez_from_external}, \code{oddRayClassSpecializations_of_external}, and \code{oddInput_of_external}, feeding \code{LiteratureERH.dyadicInput} and \code{LiteratureERH.arithmeticInputs} in \code{main.lean}.
+  \item \emph{All seven public ERH theorems in \code{main.lean:35-92} (namespace \code{LiteratureERH}; $7 \times 3 = 21$ edges):} \code{totallyReal_normTwist}, \code{totallyReal_poleRemovedZeta}, \code{totallyReal_uniformSign}, \code{cm_normTwist}, \code{cm_poleRemovedZeta}, \code{centralConj_normTwist}, and \code{centralConj_poleRemovedZeta}.
+\end{itemize}
+This machine-extracted boundary rigorously anchors \code{erh-totally-real} as \tier{2} Conditional (Appendix~\ref{app:rhgrh}, Table~\ref{tab:erh-cone}).
+
+\subsection{Layer~A Conditional Implications (83 Edges), Non-Implication Guardrails, and Layer~B Transfers (90 Edges)}
+
+Wave-9 constructed and live-verified against Memgraph two distinct downstream layers (\code{rh_grh_downstream_implications.json}, $173$ edges across $165$ verified nodes; complete matrices in Appendix~\ref{app:bridges}):
+\begin{itemize}
+  \item \textbf{Layer~A (\code{CONDITIONALLY_IMPLIED_BY_RH_GRH}, $21$ Groups / $83$ Edges, \tier{1}/\tier{2}):} Separates (i)~\emph{results discharged by RH, Dirichlet GRH, or totally-real ERH} (contingent on ongoing human audit of \code{grh-lean}): Robin's inequality~\cite{Robin1984}, $\Lambda=0$ via Rodgers--Tao~\cite{RodgersTao2020}, Lindel\"of, Mertens $M(x)=O_\varepsilon(x^{1/2+\varepsilon})$ (noting Odlyzko--te Riele's disproof~\cite{OdlyzkoTeRiele1985} of $|M(x)|<\sqrt{x}$), Euler's $65$ idoneal numbers~\cite{Weinberger1973}, deterministic Miller--Bach primality ($a < 2(\ln n)^2$)~\cite{Bach1990}, Landau--Siegel exclusion, Linnik $L\le 2+\varepsilon$, effective imaginary quadratic $h(-d)\gg \sqrt{d}/\log\log d$ (real quadratic $h(d)=1$ still OPEN), Bach class-group generators for totally real/CM fields, weakened Kummer--Vandiver, and holomorphic Deligne Ramanujan--Petersson~\cite{Deligne1974}; (ii)~\emph{results requiring hypotheses strictly outside local corpora}: Hooley's Artin Primitive Root theorem~\cite{Hooley1967} requires ERH for \emph{non-abelian, non-CM Kummer fields} $\Q(\zeta_q, a^{1/q})$, and BSD/Goldfeld average-rank bounds require \emph{$\mathrm{GL}_2$ Grand RH}; and (iii)~\textbf{explicit non-implication guardrails (\code{EXPLICIT_NON_IMPLICATION_BOUNDARY})}:
+  \begin{itemize}
+    \item \emph{Why RH/GRH does NOT prove Binary Goldbach:} RH yields only an exceptional set bound $E(x) \ll x^{1/2}\log^3 x$ for even integers failing Binary Goldbach, whereas Ternary Goldbach was already resolved unconditionally by Helfgott (2013).
+    \item \emph{Why RH does NOT prove Legendre, Cram\'er, Oppermann, Andrica, Brocard, or Firoozbakht:} RH yields $p_{n+1} - p_n < \frac{21}{20}\sqrt{p_n}\log p_n$ for all $p_n > 3$ (sharpened to $\frac{22}{25}\sqrt{p_n}\log p_n$ for $p_n > 3$ by Carneiro--Milinovich--Soundararajan), missing Legendre's $O(\sqrt{p_n})$ barrier by a factor of $\log p_n$ and falling exponentially short of Cram\'er's $O(\log^2 p_n)$.
+    \item \emph{Why Dirichlet GRH does NOT prove Elliott--Halberstam, Twin Primes, Polignac, or Landau's 4th:} GRH delivers Bombieri--Vinogradov level $\theta = 1/2$ pointwise per modulus $q$, never reaching Elliott--Halberstam's $\theta = 1$ or parity-barrier prime tuples.
+    \item \emph{Why RH does NOT prove Dirichlet Divisor $\theta_2 = 1/4$, Gauss Circle $1/4$, or Pair Correlation:} RH yields Lindel\"of $\iff$ Piltz $\alpha_k \le 1/2$ ($\forall k\ge 2$), not $\theta_2=1/4$, and \code{Zeta23} proves that Montgomery Pair Correlation beyond $|\alpha|\le 1$ is strictly necessary to break the $0.6818287$ barrier within the bandwidth-one Weil-form / pair-correlation certificate family (distinct from RH-conditional mollifier methods such as Conrey--Ghosh--Gonek and Bui--Heath-Brown, which exceed $70\%$ simple zeros without Pair Correlation).
+  \end{itemize}
+  \item \textbf{Layer~B (\code{RH_TECHNIQUE_TRANSFERS_TO}, $16$ Bridges / $90$ Edges, \tier{3}):} Links the $16$ internal RH/GRH/Zeta techniques directly to open problems in optimization, quantum information, additive combinatorics, sphere packing, transcendence, spectral graph theory, $p$-curvature, convex geometry, and formal receipt engineering (Table~\ref{tab:layer-b-full}).
+\end{itemize}
+
+\subsection{First-Party Kernel-Verified Lean~4.33.1 Quantitative RH/GRH Bridge Modules}
+
+Rather than treating external repositories as black boxes, Waves~9 and~10A delivered \textbf{$5$ standalone, locally kernel-compiled Lean~4.33.1 / Mathlib~v4.33.1 quantitative RH/GRH/ANT bridge modules} totaling \textbf{$3{,}295$ lines}, \textbf{$102$ proved theorems and lemmas} ($68$ theorems and $34$ lemmas), and \textbf{$68$ \code{\#print axioms}-audited main results}---all exiting with code $0$, $0$ errors, $0$ warnings, $0$ \code{sorry}/\code{admit}/\code{native_decide}/custom axioms, and strictly standard axioms \code{\{propext, Classical.choice, Quot.sound\}} (summary in Table~\ref{tab:own-rh-lean}; SHA-256 receipts in Appendix~\ref{app:rhgrh}, Table~\ref{tab:lean-bridges-receipt}):
+
+\begin{enumerate}
+  \item \textbf{\code{RhGrhConditionalBridges.lean} (Wave-9 Lean Factory; $535$ lines, $16$ thm/lem, $15$ audited):} Proves the explicit Chebyshev gap $\psi(x) - \theta(x) \le 3(\log 4 + 4)\sqrt{x}$ for all $x \in \R$; proves that assuming $|\psi(t) - t| \le C\sqrt{t}(\log t)^2$ ($t \ge x_0 \ge 2$) guarantees an explicit prime $p \in (x, x+h]$ whenever $h > (2C(\log(x+h))^2 + 3(\log 4+4))\sqrt{x+h}$ (specializing to Schoenfeld's $C = \frac{1}{8\pi}$, $x_0 = 74$); proves the exact Chebyshev--Abel prime-counting identity; proves exact Dirichlet character orthogonality $\phi(q)\psi(x;q,a) = \sum_{\chi\bmod q}\chi(a)^{-1}\psi(x,\chi)$ and quantitative GRH arithmetic-progression error transfer; certifies Hadamard--de la Vall\'ee Poussin boundary zero-freeness on $\Re s \ge 1$ and compact critical-strip box finiteness; and certifies the Euler-product divisor bound $\sigma_1(n)/n < \prod_{p\mid n} \frac{p}{p-1}$.
+  \item \textbf{\code{RobinLagariasRHBridge.lean} (Wave-10A Miner~E; $1{,}104$ lines, $17$ thm / $21$ lem, $17$ audited):} Proves unconditionally from Mathlib's \code{Real.eulerMascheroniConstant} that $H_n > \log n + \gamma$ ($\forall n\ge 1$) and $e^\gamma n\log\log n < H_n + e^{H_n}\log H_n$ ($\forall n\ge 3$), establishing \textbf{Robin $\implies$ Lagarias}~\cite{Robin1984,Lagarias2002}; proves explicit Wallis/Euler-product ceilings $\sigma(n)/n < 2\sqrt{2\omega(n)-1}$ and (for odd $n$) $\sigma(n)/n < \sqrt{2\omega(n)+1}$; unconditionally proves Lagarias's inequality for \emph{all} non-abundant integers $n\ge 1$ (zero exceptions), prime powers, semiprimes, perfect numbers, and quantitative $\omega$-bounded/smooth classes; and formalizes \textbf{Alaoglu--Erd\H{o}s (1944) Theorem~1}~\cite{AlaogluErdos1944} on prime-exponent antitonicity and initial-prime-segment support of superabundant and colossally abundant numbers.
+  \item \textbf{\code{LiCriterionAndJensenHyperbolicity.lean} (Wave-10A Miner~E; $612$ lines, $13$ thm / $4$ lem, $13$ audited):} Formalizes the exact M\"obius-disk geometry of $w_\rho := 1 - 1/\rho$, constructs a completely self-contained $6^m$-torus pigeonhole proof of simultaneous Dirichlet--Kronecker cosine alignment (\code{exists_ge_forall_cos_ge_half}), and proves the \textbf{exact 3-way finite-spectrum Li Criterion}~\cite{Li1997} for any $(\rho \mapsto 1-\rho)$-symmetric finite zero set $Z$ disjoint from $\{0,1\}$:
+  \[
+    \bigl(\forall \rho \in Z,\; \Re\rho = \tfrac{1}{2}\bigr)
+    \iff \bigl(\forall n \ge 1,\; \lambda_n(Z) \ge 0\bigr)
+    \iff \bigl(\exists C,\; \forall n \ge 1,\; \lambda_n(Z) \ge -C\bigr),
+  \]
+  together with Laguerre--P\'olya / Gauss--Lucas preservation of real-rootedness under differentiation and exact degree-2/3 Jensen--Tur\'an--Newton hyperbolicity criteria.
+  \item \textbf{\code{MobiusMertensDirichletHyperbola.lean} (Wave-10A Miner~E; $544$ lines, $9$ thm / $5$ lem, $9$ audited):} Formalizes general M\"obius floor-sum inversion, Meissel's identity $\sum_{k=1}^N M(\lfloor N/k\rfloor) = 1$ and the exact Mertens recurrence, Chebyshev $\psi$ inversion $\sum_{k=1}^N \psi(\lfloor N/k\rfloor) = \log(N!)$, Dirichlet's exact hyperbola identity $D(N) = 2\sum_{d\le \lfloor\sqrt{N}\rfloor}\lfloor N/d\rfloor - \lfloor\sqrt{N}\rfloor^2$, and \textbf{Dirichlet's (1849) explicit non-asymptotic bound}:
+  \[
+    \bigl|D(N) - N\log N - (2\gamma - 1)N\bigr| \le 5\sqrt{N} \qquad (\forall N \ge 1).
+  \]
+  \item \textbf{\code{IdonealNumbersClassification.lean} (Wave-10A Miner~E; $500$ lines, $14$ thm / $3$ lem, $14$ audited):} Anchoring Weinberger's quadratic-GRH completeness bridge (\code{IMP_A::05}), formalizes the exact shifted-factorization obstruction $\neg\mathrm{IsIdoneal}(n) \iff \exists x\ge 1, a,b \ge x+1, n+x^2 = ab$, proves $n+1 \in \{p, 2p, p^2\}$ (or $n\in\{7,15\}$), and unconditionally classifies \emph{all} idoneal numbers across four arithmetic progressions ($n\equiv 2\pmod 3 \iff \{2,5,8\}$, $3\pmod 4 \iff \{3,7,15\}$, $4\pmod 5 \iff \{4,9,24\}$, $5\pmod 6 \iff \{5\}$) and \textbf{all perfect-power idoneals} $\{4,8,9,16,25\}$.
+\end{enumerate}
+
+In parallel, Miner~E proved three companion invisible-bridge, Kourovka, and UPINT Lean~4.33.1 modules, bringing Miner~E to $7$ modules, $5{,}295$ lines, $130$ proved declarations, and $83$ audited theorems:
+\begin{itemize}
+  \item \code{Kourovka20_76PyberPGroups.lean} (Burnside/Alperin $C_G(A)=A$, $|P|\le p^{m(m-1)/2}$, $|G|\le p^{k(k+1)/2}$, and Kourovka~20.76 partial closures for $k\le 3$ and class $\le 2$);
+  \item \code{LeinsterGroupsAndOddPerfectBridge.lean} (discharging all $4/4$ \code{sorry}s in \code{LeinsterGroup.lean}, including $\mathrm{IsLeinster}(D_n) \iff \mathrm{OddPerfect}(n)$);
+  \item \code{LehmerTotientAndGiugaObstructions.lean} (proving Lehmer's 1932 $\omega(n)\ge 7$, sharp $3\mid n \Rightarrow \omega(n)\ge 80$, and Giuga's 1950 characterization plus $n=30$).
+\end{itemize}
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of our $5$ locally kernel-compiled Lean~4.33.1 quantitative RH/GRH/ANT bridge modules plus $3$ companion Wave-10A Miner~E modules (all exit $0$, $0$ warnings, $0$ \code{sorry}, strictly standard axioms).}
+\label{tab:own-rh-lean}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}L{4.55cm}R{0.8cm}R{1.35cm}R{0.85cm}L{8.1cm}@{}}
+\toprule
+Lean~4.33.1 Module & Lines & Thm/Lem & Audit & Scope \& Machine-Checked Mathematical Results (Strictly \tier{2}) \\
+\midrule
+\code{RhGrhConditionalBridges.lean} & $535$ & $16$ & $15$ & Explicit $\psi-\theta\le 3(\log 4+4)\sqrt{x}$, Schoenfeld short-interval primes, Abel $\pi(x)$ bridge, Dirichlet AP orthogonality, $\Re s\ge 1$ zero-free regions, Robin Euler product. \\
+\code{RobinLagariasRHBridge.lean} & $1{,}104$ & $17/21$ & $17$ & $H_n>\log n+\gamma$, Robin $\Rightarrow$ Lagarias, Wallis $\sigma(n)/n$ ceilings, unconditional Lagarias for ALL non-abundant $n\ge 1$, prime powers, semiprimes, perfect numbers, Alaoglu--Erd\H{o}s (1944) Thm~1. \\
+\code{LiCriterionAndJensenHyperbolicity.lean} & $612$ & $13/4$ & $13$ & Exact 3-way finite-spectrum Li Criterion via $6^m$-torus Dirichlet--Kronecker cosine alignment, Gauss--Lucas/Laguerre--P\'olya real-root preservation, deg-2/3 Jensen--Tur\'an--Newton. \\
+\code{MobiusMertensDirichletHyperbola.lean} & $544$ & $9/5$ & $9$ & M\"obius floor inversion, Meissel/Mertens recurrence, Chebyshev $\psi$ inversion, Dirichlet hyperbola, explicit non-asymptotic $|D(N)-N\log N-(2\gamma-1)N|\le 5\sqrt{N}$ ($\forall N\ge 1$). \\
+\code{IdonealNumbersClassification.lean} & $500$ & $14/3$ & $14$ & Shifted-factorization obstruction, $n+1\in\{p,2p,p^2\}$ structure, complete unconditional classification of $4$ residue classes \& ALL perfect-power idoneals $\{4,8,9,16,25\}$. \\
+\midrule
+3 Companion Miner~E Modules (\code{Kourovka20_76}, \code{Leinster}, \code{LehmerGiuga}) & $2{,}535$ & $28/16$ & $30$ & Burnside/Alperin $C_G(A)=A$, $|P|\le p^{m(m-1)/2}$, $|G|\le p^{k(k+1)/2}$, Kourovka~20.76 ($k\le 3$ \& class $\le 2$); $4/4$ \code{LeinsterGroup} \code{sorry}s ($\mathrm{IsLeinster}(D_n)\iff \mathrm{OddPerfect}(n)$); Lehmer 1932 ($\omega\ge 7$), $3\mid n\Rightarrow \omega\ge 80$, Giuga 1950 + $n=30$. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Discovery of 25 Cross-Domain Invisible Bridge Families (84 Materialized Edges)}
+\label{sec:bridges}
+% ==============================================================================
+
+\subsection{Live Multi-Hop Bridge Discovery Protocol Over 1.155M Nodes}
+
+Once all $1{,}155{,}919$ vertices and $2{,}826{,}860$ relationships were indexed live in Memgraph, Stage~5 of \code{ingest_wave9_blackhole_universe.py} executed a $19.20\,\mathrm{s}$ multi-hop discovery sweep designed to surface structurally non-obvious connections spanning disjoint MSC divisions. To avoid the hallucinated cosine-similarity links seen in legacy GNN artifacts (\code{H5}), every candidate bridge family was required to satisfy three live-graph verification constraints:
+\begin{enumerate}
+  \item \textbf{Anchored Source Evidence:} The source anchor must be either a live \code{:Corpus} with verified sorry-free Lean~4 witness declarations queried directly from \code{:FormalTheorem}, a verified \code{:ProofTechnique} node from our RH/GRH/Zeta extraction, a Wave-9 \code{:BreakthroughResult}, or sovereign \JS{}.
+  \item \textbf{Live-Verified Open Targets:} Every target \code{id} must resolve to an existing open problem in the $7{,}130$-node \code{:OpenProblem} universe via exact indexed \code{MATCH}.
+  \item \textbf{Non-MKG Materialization \& Tier~3 Discipline:} Edges are materialized strictly under the non-MKG verb \code{DISCOVERED_INVISIBLE_BRIDGE} and stamped \tier{3} Structural Cross-Domain Discovery Hypothesis, yielding \textbf{$25$ bridge families and $84$ materialized edges} (\code{invisible_bridges_discovered.json}; full catalog in Appendix~\ref{app:bridges}, Table~\ref{tab:invis25}).
+\end{enumerate}
+
+\subsection{Highest-Leverage Previously Invisible Cross-Domain Bridges}
+
+Eight bridge clusters illustrate the power of unifying full declaration-level Lean~4 libraries, canonical open-problem archives, and exact solvers inside one graph:
+
+\begin{enumerate}
+  \item \textbf{\code{BandMatrixQUE} $\leftrightarrow$ Barry Simon Anderson Localization (\code{INVIS-BRIDGE-01}):} \code{AxiomMath/BandMatrixQUE} contributes $59{,}412$ live declarations ($47{,}210$ sorry-free theorems) formalizing random band-matrix Green's functions, Wegner/Minami estimates, and delocalization/QUE (witnessed by \code{ERClause1.norm_fourierGreenKernel_le_theta_height} and \code{greenDifference_div_width_near_domain}). These supply the exact discrete finite-bandwidth precursor to \textbf{Barry Simon's Problems \#1--\#3} (\code{SIMON2000-01..03}: 3D extended states, 2D Anderson localization, and quantum diffusion).
+  \item \textbf{\code{erh-totally-real} Brumer--Stark + \code{grh-lean} Tight Frames $\longleftrightarrow$ Zauner SIC-POVMs \& Hilbert's 12th (\code{INVIS-BRIDGE-23} / \code{BRIDGE_B::02}):} Zauner's symmetric informationally complete quantum measurements in $\C^d$ (\code{WIKI-028}, \code{LEAN-CONJ-OPENQUANTU-23}) are maximal complex equiangular tight frames whose fiducial overlaps are square roots of Stark units generating ray class fields of $\Q(\sqrt{(d+1)(d-3)})$ (Hilbert's 12th Problem, \code{HILBERT-12}). Our graph reveals that \emph{both} formal components now sit side by side in Lean~4: \code{erh-totally-real} ($63{,}062$ decls; \code{New.Colmez.exists_generator_of_stable_transfer}, \code{DasguptaKakde.lean}) and \code{grh-lean}'s finite normalized tight frames (\code{TightFrames.lean}, $35{,}059$ decls), opening a concrete path to Lean-certify Stark-unit SIC fiducials in prime dimensions $d = 5, 7, 11, 19, 23$.
+  \item \textbf{\code{grh-lean} Behrend/Shapira 3-AP-Free Tower $\longleftrightarrow$ Cap Sets, Szemer\'edi \& Ben Green 100 (\code{INVIS-BRIDGE-15} / \code{BRIDGE_B::03}):} Deep inside \code{grh-lean/grh/src/New/Reduction/Data/Existence.lean:80} lies a sorry-free Shapira/Behrend high-dimensional sphere-point construction (\code{New.exists_three_term_free}) preventing Frobenius collisions in Kummer charts. Paired with \code{math-inc/KakeyaFiniteFields}, it directly attacks \textbf{Ben Green \#6, \#8, \#13} (\code{GREEN-006/008/013}), \textbf{Cap Sets}, \textbf{Szemer\'edi}, and \textbf{Golomb Ruler $G(29)$}, while inviting Kelley--Meka-tight sparse sets to compress \code{grh-lean}'s $T \sim x^{11}$ Iwasawa tower degree.
+  \item \textbf{\code{Zeta23} Sylvester Inertia + Wave-9 $LDL^\top$ Lean Soundness $\longleftrightarrow$ $C_{1a}$, Erd\H{o}s \#36, De Bruijn--Newman \& Grothendieck (\code{INVIS-BRIDGE-14}, \code{INVIS-BRIDGE-21}, \code{BRIDGE_B::01}):} \code{Zeta23}'s \code{decide}-checked $N=256$ near-CUE stability certificate (\code{xiPrime_zeros_in_open_critical_strip}, \code{ceiling_stability}) shares the exact compact-support Fourier-positivity duality governing $C_{1a}$, Erd\H{o}s~\#36 ($C_{1b}$), generalized Epstein/Davenport--Heilbronn De Bruijn--Newman constants (\code{TEORTH-OPT-21B/21C}), and our Wave-9 \code{AutocorrelationC1aFramework.lean} (\code{ldlt_posDef_unitLower_real}). Transplanting our 2-pass certified OBBT + \JS{} exact-SDP routine branch-and-bound directly targets real/complex \textbf{Grothendieck constants} (\code{TEORTH-OPT-10A/10B}), \textbf{Spencer's 6-SD constant} (\code{TEORTH-OPT-10C}), and planar unit-triangle avoidance (\code{TEORTH-OPT-100A}).
+  \item \textbf{\code{AxiomMath/AreaLaw2D} + \JS{} Exact SDP $\longleftrightarrow$ Markus Grassl QECC Gaps (\code{INVIS-BRIDGE-02}):} \code{AreaLaw2D} ($5{,}406$ decls; \code{AreaLaw.eq_smul_of_hasGlobalGap}) formalizes AGSP Chebyshev polynomial approximations structurally dual to quantum MacWilliams/Rains SDP bounds on Grassl's smallest open quantum stabilizer distance gaps \code{[[14,3,4..5]]_2} (\code{GRASSL-QECC-GF2-14-3}) and \code{[[16,5,4..5]]_2}, plus IQOQI classical capacity additivity (\code{IQOQI-OQP-169}).
+  \item \textbf{\code{equational_theories} + \code{CFSGCorollary} + \JS{} \code{CertSAT} $\leftrightarrow$ 48 Kourovka \code{\\ai} Problems (\code{INVIS-BRIDGE-10, 18}):} Fusing $14{,}401$ finite-magma Lean~4 refutation patterns (\code{Asterix.Equation65_facts}), \code{AxiomMath/CFSGCorollary} ($1{,}163$ decls; \code{TypeE7}/\code{TypeE8} root lemmas), and \JS{} proof-producing CDCL routine strict-LRAT search creates an automated verification and countermodel-hunting pipeline for all \textbf{$48$ Kourovka~21st-edition \code{\\ai} AI-claimed group-theory proofs} (\code{KOUROVKA-10-32, 10-43, 10-44, 10-52}, \ldots) and Markel's $S_3$ conjecture---already validated in Wave-10A by Miner~E's Lean~4.33.1 partial closures of Kourovka~20.76.
+  \item \textbf{\code{AxiomMath/MMP} (Dim $\le 4$) + \code{AxiomMath/Weil} $\leftrightarrow$ Kirby 4-Manifolds, Yau \& Tate (\code{INVIS-BRIDGE-06, 24}):} Uniting $74{,}275$ Minimal Model Program declarations (including \code{PolarizationPositivity.exists_pos_eval_eq_of_isAmple} and \code{MMP.SmoothLocusConnected.modelHypersurface}) with $9{,}880$ \code{Weil} cohomology declarations and $415$ freshly ingested Kirby problems bridges directly to \textbf{Kirby~4.111} (Eliashberg Lagrangian embeddings), \textbf{Arnold~1972-33} (Hamiltonian fixed points), \textbf{Yau~1982 \#1 / 1990 \#11}, and the \textbf{Tate Conjecture} (\code{SUBCONJ-SHIMURA-TATE}).
+  \item \textbf{Further High-Impact Bridges (\code{INVIS-BRIDGE-03, 04, 07, 08, 09, 12, 13, 16, 17}):} \code{Sphere-Packing-Lean} + \JS{} exact-SDP routine $\leftrightarrow$ $K(6), K(7)$ (\code{BRIDGE-03}); \code{fpvandoorn/carleson} time-frequency tiles + Guth--Maynard $\leftrightarrow$ Tao Kakeya $C_{3b}, C_{3c}$ (\code{BRIDGE-04}); \code{AnalyticRankExpDecay} + \code{BSDTamagawa} + \code{ICL/FLT} $\leftrightarrow$ Fontaine--Mazur / BSD (\code{BRIDGE-07}); \code{Mordell} + ERH Colmez Faltings Heights $\leftrightarrow$ Zilber--Pink / Vojta (\code{BRIDGE-08}); \code{Zeta5Irrational} + \code{RiemannJensen} $\leftrightarrow$ Zhang--Zagier $C_{82a}$ (\code{BRIDGE-09}); \code{Srg85AutomorphismStructural.lean} cyclotomic descent $\leftrightarrow$ post-2026 Hadamard $>2000$ \& Conway~99 (\code{BRIDGE-16}); and \JS{} VIPR~1.1 + exact-SDP routine $\leftrightarrow$ MIPLIB~2017 open models (\code{tokyometro}, \code{sct1}) and QAPLIB \code{Sko42/49} (\code{BRIDGE-17}).
+\end{enumerate}
+
+\subsection{Closed-Loop Validation Across Companion Papers 1--3, 5, and 6}
+
+Rather than functioning as a static index, the Black-Hole Math Graph Universe operationally guided Waves~5--10A across our six-paper programme: \textbf{Paper~1} established a Double All-Time World Record on Erd\H{o}s's Minimum Overlap constant ($19{,}031{,}817/50{,}000{,}000 = 0.3806363400 < C_{1b} \le 0.380854896843755013$: $39$ gapless intervals and $78/78$ exact PD matrices via \JS{} exact SDP, post-repair $80$-dps \code{mpmath.iv} + Wolfram~15.0 SHA \code{7ca0895d42656826} after zero-shared-code referee remediation of \code{E36-DEFECT-01}, plus Wave-10A Breaker~C $N=219{,}136$ UB) alongside Lean~4.33.1 \code{ErdosOverlapVariational.lean}; \textbf{Paper~2} delivered $G(11)=72$ ($2.055\,\mathrm{GB}$ strict LRAT), $23/23$ \JS{} proof-producing CDCL routine closures, and \code{Eq677=>255} through $n=8$ ($72.7\,\mathrm{MB}$ LRAT); \textbf{Paper~3} compiled $49$ receipted locally kernel-verified, \code{\#print axioms}-clean Lean~4.33.1 modules ($39$ ingested through the \code{20:44 UTC} Memgraph sync plus $10$ post-sync Wave-10A Miner~D modules totaling $7{,}482$ lines and $83$ audited theorems, with $10$ additional Miner~C modules compiled pending final receipt) closing \code{GraphConjecture84}, $7$ additional \code{WrittenOnTheWallII} conjectures, Rudin's uniqueness disproof, OEIS equivalences, Kourovka~20.76 partial closures, Leinster$\leftrightarrow$OddPerfect, and our $5$ quantitative RH/GRH bridges; \textbf{Paper~5} established the December~12 Double World Record on $C_{1a}$ ($701/500 = 1.402 \le C_{1a} \le 1.502664613334416\ldots$), four optimization records from \code{teorth/optimizationproblems} ($C_{3b}, C_{3c}, C_{59a}, C_{82a}$), exact zero-float kissing bounds $K(7)\le 134, K(6)\le 78, K(5)\le 45, K(8)=240, K(24)=196560$ (catching $5$ MOSEK float64 false optima), and $16/16$ dual-verified GPU AlphaEvolve witnesses; and dedicated \textbf{Paper~6} united our $3{,}772$-line \tier{1} Lean~4.33.1 structural theory of $\mathrm{srg}(85,42,20,21)$ with permanent native \code{aarch64} Oracle ARM $A_5$ strict-LRAT closure ($156/156$ proofs, $1.634\,\mathrm{GB}$), \code{d5:id:12} $100.00\%$ closure ($6{,}316/6{,}316$, $28.315\,\mathrm{GB}$ strict LRAT), and Wave-10A \code{z10:id:4} $100.00\%$ closure ($98/98$ cubes, raising closed $D_5/Z_{10}$ actions to $8/15$, with \JS{} proof-producing CDCL routine achieving a $7.84\times$ smaller verified LRAT proof on \code{Q\#46}).
+
+% ==============================================================================
+\section{Conclusions and Governance Outlook}
+\label{sec:conclusions}
+% ==============================================================================
+
+The 2024--2026 proliferation of AI-assisted formal and informal mathematics has elevated adversarial epistemic governance from a peripheral documentation task to a foundational systems invariant. By integrating (i)~zero-trust security and 4-tier epistemic governance (\code{SEC-INV-01..03}, \code{MATH-INV-01..04}, \code{AUD-INV-01..03}, \code{PLAN-INV-01..02}) with MKG 8-verb endpoint-closure protection, (ii)~a $1{,}155{,}919$-node, $2{,}826{,}860$-edge, $11$-prover ($14$-ecosystem), $178$-corpus Memgraph Black-Hole Math Graph Universe operating in just $1.72\,\mathrm{GiB}$ RSS, (iii)~$100\%$ declaration-level structural extraction of the $12$-corpus RH/GRH/Zeta ecosystem ($1.206\mathrm{M}$ reference edges, exact $27$-edge $3$-axiom cone, Layer-A non-implication guardrails, and $5$ first-party Lean~4.33.1 quantitative bridge modules), and (iv)~sovereign \textbf{\JS{} v62} exact certification coupled to $25$ live-discovered cross-domain invisible bridge families ($84$ edges), this architecture provides a reproducible blueprint for scaling formal mathematical knowledge graphs past one million theorems without sacrificing soundness, cryptographic auditability, or security.
+
+Open engineering priorities tracked transparently in Backlog \code{B1}--\code{B7} (Appendix~\ref{app:repro}) include quarantining the legacy static \code{openai_math_memgraph.cypher} dump, retiring hardcoded paths in legacy one-off scripts, proving the single tracked placeholder axiom in \code{Hadamard.lean}, and automating IEANTN-style SHA-fingerprint \code{.cert.json} sidecars for every \JS{} certificate and synthesized Lean lemma. As machine-checked mathematics scales toward tens of millions of declarations, explicit non-implication boundaries, zero-shared-code exact verification, and fail-closed epistemic tiering remain the indispensable foundation for trustworthy human--AI discovery.
+
+\begin{thebibliography}{27}
+\bibitem{Bastounis2026}
+A.~Bastounis, F.~Circelli, and A.~C.~Hansen, ``Audit of natural-language vs.\ Lean~4 formalizations in AI-generated fluid dynamics proofs,'' arXiv:2610.08144 (Oct~6, 2026).
+
+\bibitem{Koethe2026}
+T.~Adamczewski et al.\ (GPT-6 Astra / Epoch~AI), ``Disproof of K\"othe's Conjecture,'' \code{github.com/tadamcz/koethe}, arXiv:2609.07996 and arXiv:2609.15080 (Sept~2026).
+
+\bibitem{Moshkovitz2026}
+D.~Moshkovitz, ``On the Proof of the Unique Games Conjecture,'' \emph{ECCC Technical Report} TR26-353 (Nov~29, 2026); accompanying \code{openai/math} Family~102.
+
+\bibitem{Banks2026}
+W.~D.~Banks, ``On the OpenAI proof that Landau--Siegel zeros do not exist,'' arXiv:2610.15483 (Oct~11, 2026); see also B.~Kerr, arXiv:2610.21099 (2026).
+
+\bibitem{DeepMindPINN2025}
+Y.~Wang et al.\ (Google DeepMind), ``Discovery of unstable singularities,'' arXiv:2509.14185 (Sept~17, 2025).
+
+\bibitem{Zhou2026}
+Z.~Zhou, D.~Terzopoulos, and Y.~N.~Wu, ``Compressing Lean Proofs into Faithful and Concise Human Mathematical Language: A Case Study on the Riemann Hypothesis,'' arXiv:2612.13303 (2026).
+
+\bibitem{Schiller2026}
+E.~Schiller, ``Does a Trivially True Predicate Invalidate a Kernel-Checked Proof? An Independent Build and Dependency Audit of the Alp\"oge Lean Archive for the Riemann Hypothesis,'' arXiv:2611.37492 (2026).
+
+\bibitem{Takamatsu2026}
+K.~Takamatsu et al., ```Not Used Elsewhere' Is Not `Unused' in a Lean Formalization of the Riemann Hypothesis: Reverse Lookup Against the Compiled Index,'' arXiv:2611.37167 (2026).
+
+\bibitem{AlpogeFurman2026}
+L.~Alp\"oge and R.~Furman, ``More than two thirds of the zeta zeros are simple and on the critical line,'' arXiv:2608.13637 (2026); formalized in \code{anthropics/formal-math/zeta23}.
+
+\bibitem{GuthMaynard2026}
+L.~Guth and J.~Maynard, ``New large value estimates for Dirichlet polynomials,'' \emph{Annals of Mathematics} \textbf{203}(2) (2026), 623--675; arXiv:2405.20552.
+
+\bibitem{TaoTrudgianYang2025}
+T.~Tao, T.~Trudgian, and A.~Yang, ``New exponent pairs, zero density estimates, and zero additive energy estimates: a systematic approach,'' arXiv:2501.16779 (2025); \code{teorth/expdb}.
+
+\bibitem{Suzuki2024}
+M.~Suzuki, ``On variants of Chebyshev's conjecture,'' \emph{The Ramanujan Journal} (2024); arXiv:2411.07436.
+
+\bibitem{DKSW2023}
+S.~Dasgupta, M.~Kakde, J.~Silliman, and J.~Wang, ``The Brumer--Stark Conjecture over $\Z$,'' \code{arXiv:2310.16399v1} (2023); cf.\ S.~Dasgupta and M.~Kakde, \emph{Annals of Mathematics} \textbf{197}(1) (2023), 289--388; X.~Yuan and S.-W.~Zhang, \emph{Annals of Mathematics} \textbf{187}(2) (2018), 533--638 (Erratum \textbf{198}(2), 2023).
+
+\bibitem{TrudgianYang2023}
+T.~Trudgian and A.~Yang, ``Toward optimal exponent pairs,'' arXiv:2306.05599 (2023).
+
+\bibitem{PlattTrudgian2021}
+D.~Platt and T.~Trudgian, ``The Riemann hypothesis is true up to $3\cdot 10^{12}$,'' \emph{Bull.\ London Math.\ Soc.} \textbf{53}(3) (2021), 792--797; arXiv:2004.09765.
+
+\bibitem{RodgersTao2020}
+B.~Rodgers and T.~Tao, ``The De Bruijn--Newman constant is non-negative,'' \emph{Forum of Mathematics, Pi} \textbf{8} (2020), e6; arXiv:1801.05914.
+
+\bibitem{Robin1984}
+G.~Robin, ``Grandes valeurs de la fonction somme des diviseurs et hypoth\`ese de Riemann,'' \emph{J.\ Math.\ Pures Appl.} \textbf{63} (1984), 187--213.
+
+\bibitem{Lagarias2002}
+J.~C.~Lagarias, ``An elementary problem equivalent to the Riemann hypothesis,'' \emph{Amer.\ Math.\ Monthly} \textbf{109}(6) (2002), 534--543.
+
+\bibitem{Li1997}
+X.-J.~Li, ``The positivity of a sequence of numbers and the Riemann hypothesis,'' \emph{J.\ Number Theory} \textbf{65}(2) (1997), 325--333.
+
+\bibitem{AlaogluErdos1944}
+L.~Alaoglu and P.~Erd\H{o}s, ``On highly composite and similar numbers,'' \emph{Trans.\ Amer.\ Math.\ Soc.} \textbf{56}(3) (1944), 448--469.
+
+\bibitem{Weinberger1973}
+P.~J.~Weinberger, ``Exponents of the class groups of complex quadratic fields,'' \emph{Acta Arithmetica} \textbf{22} (1973), 117--124.
+
+\bibitem{Bach1990}
+E.~Bach, ``Explicit bounds for primality testing and related problems,'' \emph{Mathematics of Computation} \textbf{55}(191) (1990), 355--380.
+
+\bibitem{Hooley1967}
+C.~Hooley, ``On Artin's conjecture,'' \emph{J.\ Reine Angew.\ Math.} \textbf{225} (1967), 209--220.
+
+\bibitem{OdlyzkoTeRiele1985}
+A.~M.~Odlyzko and H.~J.~J.~te Riele, ``Disproof of the Mertens conjecture,'' \emph{J.\ Reine Angew.\ Math.} \textbf{357} (1985), 138--160.
+
+\bibitem{Deligne1974}
+P.~Deligne, ``La conjecture de Weil.~I,'' \emph{Publ.\ Math.\ IH\'ES} \textbf{43} (1974), 273--307.
+
+\bibitem{Kourovka2026}
+E.~I.~Khukhro and V.~D.~Mazurov (eds.), \emph{Unsolved Problems in Group Theory: The Kourovka Notebook}, 21st Edition, arXiv:1401.0300 (Nov~30, 2026).
+
+\bibitem{WorkspaceReceipts2026}
+S.~Iordanis, Black-Hole Math Graph Universe \& \JS{} v62 Verification Receipts: \code{ADVERSARIAL_PROJECT_AUDIT_20261212.md}, \code{RH_GRH_ZETA_UNIVERSE_REPORT.md}, \code{new_corpora_manifest.json}, \code{sync_receipt.json}, \code{invisible_bridges_discovered.json}, \code{lean_factory_receipt.json}, and \code{pure_lean_miner_e/discoveries_receipt.json} (Dec~12, 2026).
+\end{thebibliography}
+
+% ==============================================================================
+\clearpage
+\appendix
+% ==============================================================================
+
+\section{Complete 178-Corpus, 11-Prover (14-Ecosystem), and 7,130 Open-Problem Census Ledger}
+\label{app:census}
+
+\subsection{Reconciled Post-Wave-10A 11-Prover (14-Ecosystem) \texorpdfstring{\code{:FormalTheorem}}{FormalTheorem} Census}
+
+Table~\ref{tab:14-provers-post} reconciles all $1{,}064{,}474$ \code{:FormalTheorem} vertices in the live post-Wave-10A Memgraph universe across $11$ distinct proof assistants ($14$ formal Memgraph \code{prover} ecosystem tags: Lean~4 occupies tags~1--2, Isabelle occupies tags~9 and~12, and Flyspeck is a HOL~Light/Isabelle formalization) from the pre-Wave-10A baseline ($459{,}349$) plus Stage~2A RH/GRH/Zeta declarations ($276{,}572 = 276{,}061$ \code{Lean 4 / Mathlib} $+ 511$ \code{ANTEDB / Python-TeX}), Stage~3D newly harvested corpora ($328{,}408$ \code{Lean 4 / Mathlib}), and Stage~4D Wave-9 Lean~4.33.1 theorems ($145$ \code{Lean 4 / Mathlib}).
+
+\begin{table}[htbp]
+\centering
+\caption{Exact reconciled post-Wave-10A \code{:FormalTheorem} census across all $11$ distinct proof assistants ($14$ formal prover/library ecosystem tags: $2$ Lean~4 tags $+ 12$ non-Lean-4 ecosystems, plus $511$ ANTEDB hybrid entries and $39$ tracked legacy null-prover nodes $= 1{,}064{,}474$ exact total).}
+\label{tab:14-provers-post}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rL{4.8cm}R{2.1cm}R{2.1cm}R{2.3cm}R{1.6cm}@{}}
+\toprule
+\# & Proof-Assistant / Formal Ecosystem & Pre-Wave-10A & Wave-10A Added & Post-Wave-10A Total & Share (\%) \\
+\midrule
+1 & Lean 4 / Mathlib (Unified Tag) & $23{,}501$ & $+604{,}614$ & $\mathbf{628{,}115}$ & $59.01\%$ \\
+2 & Lean 4 (Wave-5 Black-Hole Tag) & $180{,}734$ & $0$ & $\mathbf{180{,}734}$ & $16.98\%$ \\
+3 & HOL Light & $52{,}968$ & $0$ & $52{,}968$ & $4.98\%$ \\
+4 & Mizar / MML & $48{,}583$ & $0$ & $48{,}583$ & $4.56\%$ \\
+5 & Metamath & $48{,}406$ & $0$ & $48{,}406$ & $4.55\%$ \\
+6 & Coq / Rocq & $33{,}117$ & $0$ & $33{,}117$ & $3.11\%$ \\
+7 & ACL2 (v8.7 Core \& Books) & $19{,}910$ & $0$ & $19{,}910$ & $1.87\%$ \\
+8 & Flyspeck (Kepler Proof) & $18{,}032$ & $0$ & $18{,}032$ & $1.69\%$ \\
+9 & Isabelle/HOL & $9{,}925$ & $0$ & $9{,}925$ & $0.93\%$ \\
+10 & Metamath Zero (MM0) & $9{,}588$ & $0$ & $9{,}588$ & $0.90\%$ \\
+11 & Agda & $8{,}429$ & $0$ & $8{,}429$ & $0.79\%$ \\
+12 & Isabelle/AFP & $2{,}968$ & $0$ & $2{,}968$ & $0.28\%$ \\
+13 & Lambdapi / Dedukti & $2{,}660$ & $0$ & $2{,}660$ & $0.25\%$ \\
+14 & Lean 3 & $489$ & $0$ & $489$ & $0.05\%$ \\
+--- & ANTEDB / Python-TeX (\code{teorth/expdb}) & $0$ & $+511$ & $511$ & $0.05\%$ \\
+--- & Legacy \code{<NULL>} Prover (Tracked Guard) & $39$ & $0$ & $39$ & $<0.01\%$ \\
+\midrule
+& \textbf{TOTAL (\code{:FormalTheorem})} & $\mathbf{459{,}349}$ & $\mathbf{+605{,}125}$ & $\mathbf{1{,}064{,}474}$ & $\mathbf{100.00\%}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Complete 178-Corpus Inventory (123 Pre-Wave-9 + 55 Wave-9/10A Corpora)}
+
+Table~\ref{tab:pre-w9-123} classifies all $123$ pre-Wave-9 \code{:Corpus} nodes (\code{gap_audit_before.json}) into eight verified structural families, and Table~\ref{tab:w9-55corpora} enumerates all $55$ newly ingested Wave-9/10A corpora ($37$ shallow-cloned GitHub repositories totaling $1{,}847.73\,\mathrm{MB}$ and $328{,}408$ extracted Lean~4 declarations plus $18$ primary archives and metadata registries; $123 + 55 = \mathbf{178}$ exact total).
+
+\begin{table}[htbp]
+\centering
+\caption{Complete family taxonomy of the $123$ pre-Wave-9 \code{:Corpus} nodes verified in \code{gap_audit_before.json}.}
+\label{tab:pre-w9-123}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{4.15cm}R{0.8cm}L{10.5cm}@{}}
+\toprule
+Pre-Wave-9 Corpus Family & Count & Representative Verified \code{:Corpus} IDs \& Scope \\
+\midrule
+RH / GRH / Zeta Ecosystem & $19$ & \code{lsernau/grh-lean}, \code{riemann-hypothesis}, \code{erh-totally-real}, \code{RamanujanPetersson}, \code{zeta23}, \code{PNT+}, \code{IEANTN}, \code{strongpnt}, \code{expdb}, \code{alpoge_dec2026_statements_only}, \code{alpoge_remark.pdf} ($19$ legacy catalog + Black-Hole \code{:Corpus} vertices mapping to the $12$ physical extracted RH/GRH/Zeta corpora). \\
+OpenAI / K\"othe / FirstProof & $20$ & \code{openai/math} ($376$ families), \code{tadamcz/koethe}, \code{ten-proofs}, \code{NavierStokesAndEuler}, \code{openai-imo-2025-proofs}, \code{1stproof/batch-1..3}, \code{halfproof-harness}, \code{oss-problem-solving}, \code{math-solve-oss-FP}. \\
+Google DeepMind AI Math & $18$ & \code{formal-papers}/\code{PaperLib} ($24{,}807$ papers), \code{formal-conjectures-latest}, \code{superhuman}, \code{cohen_lenstra} (3/5-torsion), \code{Erdos-Hajnal}, \code{LEAP}, \code{AlphaProof Nexus}, \code{AlphaEvolve} ($67/68$ probs), \code{AlphaGeometry2}, \code{Aletheia}, \code{IMO-Bench}, \code{FunSearch}. \\
+Anthropic Formal Math (Other) & $8$ & \code{fermats-last-theorem} ($1.05\mathrm{M}$ upstream \code{nanoda}-attested decls; sparse local checkout of $64$ \code{.lean} files), \code{3sum-apsp}, \code{eth}, \code{vp-vnp}, \code{lattices}, \code{isp-hilbert-spaces} (+ umbrella nodes). \\
+Classical Multi-Prover Libraries & $11$ & \code{ACL2 v8.7} ($19{,}910$), \code{UniMath/Coq} ($22{,}926$), \code{ITPEval} ($28{,}358$), \code{miniF2F} ($1{,}792$), \code{PISA/Isabelle} ($3{,}000$), \code{Lambdapi/Dedukti} ($2{,}660$), \code{DeepMath/HOList}, \code{teorth/pfr} ($1{,}004$), \code{Cambridge ATP}, \code{Proof-Pile-2}, \code{CORPUS-DISCOVERIES-2026-LEAN4}. \\
+Anabelian / Project LANA / RIMS & $6$ & \code{CORPUS-LANA-IUT} ($2{,}571$ decls), \code{LANA-GENL}, \code{LANA-BELYI}, \code{LANA-THETA}, \code{LANA-REPORT}, \code{MOCHIZUKI-RIMS} ($104$ PDFs + Scholze--Stix). \\
+Academic Monographs \& Notes & $3$ & \code{CORPUS-CAM-NOTES-TRIPOS} ($5{,}843$ informal statements), \code{BEYOND-CATEGORY-TOPOS}, \code{NTUA-PROFESSORS} ($35$ SEMFE monographs). \\
+Curated Domain Literature (\tier{2}) & $38$ & Structured literature \& technical monograph archives (\code{GTM}, \code{kolxo}, \code{Math Complete}, \code{SEMFE}, optimization, probability, quantum, numerical analysis, game theory). \\
+\midrule
+\textbf{Pre-Wave-9 Subtotal} & $\mathbf{123}$ & Combined with $+55$ Wave-9/10A corpora (Table~\ref{tab:w9-55corpora}) $\Longrightarrow \mathbf{178}$ live \code{:Corpus} nodes. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+{\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{longtable}{@{}L{3.75cm}L{3.35cm}L{1.1cm}R{1.05cm}R{1.3cm}R{0.95cm}R{1.1cm}R{0.55cm}@{}}
+\caption{Complete inventory of all $55$ Wave-9/10A newly acquired \code{:Corpus} nodes ($37$ cloned GitHub repositories + $18$ primary archives and bibliographic metadata corpora; total live corpora $= 123 + 55 = 178$). Note: \code{plby/lean-proofs} ($668$) counts extracted \code{src/latest} files out of $43{,}587$ historical snapshot files, and the \code{Files} subtotal ($23{,}710$) sums the $35$ Lean-containing cloned repositories (excluding the two Markdown/YAML repos $139\mathrm{md}$ and $1{,}221\mathrm{y}$).}
+\label{tab:w9-55corpora}\\
+\toprule
+Corpus ID & Repository / Source & Commit & Files & 0-Sorry Thm & Sorry / Open & Defs / Structs & Ax. \\
+\midrule
+\endfirsthead
+\multicolumn{8}{c}{\scriptsize\emph{Table~\ref{tab:w9-55corpora} continued from previous page}}\\
+\toprule
+Corpus ID & Repository / Source & Commit & Files & 0-Sorry Thm & Sorry / Open & Defs / Structs & Ax. \\
+\midrule
+\endhead
+\midrule
+\multicolumn{8}{r}{\scriptsize\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{8}{@{}l}{\textbf{Part I: 37 Shallow-Cloned GitHub Repositories ($1{,}847.73\,\mathrm{MB}$ on \code{D:}; $328{,}408$ Extracted Declarations)}}\\
+\midrule
+\code{CORPUS-AXIOM-MMP} & \code{AxiomMath/MMP} (Dim $\le 4$) & \code{53e5ba1a} & $2{,}269$ & $64{,}359$ & $0$ & $9{,}916$ & $0$ \\
+\code{CORPUS-AXIOM-BANDMATRIX-QUE} & \code{AxiomMath/BandMatrixQUE} & \code{ad595200} & $5{,}387$ & $47{,}210$ & $3$ & $12{,}199$ & $0$ \\
+\code{CORPUS-AXIOM-DEDEKIND-ZETA-ZEROFREE} & \code{AxiomMath/DedekindZetaZeroFree} & \code{15f9d0d3} & $5{,}528$ & $39{,}318$ & $2$ & $14{,}803$ & $0$ \\
+\code{CORPUS-PLBY-LEAN-PROOFS} & \code{plby/lean-proofs} (\code{src/latest}) & \code{8822f7dd} & $668$ & $36{,}180$ & $1$ & $12{,}351$ & $4$ \\
+\code{CORPUS-TEORTH-EQUATIONAL-THEORIES} & \code{teorth/equational_theories} & \code{5701d2b3} & $1{,}348$ & $13{,}175$ & $0$ & $1{,}225$ & $1$ \\
+\code{CORPUS-AXIOM-WEIL} & \code{AxiomMath/Weil} & \code{27cdb204} & $980$ & $7{,}145$ & $0$ & $2{,}735$ & $0$ \\
+\code{CORPUS-AXIOM-ANALYTIC-RANK-EXPDECAY} & \code{AxiomMath/AnalyticRankExpDecay} & \code{9784152c} & $386$ & $5{,}598$ & $3$ & $1{,}028$ & $0$ \\
+\code{CORPUS-GDM-FORMAL-CONJECTURES-20261212} & \code{google-deepmind/formal-conjectures} & \code{9bc65dac} & $2{,}371$ & $5{,}523$ & $5{,}590$ & $4{,}595$ & $1$ \\
+\code{CORPUS-AXIOM-COLLATZ-DENSITY} & \code{AxiomMath/CollatzPositiveDensity} & \code{c2e1f71e} & $1{,}050$ & $5{,}395$ & $4$ & $1{,}269$ & $0$ \\
+\code{CORPUS-AXIOM-BSD-TAMAGAWA} & \code{AxiomMath/BSDTamagawa} & \code{5cdbc198} & $317$ & $4{,}550$ & $60$ & $687$ & $0$ \\
+\code{CORPUS-AXIOM-AREALAW-2D} & \code{AxiomMath/AreaLaw2D} & \code{7768136b} & $335$ & $4{,}330$ & $3$ & $1{,}073$ & $0$ \\
+\code{CORPUS-OPENAI-PRIME-GAPS-186} & \code{openai/PrimeGaps186} & \code{61340d0b} & $2$ & $3{,}457$ & $3$ & $549$ & $6$ \\
+\code{CORPUS-AXIOM-MORDELL} & \code{AxiomMath/Mordell} (Faltings) & \code{56788499} & $432$ & $2{,}866$ & $0$ & $445$ & $0$ \\
+\code{CORPUS-AXIOM-PRIME-GAPS-LIB} & \code{AxiomMath/PrimeGapsLib} & \code{1faa7b14} & $420$ & $2{,}690$ & $6$ & $863$ & $0$ \\
+\code{CORPUS-CARLESON-LEAN} & \code{fpvandoorn/carleson} & \code{3778cdb7} & $129$ & $2{,}443$ & $14$ & $338$ & $0$ \\
+\code{CORPUS-ICL-FLT-BLUEPRINT} & \code{ImperialCollegeLondon/FLT} & \code{af239faa} & $271$ & $2{,}095$ & $37$ & $791$ & $3$ \\
+\code{CORPUS-AXIOM-RIEMANN-JENSEN} & \code{AxiomMath/RiemannJensen} & \code{99f4e82d} & $152$ & $2{,}031$ & $4$ & $440$ & $0$ \\
+\code{CORPUS-AXIOM-ZETA5-IRRATIONAL} & \code{AxiomMath/Zeta5Irrational} & \code{ac05f15d} & $504$ & $1{,}954$ & $2$ & $247$ & $0$ \\
+\code{CORPUS-AXIOM-CFSG-COROLLARY} & \code{AxiomMath/CFSGCorollary} & \code{22c642fc} & $91$ & $917$ & $2$ & $244$ & $0$ \\
+\code{CORPUS-SPHERE-PACKING-LEAN} & \code{Sphere-Packing-Lean} (8D) & \code{28fb520f} & $75$ & $747$ & $47$ & $184$ & $2$ \\
+\code{CORPUS-AXIOM-LYONS-WHITE} & \code{AxiomMath/LyonsWhite} & \code{56f3f0fd} & $82$ & $583$ & $3$ & $124$ & $0$ \\
+\code{CORPUS-AXIOM-PUTNAM2025} & \code{AxiomMath/Putnam2025} & \code{2653cded} & $26$ & $443$ & $12$ & $87$ & $0$ \\
+\code{CORPUS-MATHINC-FRONTIERMATH-HYPERGRAPHS} & \code{math-inc/FrontierMathOpen-Hyp.} & \code{0f5a301e} & $5$ & $335$ & $0$ & $129$ & $0$ \\
+\code{CORPUS-OPENAI-LONG-GAPS-PRIMES} & \code{openai/LongGapsBetweenPrimes} & \code{03a1190d} & $2$ & $244$ & $1$ & $77$ & $0$ \\
+\code{CORPUS-AXIOM-IMO2026} & \code{AxiomMath/IMO2026} & \code{c5a6a089} & $13$ & $213$ & $15$ & $81$ & $0$ \\
+\code{CORPUS-AXIOM-ERDOS-PUBLIC} & \code{AxiomMath/erdos-public} & \code{3ccf48c7} & $14$ & $148$ & $22$ & $88$ & $0$ \\
+\code{CORPUS-MATHINC-ERDOS1196} & \code{math-inc/Erdos1196} & \code{02fba13b} & $14$ & $123$ & $0$ & $31$ & $0$ \\
+\code{CORPUS-HARMONIC-IMO2025} & \code{harmonic-ai/IMO2025} (Aristotle) & \code{72b62405} & $13$ & $95$ & $5$ & $29$ & $0$ \\
+\code{CORPUS-AXIOM-GDM-FC} & \code{AxiomMath/gdm-formal-conjectures} & \code{7944bd15} & $5$ & $66$ & $3$ & $13$ & $0$ \\
+\code{CORPUS-MATHINC-RH-CURVES} & \code{math-inc/RiemannHypothesisCurves} & \code{c99880df} & $10$ & $49$ & $0$ & $6$ & $0$ \\
+\code{CORPUS-MATHINC-KAKEYA-FF} & \code{math-inc/KakeyaFiniteFields} & \code{3f514e30} & $2$ & $9$ & $0$ & $1$ & $0$ \\
+\code{CORPUS-PUTNAMBENCH} & \code{trishullab/PutnamBench} & \code{5fb50bbc} & $674$ & $0$ & $672$ & $371$ & $0$ \\
+\code{CORPUS-PROOFNET-LEAN4} & \code{rahul3613/ProofNet-lean4} & \code{6deae98b} & $13$ & $0$ & $360$ & $12$ & $0$ \\
+\code{CORPUS-GDM-FORMAL-PUTNAM-LIKE} & \code{google-deepmind/formal-putnam-like} & \code{636c2d46} & $97$ & $0$ & $96$ & $59$ & $0$ \\
+\code{CORPUS-MATHINC-FORMALQUALBENCH} & \code{math-inc/FormalQualBench} & \code{efaa113c} & $25$ & $0$ & $23$ & $17$ & $0$ \\
+\code{CORPUS-TEORTH-OPTIMIZATIONPROBLEMS} & \code{teorth/optimizationproblems} & \code{b722cb9a} & $139\mathrm{md}$ & --- & --- & --- & --- \\
+\code{CORPUS-TEORTH-ERDOSPROBLEMS} & \code{teorth/erdosproblems} ($1{,}221$) & \code{94ee21c8} & $1{,}221\mathrm{y}$ & --- & --- & --- & --- \\
+\midrule
+\textbf{Subtotal (37 Cloned Repos)} & --- & --- & $\mathbf{23{,}710}$ & $\mathbf{254{,}291}$ & $\mathbf{6{,}993}$ & $\mathbf{67{,}107}$ & $\mathbf{17}$ \\
+\midrule
+\multicolumn{8}{@{}l}{\textbf{Part II: 18 Primary Open-Problem Archives, Giant Metadata-Only Repos, \& 2025--2026 Registries}}\\
+\midrule
+\code{CORPUS-KOUROVKA-21-2026} & Kourovka 21st Ed.\ (\code{21tkt.tex}) & \code{1401.0300} & \multicolumn{5}{L{5.6cm}}{$1{,}921$ problems extracted ($48$ \code{\\ai} AI-claimed)} \\
+\code{CORPUS-KIRBY-1997-K3-2026} & Kirby Problem List (UC Berkeley) & \code{ps.gz} & \multicolumn{5}{L{5.6cm}}{$415$ low-dim.\ topology problems + AMS K3 link} \\
+\code{CORPUS-MIPLIB2017-OPEN} & MIPLIB 2017 v26 (\code{.solu}, ZIB) & \code{v26} & \multicolumn{5}{L{5.6cm}}{$232$ open MILP ($216$ \code{=best=} $+ 16$ \code{=unkn=})} \\
+\code{CORPUS-IQOQI-OQP} & IQOQI Vienna Open Quantum (API) & \code{WP-API} & \multicolumn{5}{L{5.6cm}}{$52$ live quantum information open problems} \\
+\code{CORPUS-GRASSL-CODETABLES} & Markus Grassl \code{codetables.de} & \code{HTML} & \multicolumn{5}{L{5.6cm}}{$45$ open GF(2) $[n,k,d]$ \& $[[n,k,d]]_2$ gaps} \\
+\code{CORPUS-BEN-GREEN-100} & Ben Green 100 Open Problems (PDF) & \code{Oxford} & \multicolumn{5}{L{5.6cm}}{$43$ missing added $\to 100/100$ complete coverage} \\
+\code{CORPUS-DOUGLAS-WEST-OPENP} & Douglas B.\ West Graph Theory & \code{UIUC} & \multicolumn{5}{L{5.6cm}}{$33$ curated graph theory open problems} \\
+\code{CORPUS-QAPLIB-OPEN} & QAPLIB Open Frontier (Lehigh) & \code{CORAL} & \multicolumn{5}{L{5.6cm}}{$31$ open QAP instances (2024--2026 closures noted)} \\
+\code{CORPUS-EPOCH-FRONTIERMATH-OPEN-2026} & Epoch AI FrontierMath: Open & \code{Live} & \multicolumn{5}{L{5.6cm}}{$16$ public problem pages ($50$ open + $68$ Erd\H{o}s)} \\
+\code{CORPUS-PALOMAR-REGISTRY-2026} & Palomar Registry (Lean FRO/ICARM) & \code{Live} & \multicolumn{5}{L{5.6cm}}{Lean~4/\code{nanoda} verified preprint registry} \\
+\code{CORPUS-AXIOM-CFSG} & \code{AxiomMath/CFSG} ($12.66\,\mathrm{GB}$) & \code{GitHub} & \multicolumn{5}{L{5.6cm}}{Metadata-only (exceeds $1.8\,\mathrm{GB}$ disk cap)} \\
+\code{CORPUS-AXIOM-STACKS} & \code{AxiomMath/Stacks} ($401\,\mathrm{MB}$) & \code{GitHub} & \multicolumn{5}{L{5.6cm}}{Metadata-only (Stacks Project Lean~4)} \\
+\code{CORPUS-AXIOM-LEANEVAL-SOLUTIONS} & \code{AxiomMath/LeanEval-solutions} & \code{GitHub} & \multicolumn{5}{L{5.6cm}}{Metadata-only ($278\,\mathrm{MB}$, AxiomProver)} \\
+\code{CORPUS-AXIOM-CFSG-APPLICATIONS} & \code{AxiomMath/CFSG-applications} & \code{GitHub} & \multicolumn{5}{L{5.6cm}}{Metadata-only ($130\,\mathrm{MB}$, CFSG consequences)} \\
+\code{CORPUS-COMBIBENCH-2025} & CombiBench (\code{arXiv:2505.03171}) & \code{Bib} & \multicolumn{5}{L{5.6cm}}{$100$ combinatorial Lean~4 benchmark problems} \\
+\code{CORPUS-DEEPSEEK-PROVER-V2-2025} & DeepSeek-Prover-V2 (\code{2504.21801}) & \code{Bib} & \multicolumn{5}{L{5.6cm}}{Recursive subgoal RL prover (bib.\ only)} \\
+\code{CORPUS-GOEDEL-PROVER-V2-2025} & Goedel-Prover-V2 (Princeton) & \code{Bib} & \multicolumn{5}{L{5.6cm}}{Scaffolded verifier-guided Lean~4 prover (bib.)} \\
+\code{CORPUS-KIMINA-SEED-PROVER-2025} & Kimina-Prover / Seed-Prover 1.5 & \code{Bib} & \multicolumn{5}{L{5.6cm}}{Agentic Lean~4 prover literature (\code{2504.11354})} \\
+\end{longtable}
+}
+
+\subsection{Breakdown of the 3,451 New Curated Open Problems and 10 Live Erd\H{o}s Status Syncs}
+
+Table~\ref{tab:open-3451} summarizes all $19$ canonical problem collections ($20$ distinct \code{source} values in \code{new_open_problems_curated.jsonl}, grouping Grassl's $26$ classical GF(2) and $19$ QECC gaps as $45$) alongside all $10$ live \code{teorth/erdosproblems} status reconciliations synced in Wave-10A.
+
+\begin{table}[htbp]
+\centering
+\caption{Complete $19$-collection breakdown ($20$ raw \code{source} strings: Grassl $= 26$ classical $+ 19$ QECC) of the $3{,}451$ Wave-9/10A curated \code{:OpenProblem} records ($96.3\%$ primary-source parsed) and all $10$ live \code{teorth/erdosproblems} status sync updates (\code{commit 94ee21c8}).}
+\label{tab:open-3451}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{4.55cm}R{0.85cm}L{2.5cm}|L{2.3cm}L{2.25cm}L{1.85cm}@{}}
+\toprule
+Collection ($19$ Sources; $+3{,}451$ Total) & Count & Provenance & Synced Erd\H{o}s ID & Live Dec~12 Status & Date / Prize \\
+\midrule
+Kourovka Notebook 21st Ed.\ (2026) & $1{,}921$ & Official arXiv TeX & \code{ERDOS-0014} & \code{SOLVED (LEAN)} & 2026-11-29 \\
+Kirby Problem List (Low-Dim.\ Top.) & $415$ & UC Berkeley \code{.ps.gz} & \code{ERDOS-0081} & \code{PROVED} & 2026-10-15 \\
+GDM \code{formal-conjectures} Dec~12 & $398$ & Official Lean~4 & \code{ERDOS-0096} & \code{DISPROVED} & 2026-10-16 \\
+MIPLIB 2017 v26 Open Instances & $232$ & ZIB \code{.solu} & \code{ERDOS-0108} & \code{DISPROVED} & 2026-10-16 \\
+Tao \code{teorth/optimizationproblems} & $137$ & Official GitHub & \code{ERDOS-0131} & \code{DISPROVED} & 2026-10-16 \\
+IQOQI Vienna Open Quantum & $52$ & Live WP REST API & \code{ERDOS-0143} & \code{SOLVED} & \textbf{\$500} (10-16) \\
+Grassl \code{codetables.de} Gaps & $45$ & Live HTML Tables & \code{ERDOS-0196} & \code{DISPROVED (LEAN)} & 2026-11-29 \\
+Ben Green 100 (Missing $43/100$) & $43$ & Oxford PDF & \code{ERDOS-0293} & \code{SOLVED} & 2026-10-16 \\
+Douglas West Graph Theory & $33$ & UIUC Live HTML & \code{ERDOS-0304} & \code{PROVED} & 2026-10-16 \\
+QAPLIB Open Frontier & $31$ & CORAL Lehigh & \code{ERDOS-0857} & \code{PROVED} & 2026-10-20 \\
+\cmidrule(lr){4-6}
+DARPA 23 Mathematical Challenges & $23$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{\textbf{Live \code{teorth/erdosproblems} Summary ($1{,}221$ total):}} \\
+Richard Guy UPINT (Sections A--F) & $20$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{$438$ Lean-resolved ($260$ proved, $113$ disproved, $65$ solved);} \\
+Grand-Framework Sub-Conjectures & $20$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{$149$ informal resolutions ($79$ proved, $31$ disproved, $39$ solved);} \\
+Epoch AI FrontierMath: Open & $16$ & Live Problem Pages & \multicolumn{3}{L{6.55cm}}{$570$ open ($516$ open $+ 54$ open Lean); $64$ other/independent.} \\
+Yau Differential Geometry (1982/90) & $15$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{\textbf{Kourovka 21st \code{\\ai} ($\sharp$) Flagged:} $48$ AI-claimed} \\
+Barry Simon 15 Math Physics (2000) & $15$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{group-theory proofs tagged \code{ai_claimed_solution=true}.} \\
+Computational Frontier Registries & $15$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{\textbf{Tractability Queue:} $723$ solver-tractable ($\ge 0.75$),} \\
+EGRES Combinatorial Opt.\ (ELTE) & $10$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{$519$ Lean-tractable ($\ge 0.75$), $0$ ID collisions with} \\
+V.~I.~Arnold's Problems (Springer) & $10$ & Literature-Verified & \multicolumn{3}{L{6.55cm}}{existing $3{,}679$ nodes ($\to \mathbf{7{,}130}$ live \code{:OpenProblem}).} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Full 12-Corpus RH/GRH/Zeta Extraction, Proof-Stage Pipeline, 3-Axiom Cone, and Lean~4.33.1 Bridge Receipts}
+\label{app:rhgrh}
+% ==============================================================================
+
+\begin{table}[htbp]
+\centering
+\caption{Complete $12$-corpus RH/GRH/Riemann Zeta extraction ledger ($18{,}566$ modules, $276{,}572$ declarations, $39{,}761$ \code{MODULE_IMPORTS}, $1{,}205{,}965$ \code{REFERENCES_DECLARATION} edges, $3$ custom external axioms). For \code{teorth_expdb}, \code{Thm+Lem} ($984$) combines $473$ Lean theorems/lemmas ($443+30$) with all $511$ ANTEDB Python/TeX knowledge entries (including $96$ Python routines and $32$ TeX definitions; cf.\ $888$ in \code{STAGE::EXPDB}).}
+\label{tab:rh-12corpora}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}L{4.25cm}R{0.95cm}R{1.15cm}R{1.35cm}R{1.1cm}R{1.35cm}R{1.2cm}C{0.75cm}C{1.05cm}@{}}
+\toprule
+Corpus Slug & Mods & Decls & Thm+Lem & Imports & Ref.\ Edges & \code{sorry} (P/S) & Ax. & Base Tier \\
+\midrule
+\code{lsernau_grh_lean} & $1{,}601$ & $33{,}520$ & $25{,}276$ & $3{,}135$ & $174{,}564$ & $0 / 10$ & $0$ & \tier{1*} \\
+\code{riemann_hypothesis} (leanprover) & $829$ & $24{,}735$ & $19{,}341$ & $3{,}682$ & $137{,}818$ & $0 / 7$ & $0$ & \tier{1*} \\
+\code{anthropics_formal_math_zeta23} & $326$ & $5{,}382$ & $4{,}603$ & $832$ & $17{,}857$ & $0 / 23$ & $0$ & \tier{1*} \\
+\code{axiommath_erh_totally_real} & $2{,}613$ & $49{,}498$ & $39{,}176$ & $6{,}474$ & $312{,}707$ & $0 / 0$ & $\mathbf{3}$ & \tier{2} \\
+\code{axiommath_ramanujan_petersson} & $1{,}261$ & $10{,}978$ & $9{,}388$ & $3{,}437$ & $36{,}857$ & $0 / 2$ & $0$ & \tier{1*} \\
+\code{primenumbertheoremand} (PNT+) & $235$ & $8{,}735$ & $8{,}048$ & $518$ & $31{,}118$ & $194 / 0$ & $0$ & \tier{2} \\
+\code{teorth_ieantn} & $1{,}199$ & $53{,}663$ & $46{,}479$ & $728$ & $75{,}428$ & $0 / 256$ & $0$ & \tier{2} \\
+\code{math_inc_strongpnt} & $8$ & $1{,}120$ & $1{,}077$ & $12$ & $1{,}606$ & $0 / 0$ & $0$ & \tier{1*} \\
+\code{teorth_expdb} (Lean + Py/TeX) & $84$ & $1{,}084$ & $984$ & $176$ & $2{,}024$ & $1 / 0$ & $0$ & \tier{2} \\
+\code{alpoge_dec2026_statements_only} & $41$ & $1{,}162$ & $41$ & $0$ & $2{,}090$ & $0 / 41$ & $0$ & \tier{3} \\
+\code{alpoge_nov2026_remark_pdf} & $1$ & $0$ & $0$ & $0$ & $0$ & $0 / 0$ & $0$ & \tier{3} \\
+\code{openai_family003_dirichlet_siegel} & $3{,}236$ & $30{,}565$ & $24{,}214$ & $6{,}516$ & $170{,}415$ & $0 / 5$ & $0$ & \tier{1*} \\
+\code{openai_zeta_lfunction_extended} & $7{,}132$ & $56{,}130$ & $38{,}884$ & $14{,}251$ & $243{,}481$ & $0 / 2$ & $0$ & \tier{2} \\
+\midrule
+\textbf{TOTAL (12 Corpora / 13 Slugs)} & $\mathbf{18{,}566}$ & $\mathbf{276{,}572}$ & $\mathbf{217{,}511}$ & $\mathbf{39{,}761}$ & $\mathbf{1{,}205{,}965}$ & $\mathbf{195 / 346}$ & $\mathbf{3}$ & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+{\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{longtable}{@{}L{4.5cm}R{0.8cm}R{1.05cm}R{0.8cm}L{8.05cm}@{}}
+\caption{Complete $18$ \code{:ProofStage} pipeline ($16$ \code{PROOF_STAGE_DEPENDS_ON} edges) aligned with Zhou--Terzopoulos--Wu~\cite{Zhou2026}, followed by all $16$ \code{:ProofTechnique} vertices with landmark Lean~4 files.}
+\label{tab:rh-stages}\\
+\toprule
+Stage ID / Technique ID & Mods & Decls & \code{sorry} & Key Theorems, Landmark Files \& Mathematical Role \\
+\midrule
+\endfirsthead
+\multicolumn{5}{c}{\scriptsize\emph{Table~\ref{tab:rh-stages} continued from previous page}}\\
+\toprule
+Stage ID / Technique ID & Mods & Decls & \code{sorry} & Key Theorems, Landmark Files \& Mathematical Role \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\scriptsize\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\multicolumn{5}{@{}l}{\textbf{Part I: All 18 \code{:ProofStage} Vertices ($16$ \code{PROOF_STAGE_DEPENDS_ON} Edges)}}\\
+\midrule
+\code{STAGE::GRH::01_OneSidedReduction...} & $40$ & $767$ & $0$ & Box 1 \& 7: \code{riemannHypothesis}, \code{LFunction_ne_zero_of_half_lt_re}, \code{star_inequality}, \code{TwistedLattice.covolume_add_index_nonneg}, \code{exists_three_term_free}. \\
+\code{STAGE::GRH::02_CMThetaDerivatives...} & $46$ & $1{,}373$ & $0$ & Box 2: Katz $D^p=0$ jet divisibility (\code{Count.lean}), \code{TightFrames.lean}, Bannai--Kobayashi--Yasuda sharpness. \\
+\code{STAGE::GRH::03_IteratedThetaLift...} & $113$ & $3{,}686$ & $0$ & Box 3 (Thm~A): Length-$\sqrt{x}$ unitary theta chain, \code{seesaw_identity}, Stepanov \code{RootLemma}, Okounkov \code{DefectCount}/\code{PieriCone}. \\
+\code{STAGE::GRH::04_PoincareSecondMoment...} & $200$ & $6{,}235$ & $0$ & Box 4 (Thm~B): \code{SpanningTheorem.lean}, Harris--Labesse trace comparison, \code{GlobalSieve} Kloosterman, Bombieri--Vaaler \code{SiegelLemma}. \\
+\code{STAGE::GRH::05_DeterminantExchange...} & $67$ & $1{,}953$ & $0$ & Box 5 (Thm~C Pt~I): \code{integral_forms_long}, \code{exchange_identity}, \code{one_square_identity_of_isEdgeFamily}, $m^2$ two-grid turns. \\
+\code{STAGE::GRH::06_OneLiftHeckeLValues...} & $53$ & $1{,}541$ & $0$ & Box 5b: \code{LiftVolumeHeight}, \code{ThreeExchanges}, \code{PeriodsOfFalseLifts}, \code{TwistedValueHeights} via Rallis inner product. \\
+\code{STAGE::GRH::07_CongruencesSelmer...} & $305$ & $7{,}484$ & $0$ & Box 6: \code{FitTwistsExist}, \code{TrianglePrimes}, \code{RibetElement}, Breuil--Kisin \code{SafeMoves}, weak Vandiver \code{exists_length_shaOdd_le}. \\
+\code{STAGE::GRH::08_FoundationalLib} & $1{,}308$ & $31{,}299$ & $0$ & Substrate ($0$ imports from \code{New/}): \code{artin_reciprocity}, \code{FirstMinimumShortBases}, \code{TraceComparison}, Rallis \code{Doubling}, Chowla--Selberg. \\
+\code{STAGE::ERH::01_ExternalAxiomBoundary} & $28$ & $157$ & $0$ & $3$ external axioms (\code{external.lean:40,60,84}) + $7$ public ERH theorems (\code{main.lean:35-92}); \tier{2} conditional. \\
+\code{STAGE::ERH::02_CMThetaModels...} & $2{,}319$ & $41{,}274$ & $0$ & Higher-dim.\ CM abelian schemes, cubical theta sections, Weak N\'eron models, \code{YuanZhangFaltingsHeight}. \\
+\code{STAGE::ZETA23::01_SylvesterInertia...} & $128$ & $1{,}825$ & $23$ & \code{two_thirds_simple_on_critical_line}, \code{five_sixths_distinct}, Montgomery--Taylor $0.67250$, \code{lemmaR_tight}. \\
+\code{STAGE::ZETA23::02_XiPrimeAndCeiling} & $119$ & $2{,}002$ & $0$ & \code{xiDeriv_simple_on_line} ($\ge 86.86\%$), \code{ceiling_stability}, \code{decide}-checked $N=256$ near-CUE ceiling $\le 0.6818287$. \\
+\code{STAGE::OAI_FAM003::01_QuasiRH7_8} & $2{,}930$ & $26{,}025$ & $5$ & Uniform $\Re s > 7/8$ zero-freeness for $\zeta$, Dirichlet $L$, and $\Q(\sqrt{-3})$ Hecke $L$ via cubic sieves \& Eisenstein theta. \\
+\code{STAGE::OAI_FAM003::02_SiegelZeros...} & $306$ & $4{,}540$ & $0$ & Uniform $(1-\beta)\log q \ge c > 0$ via weighted torus-jet intersection determinants (\code{exists_absolute_real_zero_gap}). \\
+\code{STAGE::EXPDB::GuthMaynardPolytope} & $84$ & $1{,}084$ & $1$ & Guth--Maynard $N(\sigma,T)\le T^{30(1-\sigma)/13+o(1)}$, $4$ new exponent pairs, Python \code{polytope.py} automated deduction. \\
+\code{STAGE::EXPLICIT_ANT::PNT_IEANTN} & $1{,}442$ & $63{,}518$ & $450$ & \code{MediumPNT}, \code{StrongPNT}, Platt--Trudgian $3\cdot 10^{12}$, $116$ IEANTN nodes / $123$ Comparator receipts (catches \code{Buthe.v1}). \\
+\code{STAGE::RP::DeligneRamanujanPetersson} & $1{,}261$ & $10{,}978$ & $2$ & Deligne's $|a_p|\le 2p^{(k-1)/2}$ for holomorphic cusp forms ($k\ge 2$) on $\Gamma_0(N)$ \& $\Gamma_1(N)$. \\
+\code{STAGE::OAI_EXT::ZetaFiveCatalan...} & $7{,}132$ & $56{,}130$ & $2$ & \code{Catalan} ($981$ files), \code{ZetaFive}, \code{CubicMoment} ($3{,}624$ files), two-point Chowla/Elliott ($2{,}319$ files), \code{PrimeGaps}. \\
+\midrule
+\multicolumn{5}{@{}l}{\textbf{Part II: All 16 \code{:ProofTechnique} Vertices ($61$ \code{USES_PROOF_TECHNIQUE} Edges)}}\\
+\midrule
+\code{TECH::WEIL_EXPLICIT_FORMULA_AND_...} & \multicolumn{4}{L{10.9cm}}{Weil explicit formula \& one-sided Landau/Suzuki positivity (\code{Criterion.lean}, \code{Zeta23/WeilEF/}).} \\
+\code{TECH::ITERATED_DEFINITE_UNITARY_...} & \multicolumn{4}{L{10.9cm}}{Length-$m\sim\sqrt{x}$ definite unitary theta-lift chain (\code{SeesawIdentity.lean}, \code{ChainNorms.lean}).} \\
+\code{TECH::BOST_SLOPE_AND_TWISTED_...} & \multicolumn{4}{L{10.9cm}}{Twisted-lattice Gram determinant product formula, Bost slope \& Laurent determinants (\code{TwistedLattice.lean}).} \\
+\code{TECH::KATZ_CM_THETA_DERIVATIVES_...} & \multicolumn{4}{L{10.9cm}}{Supersingular CM theta derivatives $D^p=0$ \& formal-group divisibility (\code{Count.lean}, \code{BoundAttained.lean}).} \\
+\code{TECH::BEHREND_SPHERE_AP_FREE_...} & \multicolumn{4}{L{10.9cm}}{Behrend/Shapira sphere-point $3$-AP-free sparse places in Iwasawa towers (\code{Data/Existence.lean}).} \\
+\code{TECH::ADELIC_LATTICE_TRANSFERENCE...} & \multicolumn{4}{L{10.9cm}}{Banaszczyk/MSD adelic lattice transference, Siegel's lemma \& tight frames (\code{FirstMinimumShortBases.lean}, \code{TightFrames.lean}).} \\
+\code{TECH::SYLVESTER_INERTIA_AND_RANK_...} & \multicolumn{4}{L{10.9cm}}{Sylvester inertia, von Neumann rank-trace Lemma~R \& $N=256$ near-CUE \code{decide} ceiling (\code{TightMult.lean}, \code{Stability.lean}).} \\
+\code{TECH::RELATIVE_TRACE_FORMULA_...} & \multicolumn{4}{L{10.9cm}}{Relative trace formula, Petersson 2nd moment, Bessel/GGP \& Kloosterman sieve (\code{GlobalSieve.lean}, \code{TraceComparison.lean}).} \\
+\code{TECH::SIEGEL_WEIL_RALLIS_TWO_GRID...} & \multicolumn{4}{L{10.9cm}}{Regularized Siegel--Weil exchange, Rallis doubling \& $m^2$ two-grid turns (\code{TheoremForPartners.lean}, \code{Doubling.lean}).} \\
+\code{TECH::RIBET_TAYLOR_WILES_SELMER_...} & \multicolumn{4}{L{10.9cm}}{Ribet congruences, Taylor--Wiles primes, Breuil--Kisin lifting \& weak Vandiver (\code{RibetElement.lean}, \code{OddShaBound.lean}).} \\
+\code{TECH::OKOUNKOV_PIERI_CONE_AND_...} & \multicolumn{4}{L{10.9cm}}{Schur--Weyl averaging, Okounkov Pieri-cone polytope multiplicity \& Horn interlacing (\code{DefectCount.lean}, \code{RootLemma.lean}).} \\
+\code{TECH::YUAN_ZHANG_COLMEZ_AND_...} & \multicolumn{4}{L{10.9cm}}{Averaged Colmez Faltings-height formula \& integral Brumer--Stark annihilation (\code{external.lean}, \code{DasguptaKakde.lean}).} \\
+\code{TECH::GUTH_MAYNARD_DIRICHLET_...} & \multicolumn{4}{L{10.9cm}}{Dirichlet-polynomial large values, $E_3(T)$ additive energy \& polytope prover (\code{large_values.py}, \code{polytope.py}).} \\
+\code{TECH::CUBIC_SIEVE_EISENSTEIN_...} & \multicolumn{4}{L{10.9cm}}{Cubic sieve, Eisenstein theta zero-detectors \& weighted torus-jet determinants (\code{DirichletL/Endpoint.lean}, \code{SiegelZeros/Main.lean}).} \\
+\code{TECH::DELIGNE_L_ADIC_COHOMOLOGY_...} & \multicolumn{4}{L{10.9cm}}{Deligne $\ell$-adic \'etale cohomology purity \& Weil-II bounds (\code{RamanujanPetersson/Challenge/Basic.lean}).} \\
+\code{TECH::EXPLICIT_ZERO_FREE_MELLIN_...} & \multicolumn{4}{L{10.9cm}}{Mellin/Perron contour pulling, Hadamard factorization \& IEANTN conditional-receipt networks (\code{StrongPNT.lean}, \code{IEANTN/GRAPH.md}).} \\
+\end{longtable}
+}
+
+\begin{table}[htbp]
+\centering
+\caption{Exact $27$-edge, $3$-axiom transitive dependency cone of \code{AxiomMath/erh-totally-real} (left) and Top-$15$ most-referenced RH/GRH/Zeta hub declarations across all $1{,}205{,}965$ \code{REFERENCES_DECLARATION} edges (right).}
+\label{tab:erh-cone}
+\scriptsize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}L{4.55cm}L{3.55cm}|L{5.05cm}R{1.05cm}@{}}
+\toprule
+ERH Dependent Declaration & Exact Transitive Axiom Cone & Top-15 RH/GRH/Zeta Hub Declaration & In-Deg. \\
+\midrule
+\code{External.averagedColmez} (L40) & Yuan--Zhang \emph{Ann.\ Math.} 187 (2018) & 1.\ \code{OAI.CubicFirstMoment.Eisenstein} & $8{,}227$ \\
+\code{External.dkswDyadicUnits} (L60) & Dasgupta--Kakde--Silliman--Wang~\cite{DKSW2023} & 2.\ \code{New.FinPlace} (\code{erh-totally-real}) & $4{,}213$ \\
+\code{External.dasguptaKakde} (L84) & Dasgupta--Kakde \emph{Ann.\ Math.} 197 (2023) & 3.\ \code{OAI.InternalCatalan.barrierComplex} & $4{,}095$ \\
+\cmidrule(lr){1-2}
+\code{averagedColmez_from_external} & \{\code{averagedColmez}\} ($1$ edge) & 4.\ \code{OAI.SevenEighths.HeckeFamily.Character} & $3{,}164$ \\
+\code{oddRayClassSpecializations_of_external} & \{\code{dasguptaKakde}\} ($1$ edge) & 5.\ \code{New.PadicPlace} (\code{erh-totally-real}) & $2{,}598$ \\
+\code{oddInput_of_external} & \{\code{dasguptaKakde}\} ($1$ edge) & 6.\ \code{OAI.CubicFirstMoment.primary} & $2{,}493$ \\
+\code{LiteratureERH.dyadicInput} & \{\code{dkswDyadicUnits}\} ($1$ edge) & 7.\ \code{New.WeilDataChange.trans} & $2{,}452$ \\
+\code{LiteratureERH.arithmeticInputs} & \{\code{dasguptaKakde}, \code{dkswDyadicUnits}\} ($2$) & 8.\ \code{OAI.InternalCatalan.barrierConjPair} & $2{,}347$ \\
+\code{LiteratureERH.totallyReal_normTwist} & All $3$ external axioms ($3$ edges) & 9.\ \code{New.Space.Splitting.symm} & $2{,}122$ \\
+\code{LiteratureERH.totallyReal_poleRemovedZeta} & All $3$ external axioms ($3$ edges) & 10.\ \code{OAI.SecondPass.CubeCoords.support} & $2{,}024$ \\
+\code{LiteratureERH.totallyReal_uniformSign} & All $3$ external axioms ($3$ edges) & 11.\ \code{OAI.ConcreteTraceCRT.eisEmbedding} & $1{,}978$ \\
+\code{LiteratureERH.cm_normTwist} & All $3$ external axioms ($3$ edges) & 12.\ \code{OAI.CubicFirstMoment.primaryPrime} & $1{,}880$ \\
+\code{LiteratureERH.cm_poleRemovedZeta} & All $3$ external axioms ($3$ edges) & 13.\ \code{New.FinPlace} (\code{riemann-hypothesis}) & $1{,}790$ \\
+\code{LiteratureERH.centralConj_normTwist} & All $3$ external axioms ($3$ edges) & 14.\ \code{BKLNW_app.table_8_margin} (\code{PNT+}) & $1{,}755$ \\
+\code{LiteratureERH.centralConj_poleRemovedZeta} & All $3$ external axioms ($3$; total $\mathbf{27}$) & 15.\ \code{OAI.InternalCatalan.barrierV2Tail} & $1{,}733$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Cryptographic verification receipts for all $5$ first-party Lean~4.33.1 quantitative RH/GRH/ANT bridge modules plus $3$ companion Wave-10A Miner~E modules (all exit code $0$, $0$ warnings, $0$ \code{sorry}, strictly standard axioms).}
+\label{tab:lean-bridges-receipt}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{4.9cm}R{0.85cm}R{1.15cm}R{1.05cm}L{3.0cm}L{3.85cm}@{}}
+\toprule
+Module File & Lines & Bytes & Audited & SHA-256 Prefix (16 hex) & Build / Verification Status \\
+\midrule
+\code{RhGrhConditionalBridges.lean} & $535$ & $30{,}464$ & $15$ & \code{24788d16f47c9101} & \code{lake build} exit $0$ ($68\,\mathrm{s}$, \code{.olean}) \\
+\code{RobinLagariasRHBridge.lean} & $1{,}104$ & $59{,}907$ & $17$ & \code{6dbf1c75f273b7d0} & \code{lake env lean} exit $0$ ($37.8\,\mathrm{s}$) \\
+\code{LiCriterionAndJensenHyperbolicity.lean} & $612$ & $33{,}336$ & $13$ & \code{da798febad66945f} & \code{lake env lean} exit $0$ ($40.7\,\mathrm{s}$) \\
+\code{MobiusMertensDirichletHyperbola.lean} & $544$ & $28{,}958$ & $9$ & \code{a914a91a36decf14} & \code{lake env lean} exit $0$ ($54.5\,\mathrm{s}$) \\
+\code{IdonealNumbersClassification.lean} & $500$ & $23{,}094$ & $14$ & \code{633767044d8e9543} & \code{lake env lean} exit $0$ ($28.0\,\mathrm{s}$) \\
+\midrule
+\code{Kourovka20_76PyberPGroups.lean} & $565$ & $28{,}154$ & $7$ & \code{294f9d0e814619e0} & \code{lake env lean} exit $0$ ($26.0\,\mathrm{s}$) \\
+\code{LeinsterGroupsAndOddPerfectBridge.lean} & $1{,}020$ & $52{,}716$ & $10$ & \code{792663be3aef9c99} & \code{lake env lean} exit $0$ ($34.1\,\mathrm{s}$) \\
+\code{LehmerTotientAndGiugaObstructions.lean} & $950$ & $50{,}355$ & $13$ & \code{92b86db0905aee8b} & \code{lake env lean} exit $0$ ($38.6\,\mathrm{s}$) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% ==============================================================================
+\section{Complete Layer-A Guardrail Matrix, Layer-B Transfers, and All 25 Cross-Domain Invisible Bridge Families}
+\label{app:bridges}
+% ==============================================================================
+
+{\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{longtable}{@{}L{0.55cm}L{3.55cm}L{2.7cm}L{1.85cm}L{6.55cm}@{}}
+\caption{Complete Layer-A classical conditional implication \& non-implication guardrail matrix (\code{CONDITIONALLY_IMPLIED_BY_RH_GRH}: $21$ groups, $83$ live-verified Memgraph edges). Here \code{YES*} indicates results classically implied by RH or Dirichlet GRH whose formal discharge remains contingent on ongoing human comprehension and Clay 2-year review of \code{lsernau/grh-lean}.}
+\label{tab:layer-a-full}\\
+\toprule
+\# & Classical Theorem & Required Hypothesis & Discharged? & Strength, Caveats \& Verified Memgraph Targets \\
+\midrule
+\endfirsthead
+\multicolumn{5}{c}{\scriptsize\emph{Table~\ref{tab:layer-a-full} continued from previous page}}\\
+\toprule
+\# & Classical Theorem & Required Hypothesis & Discharged? & Strength, Caveats \& Verified Memgraph Targets \\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r}{\scriptsize\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+A1 & Robin's Inequality~\cite{Robin1984} & RH ($\zeta$) & YES* & \code{EQUIVALENT_TO_RH}; \code{WOLFRAM-ROBINSTHEOREM}. \\
+A2 & De Bruijn--Newman $\Lambda=0$~\cite{RodgersTao2020} & RH + $\Lambda\ge 0$ & YES* & \code{FULL_RESOLUTION_UNDER_RH}; \code{WIKI-361}, \code{WIKI-11-DE-BRUIJN-NEWMAN-CONSTANT}. \\
+A3 & Lindel\"of Hypothesis & RH ($\zeta$) & YES* & \code{FULL_RESOLUTION_UNDER_RH}; \code{WIKI-366}, \code{WIKI-11-LINDEL-F-HYPOTHESIS}, \code{OPG-LINDELOF-HYPOTHESIS}. \\
+A4 & Mertens $O_\varepsilon(x^{1/2+\varepsilon})$ & RH ($\zeta$) & YES* & \code{EQUIVALENT_TO_RH} ($|M(x)|<\sqrt{x}$ FALSE~\cite{OdlyzkoTeRiele1985}); \code{WOLFRAM-MERTENSTHEOREM}. \\
+A5 & Euler's 65 Idoneals~\cite{Weinberger1973} & Quadratic GRH & YES* & \code{FULL_RESOLUTION_UNDER_DIRICHLET_GRH}; \code{LEAN-CONJ-WIKIPEDIA-IDONEALCOMPLETENESS} ($2$). \\
+A6 & Miller--Bach Primality~\cite{Bach1990} & Dirichlet GRH & YES* & \code{FULL_RESOLUTION_UNDER_DIRICHLET_GRH} ($a<2\ln^2 n$); \code{WOLFRAM-RABIN-MILLERSTRONGPSEUDOPRIMET}. \\
+A7 & Landau--Siegel Exclusion & Dirichlet GRH / F003 & YES* & \code{FULL_RESOLUTION_UNDER_DIRICHLET_GRH}; \code{WIKI-360}, \code{WIKI-11-SIEGEL-ZEROS}. \\
+A8 & Linnik Constant $L\le 2+\varepsilon$ & Dirichlet GRH & YES* & \code{SHARP_QUANTITATIVE_BOUND_ONLY} ($L=1+\varepsilon$ open); \code{WIKI-439}, \code{WIKI-11-LINNIK-S-THEOREM}. \\
+A9 & Gauss Class Number $h(-d)$ & Dirichlet GRH & PARTIAL & Effective $h(-d)$ only; real quadratic $h(d)=1$ OPEN! \code{WIKI-347}, \code{WOLFRAM-CLASSNUMBER} ($4$). \\
+A10 & Artin Primitive Roots~\cite{Hooley1967} & Non-CM Kummer ERH & \textbf{NO} & Kummer $\Q(\zeta_q,a^{1/q})$ outside \code{grh-lean}/\code{erh-totally-real}; \code{WIKI-427} ($4$). \\
+A11 & Goldbach (Ternary vs.\ Binary) & GRH / RH & \textbf{PARTIAL} & Ternary uncond.\ (Helfgott); \textbf{Binary NOT implied} ($E(x)\ll x^{1/2}\log^3 x$); \code{LANDAU-01}, \code{PROB-18} ($7$). \\
+A12 & Prime Gaps (Legendre, Cram\'er) & RH / Guth--Maynard & \textbf{BOUNDARY} & \code{EXPLICIT_NON_IMPLICATION_BOUNDARY}: misses Legendre by $\log p_n$; \code{LANDAU-03}, \code{WIKI-415,417,421,428} ($15$). \\
+A13 & Piltz vs.\ Divisor / Gauss Circle & RH / \code{expdb} & PARTIAL & Piltz $\alpha_k\le 1/2$ via Lindel\"of; $\theta_2=1/4$, Gauss $1/4$ NOT implied; \code{WIKI-369,377,306,307} ($6$). \\
+A14 & Erd\H{o}s \#436 Power Residues & Dirichlet GRH & PARTIAL & $n_k(p)<2(\ln p)^2$ (Ankeny/Bach); exact $\Lambda(5,3)$ open; \code{ERDOS-0436}, \code{CRS-RES-ERDOS-436}. \\
+A15 & Kummer--Vandiver Weakening & Uncond.\ in \code{grh-lean} & PARTIAL & \code{exists_length_shaOdd_le} bounds odd Sha length; full Vandiver open; \code{WIKI-354} ($4$). \\
+A16 & ERH Totally Real \& CM & $3$ external axioms & PARTIAL & Proved in \code{erh-totally-real}; non-CM number fields OPEN; \code{WIKI-375}, \code{OPEN-EXTENDED-RIEMANN-HYPOTHESIS} ($3$). \\
+A17 & BSD \& Goldfeld Avg.\ Rank & $\mathrm{GL}_2$ Grand RH & \textbf{NO} & Beyond Dirichlet GRH; \code{MILLENNIUM-01}, \code{LEAN-06}, \code{OPEN-GOLDFELD-CONJECTURE} ($5$). \\
+A18 & Elliott--Halberstam \& Twin Primes & Dirichlet GRH & \textbf{BOUNDARY} & \code{EXPLICIT_NON_IMPLICATION_BOUNDARY}: GRH gives $\theta=1/2$ only; Twin/Polignac/Landau 4th OPEN ($9$). \\
+A19 & Montgomery Pair Correlation & Pair Corr.\ $|\alpha|>1$ & PARTIAL & \code{Zeta23} proves $\ge 2/3$ uncond.\ + ceiling $\le 0.68183$; \code{WIKI-368} ($4$). \\
+A20 & Class Group Generators~\cite{Bach1990} & ERH for $K$ & YES (TR/CM) & $\mathrm{Norm}(\mathfrak{p})\le 12(\log|D_K|)^2$ via \code{erh-totally-real}; \code{OPEN-COHEN-LENSTRA-HEURISTICS}, \code{WIKI-357}. \\
+A21 & Ramanujan--Petersson~\cite{Deligne1974} & Uncond.\ ($k\ge 2$) & YES ($k\ge 2$) & Formalized in \code{RamanujanPetersson}; Maass $k=0$ \& $\mathrm{GL}_n$ OPEN; \code{WIKI-370} ($4$). \\
+\end{longtable}
+}
+
+{\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{longtable}{@{}L{0.75cm}L{4.55cm}L{4.15cm}L{5.85cm}@{}}
+\caption{Complete Layer-B cross-domain RH/GRH technique-transfer bridge matrix (\code{RH_TECHNIQUE_TRANSFERS_TO}: $16$ bridges, $90$ live-verified Memgraph edges, strictly \tier{3}).}
+\label{tab:layer-b-full}\\
+\toprule
+ID & Source RH/GRH/Zeta Mechanism & Verified Open Targets & Hidden Cross-Domain Transfer Mechanism \\
+\midrule
+\endfirsthead
+\multicolumn{4}{c}{\scriptsize\emph{Table~\ref{tab:layer-b-full} continued from previous page}}\\
+\toprule
+ID & Source RH/GRH/Zeta Mechanism & Verified Open Targets & Hidden Cross-Domain Transfer Mechanism \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\scriptsize\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+B1 & \code{Zeta23} Sylvester Inertia + $N=256$ \code{decide} & $C_{1a}$, \code{ERDOS-0036}, \code{WIKI-340}, \JS{} ($7$) & Compact-support Fourier-positivity dual of \JS{} Laplace--RKHS \& Haar spin-block SDPs. \\
+B2 & ERH Brumer--Stark + GRH Tight Frames & \code{WIKI-028}, \code{LEAN-CONJ-OPENQUANTU-23}, \code{LEAN-CONJ-OPENQUANTU-13}, \code{HILBERT-12} ($7$) & Stark-unit ray-class overlaps on maximal complex equiangular tight frames (Zauner SIC-POVMs). \\
+B3 & GRH Behrend/Shapira \code{exists_three_term_free} & \code{WIKI-335}, \code{WIKI-346}, \code{WIKI-113}, Rudin ($4$) & High-dim.\ sphere AP-avoidance in Iwasawa towers $\leftrightarrow$ Kelley--Meka / Cap-Set density. \\
+B4 & GRH Adelic Lattice Transference & \code{PROB-19}, \code{WIKI-143/145}, \JS{} ($7$) & Dual-lattice transference \& Hermitian theta positivity $\leftrightarrow$ Bachoc--Vallentin $K(5..11)$ SDP. \\
+B5 & GRH Bost Slope + OAI \code{Catalan}/\code{ZetaFive} & $\zeta(5)$, Catalan $G$, $\gamma$, Schanuel, MZV ($9$) & Twisted Laurent interpolation determinants + large-prime weighted PNT integral identities. \\
+B6 & Guth--Maynard Large Values \& \code{expdb} \code{polytope.py} & \code{WIKI-186}, \code{PROB-04/15}, Sunflower, $G(11)$ ($7$) & Third-moment additive energy $E_3(T)$ decoupling + automated exponent polytope deduction. \\
+B7 & GRH Trace Formula + Deligne Purity & Selberg $1/4$, \code{WIKI-240/236}, 57-Moore, \code{srg85} ($7$) & Automorphic orbital-integral Selberg principle dual to Ihara--Selberg graph zeta \& SRG spectra. \\
+B8 & GRH Katz Supersingular $D^p\equiv 0$ & \code{WIKI-010} ($p$-Curvature Conjecture) ($2$) & Formal-group $p$-curvature vanishing + Bost algebraicity-of-foliations slope in Lean~4. \\
+B9 & GRH \code{Heights.lean} + Bombieri--Vaaler \code{SiegelLemma} & Lehmer Mahler Measure (\code{WIKI-055}) ($4$) & Dobrowolski Frobenius-congruence proof is 1D shadow of \code{TwistedLattice} height product. \\
+B10 & GRH Okounkov \code{PieriCone} \& Horn Interlacing & \code{WIKI-189} (Mahler Vol.), \code{WIKI-012}, \code{PROB-01} ($4$) & Brunn--Minkowski polytope concavity \& corank-1 interlacing inside Hecke elementary divisors. \\
+B11 & ERH Yuan--Zhang Faltings Heights + Weak N\'eron & \code{LEAN-10}, \code{WIKI-388/383/385/378}, \code{abc} ($7$) & Arakelov Faltings-height conductor comparison bridging Colmez $L'(0,\chi)$ to Szpiro/Vojta. \\
+B12 & OAI Fam.\ 007 Two-Point Chowla/Hal\'asz & Chowla, \code{PROB-01}, \code{WIKI-011/032/033} ($6$) & Multiplicative $\pm 1$ Liouville cancellation dual to Barker/Ryser/Hadamard PAF flatness. \\
+B13 & OAI Cubic Sieve / \code{CubicMoment} + Metaplectic Theta & Langlands, Sato--Tate, Selberg Grand RH ($5$) & Metaplectic cubic Gauss sums charting path from $\mathrm{GL}_1$ GRH to $\mathrm{GL}_2$ Grand RH. \\
+B14 & GRH Sorry-Free Taylor--Wiles/Breuil--Kisin Lib & \code{MILLENNIUM-01}, \code{LEAN-06}, Strong Artin ($5$) & $>4{,}000$ sorry-free Galois-deformation \& $p$-adic Hodge declarations for BSD converse. \\
+B15 & GRH One-Sided Landau/Suzuki Positivity & \code{PROB-07} (Smale 7th), Thomson, Tammes ($4$) & One-sided positive-definite kernel conversion to global spherical potential lower bounds. \\
+B16 & \code{IEANTN} Conditional-Node Fingerprint Receipts & \JS{}, Wave-6/7 certs, \code{ERDOS-0392} ($5$) & SHA-fingerprint + Comparator-receipt graph isolating leaf assumptions \& literature errors. \\
+\end{longtable}
+}
+
+{\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\begin{longtable}{@{}L{1.75cm}L{3.95cm}L{4.3cm}L{5.15cm}@{}}
+\caption{Complete catalog of all $25$ cross-domain invisible bridge families ($84$ materialized \code{DISCOVERED_INVISIBLE_BRIDGE} edges; live-queried over $1{,}155{,}919$ vertices / $2{,}826{,}860$ edges; strictly \tier{3}). Compact slash groups (e.g., \code{TEORTH-OPT-3B/3C}) denote canonical IDs sharing an exact prefix.}
+\label{tab:invis25}\\
+\toprule
+Bridge ID & Source Anchor (Live Decl.\ Volume) & Verified Open Targets & Live Sorry-Free Witness Declaration / Mechanism \\
+\midrule
+\endfirsthead
+\multicolumn{4}{c}{\scriptsize\emph{Table~\ref{tab:invis25} continued from previous page}}\\
+\toprule
+Bridge ID & Source Anchor (Live Decl.\ Volume) & Verified Open Targets & Live Sorry-Free Witness Declaration / Mechanism \\
+\midrule
+\endhead
+\midrule
+\multicolumn{4}{r}{\scriptsize\emph{Continued on next page}}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\code{INVIS-BRIDGE-01} & \code{AxiomMath/BandMatrixQUE} ($59{,}412$) & \code{SIMON2000-01..03} (Anderson Loc.) & \code{ERClause1.norm_fourierGreenKernel_le_theta_height} \\
+\code{INVIS-BRIDGE-02} & \code{AxiomMath/AreaLaw2D} ($5{,}406$) + \JS{} & \code{GRASSL-QECC-GF2-14-3}, \code{16-5}, \code{IQOQI-OQP-169} & \code{AreaLaw.eq_smul_of_hasGlobalGap} (AGSP $\leftrightarrow$ QECC SDP) \\
+\code{INVIS-BRIDGE-03} & \code{Sphere-Packing-Lean} ($980$) + \code{SDPExact} & \code{FRONTIER-KISSING-D6/D7}, \code{TEORTH-OPT-29A}, \code{PROB-19} & \code{hFourierImZero}, \code{HasFourierSeries} (magic fn + $LDL^\top$) \\
+\code{INVIS-BRIDGE-04} & \code{fpvandoorn/carleson} ($2{,}795$) + GM & \code{TEORTH-OPT-3B/3C} (Kakeya), \code{WIKI-186} & \code{Antichain.tile_reach} (time-frequency tiles $\leftrightarrow$ $C_{3b/3c}$) \\
+\code{INVIS-BRIDGE-05} & \code{DedekindZetaZeroFree} ($54{,}123$) + ERH & \code{UPINT-A4} (Chebyshev), \code{SUBCONJ-LANGLANDS-ARTHUR-RAMANUJAN}, \code{WIKI-375} & \code{DedekindZetaZeroFree.RayClassCharacter} \\
+\code{INVIS-BRIDGE-06} & \code{AxiomMath/MMP} ($74{,}275$) + \code{Weil} ($9{,}880$) & \code{SUBCONJ-SHIMURA-TATE}, \code{YAU-1982-001/011} & \code{PolarizationPositivity.exists_pos_eval_eq_of_isAmple} \\
+\code{INVIS-BRIDGE-07} & \code{AnalyticRankExpDecay} + \code{BSDTamagawa} + \code{FLT} ($14{,}852$) & \code{SUBCONJ-LANGLANDS-FONTAINE-MAZUR}, \code{MILLENNIUM-01}, Goldfeld & \code{AnalyticRankExpDecay.LogJet.contDiff_partialSnd} \\
+\code{INVIS-BRIDGE-08} & \code{AxiomMath/Mordell} ($3{,}311$) + ERH Colmez & \code{SUBCONJ-SHIMURA-ZILBER-PINK}, \code{WIKI-383}, \code{WIKI-388} & \code{Faltings.stalk_comap_eq_of_coheight_eq_one} \\
+\code{INVIS-BRIDGE-09} & \code{Zeta5Irrational} + \code{RiemannJensen} ($4{,}678$) & \code{TEORTH-OPT-82A}, \code{LEAN-CONJ-WIKIPEDIA-RIEMANNZETAVALUES}, \code{OPEN-CATALAN-CONSTANT} & \code{Zeta5Irr.Challenge.thm_main} (Pad\'e $\leftrightarrow$ $C_{82a}$) \\
+\code{INVIS-BRIDGE-10} & \code{teorth/equational_theories} ($14{,}401$) + \code{CertSAT} & 48 Kourovka~21st \code{\\ai} (\code{KOUROVKA-10-32,43,44,52}) & \code{Asterix.Equation65_facts} (finite-model audit) \\
+\code{INVIS-BRIDGE-11} & \code{CollatzPositiveDensity} ($6{,}668$) + W9 \code{A265100} & \code{LEAN-CONJ-2107.12475-COLLATZLIKE}, \code{WIKI-084}, \code{GREEN-010} & \code{collatz}, \code{collatzDensity} ($2$- vs.\ $3$-adic drift) \\
+\code{INVIS-BRIDGE-12} & \code{PrimeGaps186} ($4{,}015$) + \code{PrimeGapsLib} ($3{,}559$) & \code{UPINT-A5} (Consec.\ Prime APs), \code{UPINT-A1}, \code{WIKI-415} & \code{PrimeGap186.normalizedKloosterman3} \\
+\code{INVIS-BRIDGE-13} & \code{FrontierMathOpen-Hypergraphs} ($464$) + \code{CertSAT} & \code{GRASSL-BKLC-GF2-32-14}, \code{FRONTIER-RAMSEY-R46}, \code{MANN-A81} & \code{HypergraphLowerBound.Hypergraph} (parity-check SAT) \\
+\code{INVIS-BRIDGE-14} & W9 14D \code{SuperMuzwSDP} + \code{AutocorrelationC1a} & \code{TEORTH-OPT-10A/10B/10C/100A} (Grothendieck/Spencer) & \code{AutocorrelationC1aFramework.ldlt_posDef_unitLower_real} \\
+\code{INVIS-BRIDGE-15} & GRH Behrend/Shapira + \code{KakeyaFiniteFields} & \code{GREEN-006/008/013}, \code{FRONTIER-GOLOMB-G29} & \code{New.exists_three_term_free} \\
+\code{INVIS-BRIDGE-16} & W9 \code{Srg85AutomorphismStructural.lean} & \code{FRONTIER-HADAMARD-GT2000}, \code{WEST-1FACT/2POWCYC}, \code{WIKI-236} & \code{Srg85.srg85_adjMatrix_sq} (cyclotomic descent) \\
+\code{INVIS-BRIDGE-17} & \JS{} ($77$ engines, VIPR~1.1 + \code{SDPExact}) & \code{MIPLIB2017-OPEN-TOKYOMETRO/SCT1}, \code{QAPLIB-SKO42/49} & Direct chordal-SDP + exact-cancellation VIPR~1.1 bridge \\
+\code{INVIS-BRIDGE-18} & \code{AxiomMath/CFSGCorollary} ($1{,}163$) + W9 \code{MarkelS3} & \code{KOUROVKA-21-111}, \code{KOUROVKA-17-111}, \code{LEAN-CONJ-PAPER-CONJUGACYCLASSSIZES} & \code{CFSGCorollary.TypeE7.sum_simpleRoot_six_mul} \\
+\code{INVIS-BRIDGE-19} & \code{plby/lean-proofs} ($48{,}536$) + \code{IEANTN} & \code{WEST-2NDNBHD/ALONSAKS/CACCHAGG}, \code{EGRES-001} & \code{Erdos1007.GraphDimension} (tactic/graph library) \\
+\code{INVIS-BRIDGE-20} & GRH Okounkov \code{PieriCone} + Horn & \code{ARNOLD-1956-1}, \code{WIKI-189} (Mahler), \code{WIKI-012} & \code{New.volume_real_pieriCone_inter_degreeSlab_one} \\
+\code{INVIS-BRIDGE-21} & \code{Zeta23} Sylvester Inertia + $N=256$ \code{decide} & \code{TEORTH-OPT-21B/21C} (Epstein/DH $\Lambda$), \code{WIKI-361} & \code{xiPrime_zeros_in_open_critical_strip} \\
+\code{INVIS-BRIDGE-22} & \code{AxiomMath/LyonsWhite} ($710$) + GRH Trace & \code{DIMACS-COL-DSJC500/1000-5}, \code{DARPA-02} & \code{Lyons.co}, \code{Lyons.RateFn} (Lov\'asz $\vartheta$ + spectral) \\
+\code{INVIS-BRIDGE-23} & ERH Brumer--Stark + GRH Tight Frames & \code{WIKI-028}, \code{LEAN-CONJ-OPENQUANTU-23}, \code{LEAN-CONJ-OPENQUANTU-13}, \code{HILBERT-12} & \code{New.Colmez.exists_generator_of_stable_transfer} \\
+\code{INVIS-BRIDGE-24} & \code{AxiomMath/MMP} ($74{,}275$) + Kirby ($415$) & \code{KIRBY-4.111}, \code{KIRBY-1.1}, \code{ARNOLD-1972-33} & \code{MMP.SmoothLocusConnected.modelHypersurface} \\
+\code{INVIS-BRIDGE-25} & W9 GPU Exact-Rational Geometry ($16/16$) & \code{TEORTH-OPT-13B/41B/31B/11B} (Lebesgue/Sofa) & Direct $60$-dps outward-rounded geometry pipeline \\
+\end{longtable}
+}
+
+% ==============================================================================
+\section{Security Verification Commands, Live Memgraph Audit Receipts, Open Backlog, and Reproducibility Manifest}
+\label{app:repro}
+% ==============================================================================
+
+\subsection{Stage-by-Stage Wave-10A Memgraph Telemetry and Live Label/Relationship Census}
+
+Table~\ref{tab:w10-stages} reports stage-by-stage execution timing and RSS trajectories across the atomic Wave-10A sync, while Table~\ref{tab:top-labels-rels} records the resulting live Memgraph top-10 vertex labels, top-10 relationship types, and post-ingestion verification gate exit codes.
+
+\begin{table}[htbp]
+\centering
+\caption{Stage-by-stage execution telemetry and Memgraph memory profile from \code{sync_receipt.json} (total elapsed $344.04\,\mathrm{s}$: $\approx 330.33\,\mathrm{s}$ across Stage~0--6 bodies plus $\approx 13.7\,\mathrm{s}$ inter-stage \code{SHOW STORAGE INFO;} polling, pre/post guard checks, and receipt serialization; \code{CREATE SNAPSHOT} $32.24\,\mathrm{s}$; peak RSS strictly below $5.6\,\mathrm{GiB}$ guard).}
+\label{tab:w10-stages}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{1.15cm}R{1.05cm}L{8.85cm}R{1.55cm}R{1.75cm}R{1.15cm}@{}}
+\toprule
+Stage & Time & Operations Committed & Vertices & Edges & RSS \\
+\midrule
+Stage~0 & $\sim 2.0\,\mathrm{s}$ & Created $8$ $O(1)$ indexes (\code{:ProofModule}, \code{:ProofStage}, \code{:ProofTechnique}, \code{:ExternalAxiom}, \code{:BreakthroughResult}, \code{:RHConditionalTheorem}, \code{:RHTransferBridge}, \code{:LeanModule}). & $528{,}601$ & $654{,}935$ & $585.6\,\mathrm{M}$ \\
+Stage~1 & $8.37\,\mathrm{s}$ & $18{,}566$ \code{:ProofModule}, $39{,}761$ \code{MODULE_IMPORTS}, $18$ stages, $16$ techs, $3$ axioms, $11$ papers, $83$ Layer-A + $90$ Layer-B edges. & $547{,}249$ & $732{,}060$ & $964.4\,\mathrm{M}$ \\
+Stage~2A & $82.30\,\mathrm{s}$ & $276{,}572$ RH/GRH/Zeta \code{:FormalTheorem}, $276{,}572$ module+corpus links, $27/27$ \code{HAS_EXTERNAL_AXIOM_DEPENDENCY}. & $823{,}821$ & $1{,}285{,}231$ & $1.53\,\mathrm{G}$ \\
+Stage~2B & $69.30\,\mathrm{s}$ & $1{,}205{,}965/1{,}205{,}965$ ($100\%$) \code{REFERENCES_DECLARATION} ($5{,}000$-row batches, \code{rss_capped=false}). & $823{,}821$ & $2{,}491{,}196$ & $1.32\,\mathrm{G}$ \\
+Stage~3 & $113.74\,\mathrm{s}$ & $55$ \code{:Corpus}, $3{,}451$ \code{:OpenProblem}, $10$ Erd\H{o}s syncs, \code{PROB-01}/$C_{1a}$/Opt updates, $328{,}408$ new \code{:FormalTheorem}. & $1{,}155{,}735$ & $2{,}826{,}379$ & $2.11\,\mathrm{G}$ \\
+Stage~4 & $3.18\,\mathrm{s}$ & \JS{} Dec~12 census ($93/77$), $12$ \code{:BreakthroughResult}, $4$ witnesses, $23$ Lean~4.33.1 mods / $145$ thms. & $1{,}155{,}919$ & $2{,}826{,}776$ & $1.80\,\mathrm{G}$ \\
+Stage~5 & $19.20\,\mathrm{s}$ & Multi-hop discovery $\to 25$ invisible bridge families / $84$ \code{DISCOVERED_INVISIBLE_BRIDGE} + Top~15 RH hubs. & $1{,}155{,}919$ & $2{,}826{,}860$ & $1.78\,\mathrm{G}$ \\
+Stage~6 & $32.24\,\mathrm{s}$ & MKG ($12=12$) \& \code{PROB-01..28} guards PASS; \code{CREATE SNAPSHOT;} ($3.30\,\mathrm{GiB}$ disk); Cassandra journal append. & $\mathbf{1{,}155{,}919}$ & $\mathbf{2{,}826{,}860}$ & $\mathbf{1.72\,\mathrm{G}}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Post-Wave-10A top Memgraph vertex labels and relationship types (\code{sync_receipt.json}), plus verified post-ingestion gate exit codes ($0$ errors, $0$ warnings across all verification gates). Note: \code{:ProofModule} ($18{,}589 = 18{,}566$ Stage~1 RH/GRH/Zeta $+ 23$ Stage~4 Wave-9 Lean~4.33.1 modules) and \code{BELONGS_TO_PROOF_STAGE} ($18{,}527 = 18{,}524$ Stage~1 $+ 3$ Stage~4).}
+\label{tab:top-labels-rels}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{3.25cm}R{1.4cm}|L{3.95cm}R{1.45cm}|L{4.25cm}C{1.1cm}@{}}
+\toprule
+Top Vertex Labels & Count & Top Relationship Types & Count & Post-Wave-10A Gate & Result \\
+\midrule
+\code{:FormalTheorem} & $1{,}064{,}474$ & \code{REFERENCES_DECLARATION} & $1{,}205{,}965$ & \code{test_mkg_export_integrity.py} & \textbf{EXIT 0} \\
+\code{:MizarTheorem} & $48{,}583$ & \code{BELONGS_TO_CORPUS} & $953{,}939$ & \code{audit_memgraph_graph_universe.py} & \textbf{EXIT 0} \\
+\code{:MetamathTheorem} & $47{,}918$ & \code{DECLARED_IN_MODULE} & $276{,}572$ & \code{scripts/verify_project_invariants.py} & \textbf{EXIT 0} \\
+\code{:HOLLightTheorem} & $40{,}604$ & \code{CLASSIFIED_UNDER} & $195{,}040$ & \code{count_non_keystone_mkg_edges()} & $12=12$ \\
+\code{:FormalPaper} & $24{,}807$ & \code{EXPRESSES_MSC_DISCIPLINE} & $53{,}382$ & Canonical \code{PROB-01..28} Guard & \textbf{PASS} \\
+\code{:ProofModule} & $18{,}589$ & \code{MODULE_IMPORTS} & $39{,}761$ & Offline Unittest Suite ($158$ tests) & $157/158$ \\
+\code{:FlyspeckTheorem} & $18{,}032$ & \code{BELONGS_TO_PROOF_STAGE} & $18{,}527$ & Wave-2 Security Suite & $22/22$ \\
+\code{:Artifact} & $16{,}827$ & \code{CONTAINS_FORMAL_PAPER} & $18{,}498$ & \code{adversarial_session_auditor.py} & $32/32$ \\
+\code{:MathematicalMonograph} & $13{,}260$ & \code{CITES_LEMMA} & $18{,}118$ & Lean~4 Quarantine (\code{0/21} left) & \textbf{PASS} \\
+\code{:OpenProblem} & $7{,}130$ & \code{PREDICTED_STRUCTURAL_LINK} & $8{,}344$ & Watchdog Sidecar Lock ($0/29$) & \textbf{PASS} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Reproducible Read-Only Security and Epistemic Verification Commands}
+
+External auditors can reproduce every workspace security, graph-integrity, and Lean~4.33.1 kernel verification receipt non-destructively using the following exact read-only commands:
+\begin{lstlisting}
+# 1. Universal CI Invariants Harness (308 Python files, 70 Lean 4 files -> 0 violations)
+.\.venv\Scripts\python.exe scripts/verify_project_invariants.py
+
+# 2. Full Offline Regression & Wave-2 Security Suite (158 tests: 157 PASS, 1 skip, 0 FAIL)
+.\.venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py" -v
+
+# 3. MKG 8-Verb Endpoint-Closure Integrity (20,990/20,990 valid, 0 dangling, 0 B .facts)
+.\.venv\Scripts\python.exe test_mkg_export_integrity.py
+
+# 4. Live Read-Only Memgraph Universe Audit (1,155,919 nodes, 2,826,860 edges, 56 indexes)
+.\.venv\Scripts\python.exe audit_memgraph_graph_universe.py
+
+# 5. End-to-End Session Auditor (32/32 invariants) & OpenAI Ingestion Dry-Run (0 writes)
+.\.venv\Scripts\python.exe adversarial_session_auditor.py
+.\.venv\Scripts\python.exe scripts/ingest_openai_math_to_memgraph.py
+
+# 6. Independent Lean 4.33.1 Kernel Verification of First-Party RH/GRH Bridge Modules
+Set-Location formal_math; lake build FormalMath.Discoveries2026.RhGrhConditionalBridges
+lake env lean ..\outputs\wave10_20261212\pure_lean_miner_e\verified_lean\RobinLagariasRHBridge.lean
+\end{lstlisting}
+
+\subsection{Transparent Remaining Backlog (\texorpdfstring{\code{B1}--\code{B7}}{B1-B7}) and Cryptographic Reproducibility Manifest}
+
+Per \code{PLAN-INV-01} honesty, Table~\ref{tab:backlog} records all $7$ tracked post-audit backlog items, and Table~\ref{tab:repro-manifest} provides direct on-disk byte counts and SHA-256 hashes for all $15$ primary system receipts and extracted datasets underlying this manuscript (combined with the $8$ Lean~4.33.1 SHA-256 receipts in Table~\ref{tab:lean-bridges-receipt}, $23$ verified cryptographic artifacts total~\cite{WorkspaceReceipts2026}).
+
+\begin{table}[htbp]
+\centering
+\caption{Explicit remaining open maintenance backlog (\code{B1}--\code{B7}) tracked transparently under \code{PLAN-INV-01} (\code{docs/ADVERSARIAL_PROJECT_AUDIT_20261212.md}).}
+\label{tab:backlog}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{0.65cm}L{1.1cm}L{7.2cm}L{6.55cm}@{}}
+\toprule
+ID & Severity & Verified On-Disk Condition & Planned Remediation Action \\
+\midrule
+B1 & High & Legacy static \code{openai_math_memgraph.cypher} ($960{,}101\,\mathrm{B}$, $2{,}892$ L) retains pre-remediation collisions; $8/1{,}046$ legacy \code{ISOMORPHIC_TO} edges unquarantined. & Quarantine static Cypher dump; confirm full completion of parameterized \code{ingest_openai_math_to_memgraph.py --execute}; quarantine remaining $8$ edges. \\
+B2 & Medium & $94$ legacy one-off scripts ($82$ \code{.py}, $2$ \code{.jl}, $10$ \code{.sh/.ps1}) retain hardcoded drive-mount or drive-letter paths (\code{AUD-INV-03}). & Migrate active scripts incrementally to \code{Path(__file__).resolve().parent}; archive retired ingestion scripts. \\
+B3 & Medium & \code{audit_project_integrity.py} reports $72$ external path refs and $27$ broken links in archival logs \& \code{node_modules}. & Exclude \code{node_modules}; repair active index links; stamp archival chronicles immutable. \\
+B4 & Medium & Mission Control enforces \code{127.0.0.1} + \code{Host}/\code{Origin} + $1\,\mathrm{MiB}$ caps, but lacks local bearer auth on mutating POSTs. & Add optional per-launch \code{X-Mission-Control-Token} header for process-control POST endpoints. \\
+B5 & Medium & Single tracked custom \code{axiom paf_energy_zero_implies_williamson_condition} in \code{Hadamard.lean:54}. & Prove directly from sum-of-squares non-negativity in \code{Int} under Lean~4.33.1 and remove \code{axiom}. \\
+B6 & Low & $3$ offline test loaders use trusted local AST \code{exec(compile(...))} solely to avoid module-level server side effects. & Guard server side effects behind \code{if __name__ == "__main__":} and replace with clean \code{import}s. \\
+B7 & Low & Legacy H5 census JSON lacks top-level quarantine flag; $29$ legacy \code{Synthesized/*.lean} lack \code{.cert.json} sidecars. & Stamp quarantine metadata on H5 JSON; emit kernel-bound \code{.cert.json} sidecars for valid \tier{2} lemmas. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Cryptographic SHA-256 reproducibility manifest of the $15$ primary on-disk audit, extraction, ingestion, and discovery receipts verified directly on December~12, 2026.}
+\label{tab:repro-manifest}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{8.95cm}R{2.05cm}L{3.2cm}@{}}
+\toprule
+Workspace Artifact Path & Size (Bytes) & SHA-256 Prefix (16 hex) \\
+\midrule
+\code{docs/ADVERSARIAL_PROJECT_AUDIT_20261212.md} & $52{,}283$ & \code{25db27e25093a026} \\
+\code{outputs/quarantine/lean_20261212/quarantine_manifest.json} & $14{,}027$ & \code{ce771ef09c1127ff} \\
+\code{outputs/blackhole_ingestion_receipt.json} & $21{,}377$ & \code{6cf1d6da7917a19d} \\
+\code{outputs/wave9_20261212/rh_grh_zeta_deep/rh_grh_zeta_techniques.json} & $62{,}313$ & \code{e724e1c901381224} \\
+\code{outputs/wave9_20261212/rh_grh_zeta_deep/rh_grh_downstream_implications.json} & $206{,}291$ & \code{00077b19f2832343} \\
+\code{outputs/wave9_20261212/rh_grh_zeta_deep/rh_grh_zeta_modules.jsonl} & $23{,}093{,}237$ & \code{c3e26052fce4f48d} \\
+\code{outputs/wave9_20261212/rh_grh_zeta_deep/rh_grh_zeta_theorems_full.jsonl} & $454{,}128{,}602$ & \code{fdd23ba3082a9ecb} \\
+\code{outputs/wave9_20261212/new_corpora/gap_audit_before.json} & $172{,}203$ & \code{23868144941621a4} \\
+\code{outputs/wave9_20261212/new_corpora/new_corpora_manifest.json} & $60{,}758$ & \code{0c62c5c6a4fff2ae} \\
+\code{outputs/wave9_20261212/new_corpora/new_open_problems_curated.jsonl} & $5{,}244{,}544$ & \code{eaff225d87ae4859} \\
+\code{outputs/wave9_20261212/new_corpora/new_formal_theorems_extracted.jsonl} & $408{,}214{,}751$ & \code{cabc96a5105bb891} \\
+\code{outputs/wave10_20261212/memgraph_blackhole_sync/sync_receipt.json} & $10{,}073$ & \code{c99e9c6fbf9226bb} \\
+\code{outputs/wave10_20261212/memgraph_blackhole_sync/invisible_bridges_discovered.json} & $66{,}968$ & \code{0f59c675f2a7466b} \\
+\code{outputs/wave9_20261212/lean_factory/lean_factory_receipt.json} & $23{,}814$ & \code{0a759f810ccab17f} \\
+\code{outputs/wave10_20261212/pure_lean_miner_e/discoveries_receipt.json} & $41{,}953$ & \code{2dd1ce7ba8bf8bab} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\end{document}
